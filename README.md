@@ -8,7 +8,7 @@ Open-IMM enables commercial spaceflight operators, medical planners, and aerospa
 
 ## Quick Start for Reviewers (No GitHub Experience Needed)
 
-- **Run in your web browser (zero install):** Click the green **`<> Code`** button above → **`Codespaces`** → **`Create codespace on main`** (auto-launches the full app in ~1–2 minutes).
+- **Run in your web browser (zero install):** Click the green **`<> Code`** button above → **`Codespaces`** → **`Create codespace on main`**, wait ~1–2 minutes for setup, and click **"Open in Browser"** when port `8000` starts.
 - **Run locally in 10 seconds (no coding tools):** Open [`docs/index.html`](docs/index.html) → click the **Download raw file (`↓`)** button → double-click the downloaded file to open it in Chrome, Safari, Edge, or Firefox.
 - **Full step-by-step instructions (Web, Mac, Windows, Docker):** See **[`HOW_TO_RUN.md`](HOW_TO_RUN.md)**.
 

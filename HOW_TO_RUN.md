@@ -22,7 +22,7 @@
 2. On the main repository page, click the green **`<> Code`** button near the top right.
 3. Click the **`Codespaces`** tab, then click **`Create codespace on main`**.
 4. Wait ~1–2 minutes while GitHub automatically installs Python dependencies and builds the web app in the cloud.
-5. A popup (**"Open in Browser"**) will open **Open-IMM** in a new browser tab automatically.
+5. Wait until the **`Open-IMM Web App`** terminal panel at the bottom prints `Uvicorn running on http://0.0.0.0:8000` (`Application startup complete.`), then click **"Open in Browser"** on the bottom-right notification popup — or click the **`PORTS`** tab next to **`TERMINAL`** and click the **globe icon** next to port **`8000`**.
    - *Tip:* When finished reviewing, close the tab and click **`...` → `Stop codespace`** under `<> Code → Codespaces` so you conserve GitHub's free monthly Codespaces hours.
 
 ---
@@ -106,8 +106,12 @@ Once Open-IMM opens in your browser, explore the **4 tabs**:
 
 ## Troubleshooting
 
+- **"Error forwarding port" in GitHub Codespaces:**
+  1. Wait until the **`Open-IMM Web App`** terminal panel at the bottom prints `Application startup complete.` (if it stopped, run `bash .devcontainer/start.sh` in the terminal).
+  2. If your Codespace was created before the latest repository update, GitHub keeps the older container setup — delete it under **`<> Code` → `Codespaces` → `...` → `Delete`** and click **`Create codespace on main`** again (or press `Ctrl+Shift+P` / `Cmd+Shift+P` inside Codespaces → **`Codespaces: Rebuild Container`**).
+  3. **Browser privacy / corporate network:** Codespaces forwarded URLs (`*.app.github.dev`) require third-party cookies for `github.dev`. Try Chrome or Edge, disable Safari **"Prevent cross-site tracking"** or Brave Shields for `github.dev`, or check the **`PORTS`** tab (right-click port `8000` to toggle visibility and click the globe icon). Behind a strict corporate firewall/VPN, use **Option 2 (`docs/index.html`)** with zero port forwarding.
 - **"Permission denied: `./run_webapp.sh`" on Mac/Linux:** Run `bash run_webapp.sh` instead.
-- **"Address already in use" on port `8000`:** Another local app is using port `8000`. Stop that app, or launch with `uvicorn api.main:app --host 0.0.0.0 --port 8080` and visit `http://localhost:8080`.
+- **"Address already in use" on port `8000`:** Another local app is using port `8000`. Stop that app, or launch with `python3 -m uvicorn api.main:app --host 0.0.0.0 --port 8080` and visit `http://localhost:8080`.
 - **`python` / `pip` not found on Mac:** Use `python3 -m pip install -r requirements.txt`.
 - **How do I stop the local server?** Click inside the Terminal / Command Prompt window and press **`Ctrl + C`**.
 - **How do I stop a GitHub Codespace?** On GitHub, click **`<> Code` → `Codespaces` → `...` → `Stop codespace`**.
