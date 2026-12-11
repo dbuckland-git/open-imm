@@ -1,0 +1,4845 @@
+{
+  "artemis_iv_32day": {
+    "service_request": "S-20221028-451",
+    "duration_days": 32,
+    "orbit_regime": "cislunar",
+    "crew": [
+      {
+        "id": "Crew 1",
+        "sex": "male",
+        "crowns": true,
+        "num_evas": 4,
+        "cac": false,
+        "contacts": false,
+        "prior_abdominal_surgery": false
+      },
+      {
+        "id": "Crew 2",
+        "sex": "male",
+        "crowns": false,
+        "num_evas": 0,
+        "cac": true,
+        "contacts": false,
+        "prior_abdominal_surgery": false
+      },
+      {
+        "id": "Crew 3",
+        "sex": "female",
+        "crowns": false,
+        "num_evas": 4,
+        "cac": false,
+        "contacts": true,
+        "prior_abdominal_surgery": false
+      },
+      {
+        "id": "Crew 4",
+        "sex": "female",
+        "crowns": false,
+        "num_evas": 0,
+        "cac": false,
+        "contacts": false,
+        "prior_abdominal_surgery": true
+      }
+    ],
+    "tme": {
+      "MedCap": {
+        "mean": 22.75,
+        "ci95": [
+          15.0,
+          31.0
+        ]
+      },
+      "Fully Treated": {
+        "mean": 22.75,
+        "ci95": [
+          15.0,
+          31.0
+        ]
+      }
+    },
+    "chi": {
+      "MedCap": {
+        "mean": 96.98,
+        "ci95": [
+          92.22,
+          98.91
+        ]
+      },
+      "Fully Treated": {
+        "mean": 96.94,
+        "ci95": [
+          92.07,
+          98.94
+        ]
+      }
+    },
+    "evac_locl": {
+      "MedCap": {
+        "pevac": 0.00785,
+        "evac_ci95": [
+          0.00753,
+          0.00815
+        ],
+        "plocl": 0.00073,
+        "locl_ci95": [
+          0.00064,
+          0.000836
+        ]
+      },
+      "MedCap non-environmental": {
+        "pevac": 0.00707,
+        "evac_ci95": [
+          0.00678,
+          0.00738
+        ],
+        "plocl": 0.00043,
+        "locl_ci95": [
+          0.000363,
+          0.00051
+        ]
+      },
+      "MedCap environmental": {
+        "pevac": 0.00078,
+        "evac_ci95": [
+          0.00068,
+          0.00089
+        ],
+        "plocl": 0.0003,
+        "locl_ci95": [
+          0.000243,
+          0.000363
+        ]
+      },
+      "Fully Treated": {
+        "pevac": 0.00369,
+        "evac_ci95": [
+          0.00349,
+          0.00392
+        ],
+        "plocl": 0.00044,
+        "locl_ci95": [
+          0.000374,
+          0.000517
+        ]
+      },
+      "Fully Treated non-environmental": {
+        "pevac": 0.00319,
+        "evac_ci95": [
+          0.003,
+          0.0034
+        ],
+        "plocl": 0.00036,
+        "locl_ci95": [
+          0.000292,
+          0.000427
+        ]
+      },
+      "Fully Treated environmental": {
+        "pevac": 0.0005,
+        "evac_ci95": [
+          0.00043,
+          0.00058
+        ],
+        "plocl": 8e-05,
+        "locl_ci95": [
+          5e-05,
+          0.000123
+        ]
+      }
+    },
+    "evac_or_locl": {
+      "MedCap": {
+        "prob": 0.00809,
+        "ci95": [
+          0.00778,
+          0.00842
+        ]
+      },
+      "MedCap non-environmental": {
+        "prob": 0.00718,
+        "ci95": [
+          0.00689,
+          0.0075
+        ]
+      },
+      "MedCap environmental": {
+        "prob": 0.00091,
+        "ci95": [
+          0.00082,
+          0.00103
+        ]
+      },
+      "Fully Treated": {
+        "prob": 0.00379,
+        "ci95": [
+          0.00358,
+          0.00402
+        ]
+      },
+      "Fully Treated non-environmental": {
+        "prob": 0.00325,
+        "ci95": [
+          0.00306,
+          0.00346
+        ]
+      },
+      "Fully Treated environmental": {
+        "prob": 0.00054,
+        "ci95": [
+          0.00047,
+          0.00062
+        ]
+      }
+    }
+  },
+  "iss_imm_pra_2021": {
+    "service_request": "S-20200330-426 / S-20210129-435",
+    "prior_request": "S-20151123-341 RevA",
+    "duration_days": 180,
+    "orbit_regime": "leo",
+    "n_trials_nasa": 100000,
+    "S-20200330-426": {
+      "crew": [
+        {
+          "id": "Crew 1",
+          "sex": "female",
+          "crowns": true,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": false,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 2",
+          "sex": "male",
+          "crowns": false,
+          "num_evas": 3,
+          "cac": false,
+          "contacts": true,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 3",
+          "sex": "male",
+          "crowns": false,
+          "num_evas": 3,
+          "cac": false,
+          "contacts": false,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 4",
+          "sex": "male",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": true,
+          "contacts": false,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 5",
+          "sex": "male",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": false,
+          "prior_abdominal_surgery": true
+        },
+        {
+          "id": "Crew 6",
+          "sex": "male",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": true,
+          "contacts": false,
+          "prior_abdominal_surgery": false
+        }
+      ],
+      "outcomes": {
+        "All Conditions": {
+          "pevac": 0.0324,
+          "evac_ci95": [
+            0.0313,
+            0.0335
+          ],
+          "plocl": 0.0049,
+          "locl_ci95": [
+            0.0045,
+            0.0053
+          ]
+        },
+        "Environmental": {
+          "pevac": 0.0036,
+          "evac_ci95": [
+            0.0032,
+            0.0039
+          ],
+          "plocl": 0.0007,
+          "locl_ci95": [
+            0.0006,
+            0.0009
+          ]
+        },
+        "Injury/Trauma": {
+          "pevac": 0.0047,
+          "evac_ci95": [
+            0.0043,
+            0.0051
+          ],
+          "plocl": 0.0012,
+          "locl_ci95": [
+            0.001,
+            0.0014
+          ]
+        },
+        "Medical": {
+          "pevac": 0.0243,
+          "evac_ci95": [
+            0.0233,
+            0.0253
+          ],
+          "plocl": 0.003,
+          "locl_ci95": [
+            0.0027,
+            0.0034
+          ]
+        }
+      },
+      "emergent_evac_probability": 0.0183,
+      "emergent_evac_ci95": [
+        0.0174,
+        0.0191
+      ],
+      "emergent_category_share": {
+        "Environmental": 0.1547,
+        "Injury/Trauma": 0.132,
+        "Medical": 0.7133
+      },
+      "emergent_drivers_75pct": [
+        {
+          "condition": "NEPHROLITHIASIS",
+          "category": "MEDICAL",
+          "total_evac_100k": 507.0,
+          "pct_contribution": 0.2742
+        },
+        {
+          "condition": "SEPSIS",
+          "category": "MEDICAL",
+          "total_evac_100k": 229.0,
+          "pct_contribution": 0.1239
+        },
+        {
+          "condition": "SMOKE INHALATION",
+          "category": "ENVIRONMENTAL",
+          "total_evac_100k": 217.0,
+          "pct_contribution": 0.1174
+        },
+        {
+          "condition": "STROKE (CEREBROVASCULAR ACCIDENT)",
+          "category": "MEDICAL",
+          "total_evac_100k": 201.0,
+          "pct_contribution": 0.1087
+        },
+        {
+          "condition": "HEAD INJURY",
+          "category": "INJURY/TRAUMA",
+          "total_evac_100k": 73.0,
+          "pct_contribution": 0.0395
+        },
+        {
+          "condition": "TRAUMATIC HYPOVOLEMIC SHOCK",
+          "category": "INJURY/TRAUMA",
+          "total_evac_100k": 62.0,
+          "pct_contribution": 0.0335
+        },
+        {
+          "condition": "APPENDICITIS",
+          "category": "MEDICAL",
+          "total_evac_100k": 60.0,
+          "pct_contribution": 0.0324
+        },
+        {
+          "condition": "ACUTE DIVERTICULITIS",
+          "category": "MEDICAL",
+          "total_evac_100k": 52.0,
+          "pct_contribution": 0.0281
+        }
+      ],
+      "evac_count_distribution_100k": {
+        "0": 96764,
+        "1": 3180,
+        "2": 56
+      },
+      "locl_count_distribution_100k": {
+        "0": 99510,
+        "1": 489,
+        "2": 1
+      },
+      "top10_evac_drivers": [
+        {
+          "scenario": "WORST CASE",
+          "treated": "TREATED",
+          "condition": "NEPHROLITHIASIS",
+          "category": "MEDICAL",
+          "count_100k": 507.0,
+          "percent_contribution": 0.154
+        },
+        {
+          "scenario": "WORST CASE",
+          "treated": "TREATED",
+          "condition": "DENTAL ABSCESS",
+          "category": "MEDICAL",
+          "count_100k": 289.0,
+          "percent_contribution": 0.0878
+        },
+        {
+          "scenario": "WORST CASE",
+          "treated": "TREATED",
+          "condition": "SEPSIS",
+          "category": "MEDICAL",
+          "count_100k": 229.0,
+          "percent_contribution": 0.0696
+        },
+        {
+          "scenario": "WORST CASE",
+          "treated": "TREATED",
+          "condition": "SMOKE INHALATION",
+          "category": "ENVIRONMENTAL",
+          "count_100k": 217.0,
+          "percent_contribution": 0.0659
+        },
+        {
+          "scenario": "WORST CASE",
+          "treated": "TREATED",
+          "condition": "STROKE (CEREBROVASCULAR ACCIDENT)",
+          "category": "MEDICAL",
+          "count_100k": 201.0,
+          "percent_contribution": 0.0611
+        },
+        {
+          "scenario": "WORST CASE",
+          "treated": "TREATED",
+          "condition": "HERPES ZOSTER REACTIVATION (SHINGLES)",
+          "category": "MEDICAL",
+          "count_100k": 144.0,
+          "percent_contribution": 0.0437
+        },
+        {
+          "scenario": "WORST CASE",
+          "treated": "TREATED",
+          "condition": "WRIST FRACTURE",
+          "category": "INJURY/TRAUMA",
+          "count_100k": 134.0,
+          "percent_contribution": 0.0407
+        },
+        {
+          "scenario": "BEST CASE",
+          "treated": "TREATED",
+          "condition": "SMALL BOWEL OBSTRUCTION",
+          "category": "MEDICAL",
+          "count_100k": 94.0,
+          "percent_contribution": 0.0286
+        },
+        {
+          "scenario": "BEST CASE",
+          "treated": "TREATED",
+          "condition": "ANGINA/MYOCARDIAL INFARCTION",
+          "category": "MEDICAL",
+          "count_100k": 89.0,
+          "percent_contribution": 0.027
+        },
+        {
+          "scenario": "WORST CASE",
+          "treated": "TREATED",
+          "condition": "VISUAL IMPAIRMENT AND/OR INCREASED INTRACRANIAL PRESSURE (VIIP)(SPACE ADAPTATION)",
+          "category": "MEDICAL",
+          "count_100k": 87.0,
+          "percent_contribution": 0.0264
+        }
+      ],
+      "top10_locl_drivers": [
+        {
+          "scenario": "WORST CASE",
+          "treated": "TREATED",
+          "condition": "SEPSIS",
+          "category": "MEDICAL",
+          "count_100k": 125.0,
+          "percent_contribution": 0.2546
+        },
+        {
+          "scenario": "WORST CASE",
+          "treated": "TREATED",
+          "condition": "STROKE (CEREBROVASCULAR ACCIDENT)",
+          "category": "MEDICAL",
+          "count_100k": 101.0,
+          "percent_contribution": 0.2057
+        },
+        {
+          "scenario": "WORST CASE",
+          "treated": "TREATED",
+          "condition": "TRAUMATIC HYPOVOLEMIC SHOCK",
+          "category": "INJURY/TRAUMA",
+          "count_100k": 62.0,
+          "percent_contribution": 0.1263
+        },
+        {
+          "scenario": "WORST CASE",
+          "treated": "TREATED",
+          "condition": "SMOKE INHALATION",
+          "category": "ENVIRONMENTAL",
+          "count_100k": 45.0,
+          "percent_contribution": 0.0916
+        },
+        {
+          "scenario": "WORST CASE",
+          "treated": "TREATED",
+          "condition": "APPENDICITIS",
+          "category": "MEDICAL",
+          "count_100k": 31.0,
+          "percent_contribution": 0.0631
+        },
+        {
+          "scenario": "WORST CASE",
+          "treated": "TREATED",
+          "condition": "HEAD INJURY",
+          "category": "INJURY/TRAUMA",
+          "count_100k": 30.0,
+          "percent_contribution": 0.0611
+        },
+        {
+          "scenario": "WORST CASE",
+          "treated": "TREATED",
+          "condition": "MEDICATION OVERDOSE/ADVERSE REACTION",
+          "category": "MEDICAL",
+          "count_100k": 25.0,
+          "percent_contribution": 0.0509
+        },
+        {
+          "scenario": "WORST CASE",
+          "treated": "TREATED",
+          "condition": "CHEST INJURY",
+          "category": "INJURY/TRAUMA",
+          "count_100k": 22.0,
+          "percent_contribution": 0.0448
+        },
+        {
+          "scenario": "WORST CASE",
+          "treated": "TREATED",
+          "condition": "TOXIC EXPOSURE (AMMONIA)",
+          "category": "ENVIRONMENTAL",
+          "count_100k": 20.0,
+          "percent_contribution": 0.0407
+        },
+        {
+          "scenario": "WORST CASE",
+          "treated": "TREATED",
+          "condition": "SUDDEN CARDIAC ARREST",
+          "category": "MEDICAL",
+          "count_100k": 8.0,
+          "percent_contribution": 0.0163
+        }
+      ]
+    },
+    "S-20151123-341_RevA": {
+      "crew": [
+        {
+          "id": "Crew 1",
+          "sex": "female",
+          "crowns": true,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": false,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 2",
+          "sex": "male",
+          "crowns": false,
+          "num_evas": 3,
+          "cac": false,
+          "contacts": false,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 3",
+          "sex": "male",
+          "crowns": false,
+          "num_evas": 3,
+          "cac": true,
+          "contacts": false,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 4",
+          "sex": "male",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": true,
+          "contacts": false,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 5",
+          "sex": "male",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": true,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 6",
+          "sex": "male",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": true,
+          "contacts": false,
+          "prior_abdominal_surgery": false
+        }
+      ],
+      "outcomes": {
+        "All Conditions": {
+          "pevac": 0.0503,
+          "evac_ci95": [
+            0.049,
+            0.0516
+          ],
+          "plocl": 0.0046,
+          "locl_ci95": [
+            0.0042,
+            0.0051
+          ]
+        },
+        "Environmental": {
+          "pevac": 0.0033,
+          "evac_ci95": [
+            0.0029,
+            0.0036
+          ],
+          "plocl": 0.0007,
+          "locl_ci95": [
+            0.0005,
+            0.0008
+          ]
+        },
+        "Injury/Trauma": {
+          "pevac": 0.008,
+          "evac_ci95": [
+            0.0075,
+            0.0085
+          ],
+          "plocl": 0.0013,
+          "locl_ci95": [
+            0.0011,
+            0.0016
+          ]
+        },
+        "Medical": {
+          "pevac": 0.0395,
+          "evac_ci95": [
+            0.0383,
+            0.0407
+          ],
+          "plocl": 0.0026,
+          "locl_ci95": [
+            0.0023,
+            0.003
+          ]
+        }
+      },
+      "top10_evac_drivers": [
+        {
+          "scenario": "WORST CASE",
+          "treated": "TREATED",
+          "condition": "VISUAL IMPAIRMENT AND/OR INCREASED INTRACRANIAL PRESSURE (VIIP)(SPACE ADAPTATION)",
+          "category": "MEDICAL",
+          "count_100k": 1458.0,
+          "percent_contribution": 0.2826
+        },
+        {
+          "scenario": "WORST CASE",
+          "treated": "TREATED",
+          "condition": "DENTAL: ABSCESS",
+          "category": "MEDICAL",
+          "count_100k": 744.0,
+          "percent_contribution": 0.1442
+        },
+        {
+          "scenario": "WORST CASE",
+          "treated": "TREATED",
+          "condition": "NEPHROLITHIASIS",
+          "category": "MEDICAL",
+          "count_100k": 436.0,
+          "percent_contribution": 0.0845
+        },
+        {
+          "scenario": "WORST CASE",
+          "treated": "TREATED",
+          "condition": "SEPSIS",
+          "category": "MEDICAL",
+          "count_100k": 234.0,
+          "percent_contribution": 0.0454
+        },
+        {
+          "scenario": "WORST CASE",
+          "treated": "TREATED",
+          "condition": "SMOKE INHALATION",
+          "category": "ENVIRONMENTAL",
+          "count_100k": 233.0,
+          "percent_contribution": 0.0452
+        },
+        {
+          "scenario": "WORST CASE",
+          "treated": "TREATED",
+          "condition": "WRIST FRACTURE",
+          "category": "INJURY/TRAUMA",
+          "count_100k": 167.0,
+          "percent_contribution": 0.0324
+        },
+        {
+          "scenario": "WORST CASE",
+          "treated": "TREATED",
+          "condition": "STROKE (CEREBROVASCULAR ACCIDENT)",
+          "category": "MEDICAL",
+          "count_100k": 102.0,
+          "percent_contribution": 0.0198
+        },
+        {
+          "scenario": "BEST CASE",
+          "treated": "TREATED",
+          "condition": "ATRIAL FIBRILLATION/ATRIAL FLUTTER",
+          "category": "MEDICAL",
+          "count_100k": 99.0,
+          "percent_contribution": 0.0192
+        },
+        {
+          "scenario": "WORST CASE",
+          "treated": "TREATED",
+          "condition": "BACK SPRAIN/STRAIN",
+          "category": "INJURY/TRAUMA",
+          "count_100k": 97.0,
+          "percent_contribution": 0.0188
+        },
+        {
+          "scenario": "WORST CASE",
+          "treated": "TREATED",
+          "condition": "HIP/PROXIMAL FEMUR FRACTURE",
+          "category": "INJURY/TRAUMA",
+          "count_100k": 95.0,
+          "percent_contribution": 0.0184
+        }
+      ],
+      "top10_locl_drivers": [
+        {
+          "scenario": "WORST CASE",
+          "treated": "TREATED",
+          "condition": "SEPSIS",
+          "category": "MEDICAL",
+          "count_100k": 117.0,
+          "percent_contribution": 0.2511
+        },
+        {
+          "scenario": "WORST CASE",
+          "treated": "TREATED",
+          "condition": "TRAUMATIC HYPOVOLEMIC SHOCK",
+          "category": "INJURY/TRAUMA",
+          "count_100k": 78.0,
+          "percent_contribution": 0.1674
+        },
+        {
+          "scenario": "WORST CASE",
+          "treated": "TREATED",
+          "condition": "MEDICATION OVERDOSE/ADVERSE REACTION",
+          "category": "MEDICAL",
+          "count_100k": 51.0,
+          "percent_contribution": 0.1094
+        },
+        {
+          "scenario": "WORST CASE",
+          "treated": "TREATED",
+          "condition": "STROKE (CEREBROVASCULAR ACCIDENT)",
+          "category": "MEDICAL",
+          "count_100k": 50.0,
+          "percent_contribution": 0.1073
+        },
+        {
+          "scenario": "WORST CASE",
+          "treated": "TREATED",
+          "condition": "SMOKE INHALATION",
+          "category": "ENVIRONMENTAL",
+          "count_100k": 44.0,
+          "percent_contribution": 0.0944
+        },
+        {
+          "scenario": "WORST CASE",
+          "treated": "TREATED",
+          "condition": "CHEST INJURY",
+          "category": "INJURY/TRAUMA",
+          "count_100k": 25.0,
+          "percent_contribution": 0.0536
+        },
+        {
+          "scenario": "WORST CASE",
+          "treated": "TREATED",
+          "condition": "APPENDICITIS",
+          "category": "MEDICAL",
+          "count_100k": 24.0,
+          "percent_contribution": 0.0515
+        },
+        {
+          "scenario": "WORST CASE",
+          "treated": "TREATED",
+          "condition": "HEAD INJURY",
+          "category": "INJURY/TRAUMA",
+          "count_100k": 24.0,
+          "percent_contribution": 0.0515
+        },
+        {
+          "scenario": "WORST CASE",
+          "treated": "TREATED",
+          "condition": "TOXIC EXPOSURE: AMMONIA",
+          "category": "ENVIRONMENTAL",
+          "count_100k": 18.0,
+          "percent_contribution": 0.0386
+        },
+        {
+          "scenario": "WORST CASE",
+          "treated": "TREATED",
+          "condition": "SUDDEN CARDIAC ARREST",
+          "category": "MEDICAL",
+          "count_100k": 11.0,
+          "percent_contribution": 0.0236
+        }
+      ]
+    }
+  },
+  "medical_risk_mission_duration": {
+    "source_paper_note": "Antonsen et al. 2022 / NASA Medical Risk Based on Mission Duration",
+    "drms": {
+      "14 day 7 crew DRM": {
+        "duration_days": 14,
+        "crew": [
+          {
+            "id": "Crew 1",
+            "sex": "male",
+            "cac": false,
+            "crowns": true,
+            "contacts": false,
+            "prior_abdominal_surgery": false,
+            "num_evas": 0
+          },
+          {
+            "id": "Crew 2",
+            "sex": "male",
+            "cac": true,
+            "crowns": false,
+            "contacts": false,
+            "prior_abdominal_surgery": true,
+            "num_evas": 3
+          },
+          {
+            "id": "Crew 3",
+            "sex": "female",
+            "cac": false,
+            "crowns": false,
+            "contacts": true,
+            "prior_abdominal_surgery": false,
+            "num_evas": 3
+          },
+          {
+            "id": "Crew 4",
+            "sex": "female",
+            "cac": false,
+            "crowns": false,
+            "contacts": false,
+            "prior_abdominal_surgery": true,
+            "num_evas": 0
+          },
+          {
+            "id": "Crew 5",
+            "sex": "male",
+            "cac": false,
+            "crowns": false,
+            "contacts": true,
+            "prior_abdominal_surgery": false,
+            "num_evas": 0
+          },
+          {
+            "id": "Crew 6",
+            "sex": "male",
+            "cac": false,
+            "crowns": true,
+            "contacts": false,
+            "prior_abdominal_surgery": false,
+            "num_evas": 0
+          },
+          {
+            "id": "Crew 7",
+            "sex": "female",
+            "cac": false,
+            "crowns": false,
+            "contacts": true,
+            "prior_abdominal_surgery": false,
+            "num_evas": 0
+          }
+        ],
+        "orbit_regime": "leo",
+        "tme": {
+          "MedCap": {
+            "mean": 28.97,
+            "ci95": [
+              21.0,
+              38.0
+            ]
+          },
+          "Treated": {
+            "mean": 28.97,
+            "ci95": [
+              21.0,
+              38.0
+            ]
+          },
+          "Untreated": {
+            "mean": 28.66,
+            "ci95": [
+              21.0,
+              37.0
+            ]
+          }
+        },
+        "chi": {
+          "MedCap": {
+            "mean": 96.04,
+            "ci95": [
+              92.51,
+              98.16
+            ]
+          },
+          "Treated": {
+            "mean": 96.03,
+            "ci95": [
+              92.4,
+              98.16
+            ]
+          },
+          "Untreated": {
+            "mean": 90.58,
+            "ci95": [
+              78.37,
+              95.81
+            ]
+          }
+        },
+        "evac_locl": {
+          "MedCap": {
+            "pevac": 0.0032,
+            "evac_ci95": [
+              0.0029,
+              0.0036
+            ],
+            "plocl": 0.0005,
+            "locl_ci95": [
+              0.0003,
+              0.0006
+            ]
+          },
+          "Treated": {
+            "pevac": 0.0031,
+            "evac_ci95": [
+              0.0028,
+              0.0035
+            ],
+            "plocl": 0.0005,
+            "locl_ci95": [
+              0.0004,
+              0.0006
+            ]
+          },
+          "Untreated": {
+            "pevac": 0.2044,
+            "evac_ci95": [
+              0.2017,
+              0.2069
+            ],
+            "plocl": 0.0022,
+            "locl_ci95": [
+              0.0019,
+              0.0025
+            ]
+          }
+        }
+      },
+      "21 day 4 crew DRM": {
+        "duration_days": 21,
+        "crew": [
+          {
+            "id": "Crew 1",
+            "sex": "male",
+            "cac": false,
+            "crowns": true,
+            "contacts": false,
+            "prior_abdominal_surgery": false,
+            "num_evas": 0
+          },
+          {
+            "id": "Crew 2",
+            "sex": "male",
+            "cac": true,
+            "crowns": false,
+            "contacts": false,
+            "prior_abdominal_surgery": false,
+            "num_evas": 0
+          },
+          {
+            "id": "Crew 3",
+            "sex": "female",
+            "cac": false,
+            "crowns": false,
+            "contacts": true,
+            "prior_abdominal_surgery": false,
+            "num_evas": 0
+          },
+          {
+            "id": "Crew 4",
+            "sex": "female",
+            "cac": false,
+            "crowns": false,
+            "contacts": false,
+            "prior_abdominal_surgery": true,
+            "num_evas": 0
+          }
+        ],
+        "orbit_regime": "cislunar",
+        "tme": {
+          "MedCap": {
+            "mean": 18.18,
+            "ci95": [
+              12.0,
+              25.0
+            ]
+          },
+          "Treated": {
+            "mean": 18.18,
+            "ci95": [
+              12.0,
+              25.0
+            ]
+          },
+          "Untreated": {
+            "mean": 17.95,
+            "ci95": [
+              11.0,
+              25.0
+            ]
+          }
+        },
+        "chi": {
+          "MedCap": {
+            "mean": 96.99,
+            "ci95": [
+              92.99,
+              98.84
+            ]
+          },
+          "Treated": {
+            "mean": 96.99,
+            "ci95": [
+              92.95,
+              98.84
+            ]
+          },
+          "Untreated": {
+            "mean": 90.23,
+            "ci95": [
+              69.75,
+              96.89
+            ]
+          }
+        },
+        "evac_locl": {
+          "MedCap": {
+            "pevac": 0.0027,
+            "evac_ci95": [
+              0.0024,
+              0.003
+            ],
+            "plocl": 0.0003,
+            "locl_ci95": [
+              0.0002,
+              0.0005
+            ]
+          },
+          "Treated": {
+            "pevac": 0.0026,
+            "evac_ci95": [
+              0.0023,
+              0.0029
+            ],
+            "plocl": 0.0003,
+            "locl_ci95": [
+              0.0002,
+              0.0005
+            ]
+          },
+          "Untreated": {
+            "pevac": 0.14,
+            "evac_ci95": [
+              0.1379,
+              0.1421
+            ],
+            "plocl": 0.0015,
+            "locl_ci95": [
+              0.0013,
+              0.0018
+            ]
+          }
+        }
+      },
+      "42 day 4 crew DRM": {
+        "duration_days": 42,
+        "crew": [
+          {
+            "id": "Crew 1",
+            "sex": "male",
+            "cac": false,
+            "crowns": true,
+            "contacts": false,
+            "prior_abdominal_surgery": false,
+            "num_evas": 0
+          },
+          {
+            "id": "Crew 2",
+            "sex": "male",
+            "cac": true,
+            "crowns": false,
+            "contacts": false,
+            "prior_abdominal_surgery": false,
+            "num_evas": 0
+          },
+          {
+            "id": "Crew 3",
+            "sex": "female",
+            "cac": false,
+            "crowns": false,
+            "contacts": true,
+            "prior_abdominal_surgery": false,
+            "num_evas": 0
+          },
+          {
+            "id": "Crew 4",
+            "sex": "female",
+            "cac": false,
+            "crowns": false,
+            "contacts": false,
+            "prior_abdominal_surgery": true,
+            "num_evas": 0
+          }
+        ],
+        "orbit_regime": "cislunar",
+        "tme": {
+          "MedCap": {
+            "mean": 25.47,
+            "ci95": [
+              17.0,
+              34.0
+            ]
+          },
+          "Treated": {
+            "mean": 25.47,
+            "ci95": [
+              17.0,
+              34.0
+            ]
+          },
+          "Untreated": {
+            "mean": 24.94,
+            "ci95": [
+              17.0,
+              34.0
+            ]
+          }
+        },
+        "chi": {
+          "MedCap": {
+            "mean": 97.36,
+            "ci95": [
+              92.9,
+              98.99
+            ]
+          },
+          "Treated": {
+            "mean": 97.36,
+            "ci95": [
+              92.87,
+              98.99
+            ]
+          },
+          "Untreated": {
+            "mean": 86.13,
+            "ci95": [
+              65.24,
+              94.8
+            ]
+          }
+        },
+        "evac_locl": {
+          "MedCap": {
+            "pevac": 0.0109,
+            "evac_ci95": [
+              0.0102,
+              0.0115
+            ],
+            "plocl": 0.0007,
+            "locl_ci95": [
+              0.0006,
+              0.0009
+            ]
+          },
+          "Treated": {
+            "pevac": 0.0106,
+            "evac_ci95": [
+              0.01,
+              0.0113
+            ],
+            "plocl": 0.0007,
+            "locl_ci95": [
+              0.0006,
+              0.0009
+            ]
+          },
+          "Untreated": {
+            "pevac": 0.2035,
+            "evac_ci95": [
+              0.2009,
+              0.2059
+            ],
+            "plocl": 0.0033,
+            "locl_ci95": [
+              0.003,
+              0.0037
+            ]
+          }
+        }
+      },
+      "180 day 6 crew DRM": {
+        "duration_days": 180,
+        "crew": [
+          {
+            "id": "Crew 1",
+            "sex": "male",
+            "cac": false,
+            "crowns": false,
+            "contacts": true,
+            "prior_abdominal_surgery": false,
+            "num_evas": 0
+          },
+          {
+            "id": "Crew 2",
+            "sex": "male",
+            "cac": true,
+            "crowns": false,
+            "contacts": false,
+            "prior_abdominal_surgery": false,
+            "num_evas": 3
+          },
+          {
+            "id": "Crew 3",
+            "sex": "female",
+            "cac": false,
+            "crowns": false,
+            "contacts": true,
+            "prior_abdominal_surgery": false,
+            "num_evas": 3
+          },
+          {
+            "id": "Crew 4",
+            "sex": "female",
+            "cac": false,
+            "crowns": true,
+            "contacts": false,
+            "prior_abdominal_surgery": true,
+            "num_evas": 0
+          },
+          {
+            "id": "Crew 5",
+            "sex": "male",
+            "cac": false,
+            "crowns": false,
+            "contacts": true,
+            "prior_abdominal_surgery": false,
+            "num_evas": 0
+          },
+          {
+            "id": "Crew 6",
+            "sex": "male",
+            "cac": false,
+            "crowns": true,
+            "contacts": false,
+            "prior_abdominal_surgery": false,
+            "num_evas": 0
+          }
+        ],
+        "orbit_regime": "leo",
+        "tme": {
+          "MedCap": {
+            "mean": 104.18,
+            "ci95": [
+              85.0,
+              124.0
+            ]
+          },
+          "Treated": {
+            "mean": 104.21,
+            "ci95": [
+              85.0,
+              124.0
+            ]
+          },
+          "Untreated": {
+            "mean": 97.14,
+            "ci95": [
+              73.0,
+              120.0
+            ]
+          }
+        },
+        "chi": {
+          "MedCap": {
+            "mean": 95.01,
+            "ci95": [
+              84.43,
+              98.49
+            ]
+          },
+          "Treated": {
+            "mean": 95.05,
+            "ci95": [
+              84.59,
+              98.5
+            ]
+          },
+          "Untreated": {
+            "mean": 60.72,
+            "ci95": [
+              45.02,
+              72.46
+            ]
+          }
+        },
+        "evac_locl": {
+          "MedCap": {
+            "pevac": 0.0547,
+            "evac_ci95": [
+              0.0532,
+              0.056
+            ],
+            "plocl": 0.0049,
+            "locl_ci95": [
+              0.0045,
+              0.0054
+            ]
+          },
+          "Treated": {
+            "pevac": 0.0468,
+            "evac_ci95": [
+              0.0454,
+              0.0481
+            ],
+            "plocl": 0.0048,
+            "locl_ci95": [
+              0.0044,
+              0.0053
+            ]
+          },
+          "Untreated": {
+            "pevac": 0.6469,
+            "evac_ci95": [
+              0.6439,
+              0.6498
+            ],
+            "plocl": 0.0194,
+            "locl_ci95": [
+              0.0185,
+              0.0202
+            ]
+          }
+        }
+      },
+      "365 day 4 crew DRM": {
+        "duration_days": 365,
+        "crew": [
+          {
+            "id": "Crew 1",
+            "sex": "male",
+            "cac": false,
+            "crowns": true,
+            "contacts": false,
+            "prior_abdominal_surgery": false,
+            "num_evas": 0
+          },
+          {
+            "id": "Crew 2",
+            "sex": "male",
+            "cac": true,
+            "crowns": false,
+            "contacts": false,
+            "prior_abdominal_surgery": false,
+            "num_evas": 0
+          },
+          {
+            "id": "Crew 3",
+            "sex": "female",
+            "cac": false,
+            "crowns": false,
+            "contacts": true,
+            "prior_abdominal_surgery": false,
+            "num_evas": 0
+          },
+          {
+            "id": "Crew 4",
+            "sex": "female",
+            "cac": false,
+            "crowns": false,
+            "contacts": false,
+            "prior_abdominal_surgery": true,
+            "num_evas": 0
+          }
+        ],
+        "orbit_regime": "mars",
+        "tme": {
+          "MedCap": {
+            "mean": 126.79,
+            "ci95": [
+              103.0,
+              150.0
+            ]
+          },
+          "Treated": {
+            "mean": 126.98,
+            "ci95": [
+              103.0,
+              150.0
+            ]
+          },
+          "Untreated": {
+            "mean": 109.78,
+            "ci95": [
+              69.0,
+              143.0
+            ]
+          }
+        },
+        "chi": {
+          "MedCap": {
+            "mean": 93.02,
+            "ci95": [
+              76.17,
+              98.32
+            ]
+          },
+          "Treated": {
+            "mean": 93.36,
+            "ci95": [
+              76.69,
+              98.43
+            ]
+          },
+          "Untreated": {
+            "mean": 41.44,
+            "ci95": [
+              25.63,
+              54.39
+            ]
+          }
+        },
+        "evac_locl": {
+          "MedCap": {
+            "pevac": 0.0755,
+            "evac_ci95": [
+              0.0737,
+              0.0771
+            ],
+            "plocl": 0.0059,
+            "locl_ci95": [
+              0.0054,
+              0.0063
+            ]
+          },
+          "Treated": {
+            "pevac": 0.0521,
+            "evac_ci95": [
+              0.0507,
+              0.0535
+            ],
+            "plocl": 0.0059,
+            "locl_ci95": [
+              0.0054,
+              0.0063
+            ]
+          },
+          "Untreated": {
+            "pevac": 0.7393,
+            "evac_ci95": [
+              0.7365,
+              0.742
+            ],
+            "plocl": 0.0239,
+            "locl_ci95": [
+              0.0229,
+              0.0248
+            ]
+          }
+        }
+      },
+      "730 day 4 crew DRM": {
+        "duration_days": 730,
+        "crew": [
+          {
+            "id": "Crew 1",
+            "sex": "male",
+            "cac": false,
+            "crowns": true,
+            "contacts": false,
+            "prior_abdominal_surgery": false,
+            "num_evas": 0
+          },
+          {
+            "id": "Crew 2",
+            "sex": "male",
+            "cac": true,
+            "crowns": false,
+            "contacts": false,
+            "prior_abdominal_surgery": false,
+            "num_evas": 0
+          },
+          {
+            "id": "Crew 3",
+            "sex": "female",
+            "cac": false,
+            "crowns": false,
+            "contacts": true,
+            "prior_abdominal_surgery": false,
+            "num_evas": 0
+          },
+          {
+            "id": "Crew 4",
+            "sex": "female",
+            "cac": false,
+            "crowns": false,
+            "contacts": false,
+            "prior_abdominal_surgery": true,
+            "num_evas": 0
+          }
+        ],
+        "orbit_regime": "mars",
+        "tme": {
+          "MedCap": {
+            "mean": 237.43,
+            "ci95": [
+              190.0,
+              273.0
+            ]
+          },
+          "Treated": {
+            "mean": 239.62,
+            "ci95": [
+              195.0,
+              274.0
+            ]
+          },
+          "Untreated": {
+            "mean": 180.36,
+            "ci95": [
+              94.0,
+              253.0
+            ]
+          }
+        },
+        "chi": {
+          "MedCap": {
+            "mean": 86.0,
+            "ci95": [
+              68.28,
+              94.89
+            ]
+          },
+          "Treated": {
+            "mean": 90.39,
+            "ci95": [
+              72.11,
+              97.38
+            ]
+          },
+          "Untreated": {
+            "mean": 23.78,
+            "ci95": [
+              14.0,
+              32.58
+            ]
+          }
+        },
+        "evac_locl": {
+          "MedCap": {
+            "pevac": 0.2121,
+            "evac_ci95": [
+              0.2096,
+              0.2146
+            ],
+            "plocl": 0.0126,
+            "locl_ci95": [
+              0.0119,
+              0.0133
+            ]
+          },
+          "Treated": {
+            "pevac": 0.0951,
+            "evac_ci95": [
+              0.0934,
+              0.0969
+            ],
+            "plocl": 0.0124,
+            "locl_ci95": [
+              0.0117,
+              0.0131
+            ]
+          },
+          "Untreated": {
+            "pevac": 0.9243,
+            "evac_ci95": [
+              0.9227,
+              0.9259
+            ],
+            "plocl": 0.0425,
+            "locl_ci95": [
+              0.0413,
+              0.0439
+            ]
+          }
+        }
+      },
+      "1195 day 4 crew DRM": {
+        "duration_days": 1195,
+        "crew": [
+          {
+            "id": "Crew 1",
+            "sex": "male",
+            "cac": false,
+            "crowns": true,
+            "contacts": false,
+            "prior_abdominal_surgery": false,
+            "num_evas": 0
+          },
+          {
+            "id": "Crew 2",
+            "sex": "male",
+            "cac": true,
+            "crowns": false,
+            "contacts": false,
+            "prior_abdominal_surgery": false,
+            "num_evas": 0
+          },
+          {
+            "id": "Crew 3",
+            "sex": "female",
+            "cac": false,
+            "crowns": false,
+            "contacts": true,
+            "prior_abdominal_surgery": false,
+            "num_evas": 0
+          },
+          {
+            "id": "Crew 4",
+            "sex": "female",
+            "cac": false,
+            "crowns": false,
+            "contacts": false,
+            "prior_abdominal_surgery": true,
+            "num_evas": 0
+          }
+        ],
+        "orbit_regime": "mars",
+        "tme": {
+          "MedCap": {
+            "mean": 369.95,
+            "ci95": [
+              285.0,
+              424.0
+            ]
+          },
+          "Treated": {
+            "mean": 381.22,
+            "ci95": [
+              301.0,
+              429.0
+            ]
+          },
+          "Untreated": {
+            "mean": 244.04,
+            "ci95": [
+              106.0,
+              376.0
+            ]
+          }
+        },
+        "chi": {
+          "MedCap": {
+            "mean": 72.35,
+            "ci95": [
+              55.04,
+              84.16
+            ]
+          },
+          "Treated": {
+            "mean": 86.87,
+            "ci95": [
+              67.72,
+              95.75
+            ]
+          },
+          "Untreated": {
+            "mean": 14.82,
+            "ci95": [
+              8.64,
+              20.52
+            ]
+          }
+        },
+        "evac_locl": {
+          "MedCap": {
+            "pevac": 0.433,
+            "evac_ci95": [
+              0.43,
+              0.4358
+            ],
+            "plocl": 0.0214,
+            "locl_ci95": [
+              0.0206,
+              0.0224
+            ]
+          },
+          "Treated": {
+            "pevac": 0.1436,
+            "evac_ci95": [
+              0.1415,
+              0.1458
+            ],
+            "plocl": 0.0209,
+            "locl_ci95": [
+              0.02,
+              0.0217
+            ]
+          },
+          "Untreated": {
+            "pevac": 0.984,
+            "evac_ci95": [
+              0.9832,
+              0.9848
+            ],
+            "plocl": 0.0571,
+            "locl_ci95": [
+              0.0558,
+              0.0585
+            ]
+          }
+        }
+      }
+    }
+  },
+  "orion_medkit_benchmarks": {
+    "S-20180815-406_orion_21day": {
+      "duration_days": 21,
+      "orbit_regime": "cislunar",
+      "crew": [
+        {
+          "id": "Crew 1",
+          "sex": "male",
+          "crowns": true,
+          "num_evas": 0,
+          "cac": true,
+          "contacts": true,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 2",
+          "sex": "male",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": true,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 3",
+          "sex": "male",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": false,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 4",
+          "sex": "female",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": true,
+          "contacts": false,
+          "prior_abdominal_surgery": true
+        }
+      ],
+      "excluded_conditions": [
+        "abdominal-injury-cliff.pdf",
+        "acute-compartment-syndrome-cliff.pdf",
+        "chest-injury-cliff.pdf",
+        "elbow-dislocation-cliff.pdf",
+        "head-injury-cliff.pdf",
+        "hip-proximal-femur-fracture-cliff.pdf",
+        "lower-extremity-le-stress-fracture-cliff.pdf",
+        "lumbar-spine-fracture-cliff.pdf",
+        "shoulder-dislocation-cliff.pdf",
+        "neurogenic-shock-cliff.pdf",
+        "traumatic-hypovolemic-shock-cliff.pdf",
+        "visual-impairment-and-or-increased-intracranial-pressure-viipspace-adaptation-cliff.pdf",
+        "barotrauma-ear-sinus-block-cliff.pdf"
+      ],
+      "depression_bc_only": true,
+      "node3_fire_rates": {
+        "burns_secondary_to_fire": {
+          "rate_per_py": 0.00613,
+          "wc_evac_override": 0.0486
+        },
+        "smoke_inhalation": {
+          "rate_per_py": 0.00613,
+          "wc_evac_override": 0.0486
+        }
+      },
+      "kit_20lb_13721cc": {
+        "ABILIFY (ARIPIPRAZOLE) 5 MG": 0.0,
+        "ABILIFY (ARIPIPRAZOLE) 7.5 MG/ML, 1.3 ML": 0.0,
+        "ABSORBABLE SUTURE 3.0": 2.0,
+        "ACE BANDAGE 2 INCHES": 1.0,
+        "ACE BANDAGE 3 INCHES": 1.0,
+        "ACE BANDAGE 4 INCHES": 1.0,
+        "ADRENALINE (EPINEPHRINE 1:10000) 10ML": 0.0,
+        "AED": 0.0,
+        "AFRIN (OXYMETAZOLINE) 0.05% 15ML BOTTLE": 1.0,
+        "ALBUTEROL INHALER (PROVENTIL) 90 MCG, 6.7 GM": 1.0,
+        "AMBIEN 10MG TABLET": 11.0,
+        "AMBU BAG AND MASK": 0.0,
+        "AMOXICILLIN 500 MG CAPSULE": 22.0,
+        "ANTIVERT (MECLIZINE) 25 MG": 0.0,
+        "ASPIRIN 325MG TAB.": 1.0,
+        "ATIVAN (LORAZEPAM) 1 MG TABLET": 31.0,
+        "ATROPINE 1 MG, 10ML SYRINGE.": 0.0,
+        "BACITRACIN 500 UNITS/GM. 28 GM TUBE": 1.0,
+        "BACTRIM DS (SULFAMETHOXAZOLE/TRIMETHOPRIM) 800 MG/160 MG TABLET": 40.0,
+        "BANDAID (2X3)": 0.0,
+        "BANDAID (KNUCKLE)": 0.0,
+        "BANDAID DOT": 0.0,
+        "BANDAID STRIP": 0.0,
+        "BENADRYL 25 MG CAPSULE": 26.0,
+        "BENADRYL 50 MG/ML, 1ML INJECTABLE": 1.0,
+        "BENZOCAINE SWAB STICK ORAL 20%, 0.15 ML SWAB": 0.0,
+        "BIOHAZARD TRASH BAG": 0.0,
+        "BLOOD OXIMETER": 1.0,
+        "BLOOD PRESSURE /ECG MONITOR": 0.0,
+        "BLOOD PRESSURE CUFF - LARGE": 0.0,
+        "BLOOD PRESSURE CUFF - SMALL": 0.0,
+        "BOUGIE ET TUBE INTRODUCER": 0.0,
+        "BURN BANDAGE": 0.0,
+        "BZK WIPES": 0.0,
+        "CAMERA": 0.0,
+        "CIPROFLOXACIN AND DEXAMETHASONE (CIPRODEX) 3%,7%, 7.5 ML BOTTLE": 1.0,
+        "CLARITIN (LORATADINE)10MG TABLET": 0.0,
+        "CLEAR BANDAGE": 0.0,
+        "CLEOCIN (CLINDAMYCIN) 300MG": 21.0,
+        "CMRS": 0.0,
+        "COTTON BALLS": 0.0,
+        "COTTON PELLET": 0.0,
+        "COTTON SWABS": 0.0,
+        "CYCLOPENTOLATE 2% 15ML BOTTLE.": 1.0,
+        "DCS EXAMINATION SCORECARD": 0.0,
+        "DEBROX FOR EARWAX (CARBAMIDE PEROXIDE) 6.5% 15ML BOTTLE": 0.0,
+        "DENTAL ADHESIVE (76 GRAMS)": 1.0,
+        "DENTAL ADHESIVE TIP": 1.0,
+        "DENTAL AMALGAM FILE": 0.0,
+        "DENTAL CARVER FILE (G)": 1.0,
+        "DENTAL CROWN REMOVER": 0.0,
+        "DENTAL ELEVATOR - 301 (1)": 1.0,
+        "DENTAL ELEVATOR - 34S (J)": 1.0,
+        "DENTAL EUGENOL ANESTHETIC 1ML ORAL SYRINGE": 2.0,
+        "DENTAL EXPLORER/PROBE (E)": 1.0,
+        "DENTAL FORCEPS-10S (A)": 0.0,
+        "DENTAL FORCEPS-151A (B)": 0.0,
+        "DENTAL FORCEPS-17 (C)": 0.0,
+        "DENTAL MIRROR (H)": 1.0,
+        "DENTAL SYRINGE (TUBEX)": 0.0,
+        "DERMABOND APPLICATOR 0.5ML": 1.0,
+        "DEXAMETHASONE (DECADRON) 10MG INJECTABLE": 1.0,
+        "DIAMOX (ACETAZOLAMIDE) 250 MG TABLETS": 6.0,
+        "DIFLUCAN (FLUCONAZOLE) 150 MG": 1.0,
+        "DILANTIN (PHENYTOIN) 300MG CAPSULES": 6.0,
+        "DILAUDID (HYDROMORPHONE) 2MG/ML, 1ML SYRINGE": 6.0,
+        "DISPOSABLE OTOSCOPE SPECULA": 0.0,
+        "DULCOLAX (BISACODYL) TABLET 5MG": 14.0,
+        "EAR CURETTE": 0.0,
+        "EAR WICK": 2.0,
+        "EFFEXOR XR (VENLAFAXINE XR) 75 MG CAPSULES": 0.0,
+        "ENDOTRACHEAL STYLET": 0.0,
+        "EPIPEN 1:1000": 1.0,
+        "EPT": 1.0,
+        "ERTAPENEM 1GM": 6.0,
+        "ERYTHROMYCIN OINTMENT 0.5%, 3.5 GM TUBE": 1.0,
+        "ESTROGEN 1.25 MG TABLETS": 7.0,
+        "ETHINYL ESTRADIOL/NORGESTREL 0.05 MG/0.5 MG": 0.0,
+        "EYE SHIELD": 0.0,
+        "EYE SIMULATOR CORNEA": 0.0,
+        "EYE WASH GOGGLES & TUBING": 1.0,
+        "EYEWASH WASTE WATER BAG": 3.0,
+        "FINGER SPLINT": 1.0,
+        "FLAGYL (METRONIDAZOLE) 500MG": 30.0,
+        "FLUOCINONIDE 0.05%, 30GM TUBE": 1.0,
+        "FLUORESCEIN 1MG STRIPS": 6.0,
+        "FLUTICASONE 220MCG, 12GM INHALER": 0.0,
+        "FOAM ELECTRODES": 10.0,
+        "G1 CAMCORDER": 0.0,
+        "GAUZE PADS (4X4)": 0.0,
+        "HEIMLICH MANEUVER": 1.0,
+        "HEMOSTATS": 0.0,
+        "HOT AND COLD PAD": 0.0,
+        "ILMA CUE CARD": 1.0,
+        "ILMA ENDOTRACHEAL TUBE 7.0/7.5 & ENDOTRACHEAL TUBE 7.0/8.0": 1.0,
+        "ILMA HARDWARE": 0.0,
+        "ILMA STABILIZING ROD": 1.0,
+        "ILMA SYRINGE": 0.0,
+        "IMODIUM (LOPERAMIDE HCL) 2 MG TABLET": 24.0,
+        "INTRAOSSEOUS DEVICE STARTER KIT": 1.0,
+        "INTRAOSSEOUS INJECTION DEVICE": 1.0,
+        "IODINE SWAB STICK": 0.0,
+        "IV ADMINISTRATION SET": 2.0,
+        "IV CAP": 2.0,
+        "IV CATHETER (14G)": 0.0,
+        "IV CATHETER (18G)": 2.0,
+        "IV CATHETER (20G)": 2.0,
+        "IV CATHETER (22G)": 1.0,
+        "IV FLUID 1L (1000ML)": 2.0,
+        "IV PRESSURE INFUSER": 1.0,
+        "KETAMINE 50 MG/ML, 10 ML MULTI DOSE VIAL": 1.0,
+        "LARYNGOSCOPE (BLADE)": 0.0,
+        "LARYNGOSCOPE HANDLE": 0.0,
+        "LEVAQUIN (LEVOFLOXACIN) 500MG": 0.0,
+        "LIDOCAINE (XYLOCAINE) CARDIAC 2% (20MG/ML) 5ML SYRINGE": 0.0,
+        "LIDOCAINE (XYLOCAINE) PLAIN 1%, 10ML MULTI DOSE VIAL": 1.0,
+        "LIDOCAINE JELLY 2% 30ML TUBE": 2.0,
+        "LIDOCAINE W/ EPINEPHRINE (XYLOCAINE) 2%, 2-ML UNITS 1:100,000 EPI, 20 ML. MULTI DOSE VIALS.": 1.0,
+        "LOPRESSOR (METOPROLOL) 50 MG": 60.0,
+        "LOTRIMIN AF CREAM (CLOTRIMAZOLE) 1%, 30GM TUBE": 2.0,
+        "MAXIMUM ABSORBENCY GARMENT (MAG)": 0.0,
+        "MEDICAL TAPE": 0.0,
+        "MELATONIN 3 MG": 0.0,
+        "MIRROR": 0.0,
+        "MOTRIN (IBUPROFEN) 400MG": 52.0,
+        "MOXIFLOXACIN (AVELOX) 0.5%, 3ML BOTTLE": 1.0,
+        "MUPIROCIN (BACTROBAN) 2%, 22 GM TUBE": 2.0,
+        "NASAL AIRWAY 6MM": 0.0,
+        "NASAL AIRWAY 7MM": 0.0,
+        "NASAL PACKING (POSTERIOR NASAL PACKING)": 1.0,
+        "NEEDLE (23G)": 0.0,
+        "NEEDLE [25G]": 1.0,
+        "NEEDLE DRIVER (AA)": 1.0,
+        "NEEDLE PLASTIC": 0.0,
+        "NITRILE GLOVES (LARGE, MEDIUM, AND SMALL) (PAIR)": 0.0,
+        "NITROGLYCERIN TABLET 0.4MG": 10.0,
+        "NONSTICK BANDAGE (TELFA PADS)": 0.0,
+        "NYLON SUTURE 2.0": 2.0,
+        "NYLON SUTURE 5.0": 0.0,
+        "ORAL AIRWAY": 0.0,
+        "OTOSCOPE HANDLE": 1.0,
+        "OTOSCOPE HEAD": 1.0,
+        "OTOSCOPE USB CABLE": 1.0,
+        "OXYGEN MASK - RESUSCITATION MASK": 0.0,
+        "OXYGEN TUBING": 0.0,
+        "PANOPTIC OPHTHALMOSCOPE": 1.0,
+        "PENLIGHT": 1.0,
+        "PEPTO-BISMOL 262MG CHEWABLE TABS": 6.0,
+        "PHENERGAN (PROMETHAZINE TABLET) 25 MG": 4.0,
+        "PREDNISONE 20 MG": 4.0,
+        "PRILOSEC 20MG": 0.0,
+        "PROMETHAZINE INJECTABLE (PHENERGAN) 50MG/ML SINGLE DOSE VIAL": 2.0,
+        "PROPARACAINE EYE DROPS 0.5%, 15ML BOTTLE": 0.0,
+        "PROVIGIL (MODAFINIL) 200 MG TABLETS": 0.0,
+        "PSYCHOTHERAPY": 1.0,
+        "REFRESH ARTIFICIAL TEARS (CARBOXYMETHYLCELLULOSE) 0.5%, 0.4ML BOTTLE": 6.0,
+        "REFRESH EYE OINTMENT (PETROLATUM WHITE AND MINERAL OIL) 42.5%; 57.3%, 3.5GM": 0.0,
+        "ROBINUL (GLYCOPYRROLATE) 0.2MG/ML": 0.0,
+        "ROCEPHIN (CEFTRIAXONE) 1 GM": 0.0,
+        "ROLLED GAUZE": 0.0,
+        "SALINE NOSE SPRAY 22ML BOTTLE": 0.0,
+        "SAM SPLINT-LEG/ARM SPLINT": 1.0,
+        "SCALPEL #11 (SCALPEL BLADE & HANDLE)": 1.0,
+        "SCISSORS - TRAUMA": 0.0,
+        "SHARPS CONTAINER": 0.0,
+        "SILVER NITRATE STICK 75%/25%": 0.0,
+        "SKIN STAPLE REMOVER": 1.0,
+        "SKIN STAPLER": 1.0,
+        "SMOOTH FORCEPS": 1.0,
+        "SPACE ANTICIPATION GLASSES": 0.0,
+        "SPACE STATION EYE WASH": 1.0,
+        "STERILE GLOVES (LARGE, MEDIUM, AND SMALL) (PAIR)": 0.0,
+        "STERILE WATER 10 ML VIAL": 0.0,
+        "STETHOSCOPE": 1.0,
+        "STETHOSCOPE EAR PIECES": 0.0,
+        "SUCTION CARTRIDGE": 0.0,
+        "SUCTION DEVICE": 1.0,
+        "SUCTION DEVICE COLLECTION BAG": 0.0,
+        "SUCTION DEVICE SYRINGE": 1.0,
+        "SUCTION TIP - MOUTH (CURETTE)": 0.0,
+        "SUCTION TUBING - ENDOTRACHEAL TUBE": 0.0,
+        "SUCTION TUBING - GASTRIC TUBE": 0.0,
+        "SUDAFED (PSEUDOEPHEDRINE) 30MG": 0.0,
+        "SUDAFED 12 HOUR (PSEUDOEPHEDRINE) 120 MG": 6.0,
+        "SURGICAL LUBRICANT": 0.0,
+        "SURGICAL TOOLS KIT": 0.0,
+        "SUTURE SCISSORS (BB)": 0.0,
+        "SYRINGE (10CC)": 3.0,
+        "SYRINGE (35CC)": 0.0,
+        "SYRINGE (3CC)": 2.0,
+        "SYRINGE (5CC)": 0.0,
+        "SYRINGE (60ML)": 1.0,
+        "TAMSULOSIN 0.4 MG TABLET": 10.0,
+        "TEMPORARY TOOTH FILLING": 0.0,
+        "THERMOMETER": 0.0,
+        "TOBRAMYCIN AND DEXAMETHASONE 0.3%; 0.1%, 10ML BOTTLE": 0.0,
+        "TONGUE DEPRESSOR": 0.0,
+        "TONOMETER": 0.0,
+        "TONOMETER TIP COVER": 0.0,
+        "TOOTHED FORCEPS (EE)": 0.0,
+        "TORADOL (KETOROLAC) 30MG/ML, 2ML SINGLE DOSE VIAL": 4.0,
+        "TOURNIQUET": 1.0,
+        "TROPICAMIDE 1%": 0.0,
+        "TYLENOL (ACETAMINOPHEN) 325 MG": 91.0,
+        "ULTRASOUND GEL": 3.0,
+        "ULTRASOUND MACHINE": 0.0,
+        "URINARY COLLECTION BAG (LEG BAG)": 2.0,
+        "URINE CATHETER COUDE": 0.0,
+        "URINE CATHETER FOLEY": 0.0,
+        "URINE CATHETER SHORT": 3.0,
+        "URINE CATHETER STRAIGHT": 3.0,
+        "URINE CHEMSTRIPS": 9.0,
+        "URINE COLOR CHART": 0.0,
+        "VALACYCLOVIR 1 GM TABLET": 21.0,
+        "VALIUM (DIAZEPAM) 5 MG/ML, 2 ML SYRINGE": 1.0,
+        "VARIABLE OXYGEN SYSTEM": 1.0,
+        "VICODIN HP (HYDROCODONE/ ACETAMINOPHEN HP) 10 MG/660 MG": 36.0,
+        "VOS INTUBATED PATIENT HARDWARE (VENTILATOR/RESPIRATOR)": 0.0,
+        "WATER": 0.0,
+        "WOUND PACKING": 0.0,
+        "ZANTAC (RANITIDINE) 150 MG": 4.0,
+        "ZIPRASIDONE (GEODON 20MG/ML)": 0.0,
+        "ZITHROMAX (AZITHROMYCIN) 250 MG": 12.0,
+        "ZOFRAN (ONDANSETRON) 8 MG TABLET": 12.0,
+        "ZOLOFT (SERTRALINE) 50 MG": 20.0,
+        "ZYRTEC (CETIRIZINE) 10 MG TABLET": 0.0
+      },
+      "kit_20lb_inf_vol": {
+        "ABILIFY (ARIPIPRAZOLE) 5 MG": 0.0,
+        "ABILIFY (ARIPIPRAZOLE) 7.5 MG/ML, 1.3 ML": 0.0,
+        "ABSORBABLE SUTURE 3.0": 2.0,
+        "ACE BANDAGE 2 INCHES": 1.0,
+        "ACE BANDAGE 3 INCHES": 1.0,
+        "ACE BANDAGE 4 INCHES": 1.0,
+        "ADRENALINE (EPINEPHRINE 1:10000) 10ML": 0.0,
+        "AED": 0.0,
+        "AFRIN (OXYMETAZOLINE) 0.05% 15ML BOTTLE": 1.0,
+        "ALBUTEROL INHALER (PROVENTIL) 90 MCG, 6.7 GM": 2.0,
+        "AMBIEN 10MG TABLET": 11.0,
+        "AMBU BAG AND MASK": 0.0,
+        "AMOXICILLIN 500 MG CAPSULE": 22.0,
+        "ANTIVERT (MECLIZINE) 25 MG": 0.0,
+        "ASPIRIN 325MG TAB.": 1.0,
+        "ATIVAN (LORAZEPAM) 1 MG TABLET": 42.0,
+        "ATROPINE 1 MG, 10ML SYRINGE.": 0.0,
+        "BACITRACIN 500 UNITS/GM. 28 GM TUBE": 1.0,
+        "BACTRIM DS (SULFAMETHOXAZOLE/TRIMETHOPRIM) 800 MG/160 MG TABLET": 40.0,
+        "BANDAID (2X3)": 0.0,
+        "BANDAID (KNUCKLE)": 0.0,
+        "BANDAID DOT": 0.0,
+        "BANDAID STRIP": 0.0,
+        "BENADRYL 25 MG CAPSULE": 26.0,
+        "BENADRYL 50 MG/ML, 1ML INJECTABLE": 1.0,
+        "BENZOCAINE SWAB STICK ORAL 20%, 0.15 ML SWAB": 0.0,
+        "BIOHAZARD TRASH BAG": 0.0,
+        "BLOOD OXIMETER": 1.0,
+        "BLOOD PRESSURE /ECG MONITOR": 0.0,
+        "BLOOD PRESSURE CUFF - LARGE": 0.0,
+        "BLOOD PRESSURE CUFF - SMALL": 0.0,
+        "BOUGIE ET TUBE INTRODUCER": 0.0,
+        "BURN BANDAGE": 0.0,
+        "BZK WIPES": 0.0,
+        "CAMERA": 0.0,
+        "CIPROFLOXACIN AND DEXAMETHASONE (CIPRODEX) 3%,7%, 7.5 ML BOTTLE": 1.0,
+        "CLARITIN (LORATADINE)10MG TABLET": 0.0,
+        "CLEAR BANDAGE": 0.0,
+        "CLEOCIN (CLINDAMYCIN) 300MG": 21.0,
+        "CMRS": 0.0,
+        "COTTON BALLS": 0.0,
+        "COTTON PELLET": 0.0,
+        "COTTON SWABS": 0.0,
+        "CYCLOPENTOLATE 2% 15ML BOTTLE.": 1.0,
+        "DCS EXAMINATION SCORECARD": 0.0,
+        "DEBROX FOR EARWAX (CARBAMIDE PEROXIDE) 6.5% 15ML BOTTLE": 0.0,
+        "DENTAL ADHESIVE (76 GRAMS)": 1.0,
+        "DENTAL ADHESIVE TIP": 1.0,
+        "DENTAL AMALGAM FILE": 0.0,
+        "DENTAL CARVER FILE (G)": 1.0,
+        "DENTAL CROWN REMOVER": 0.0,
+        "DENTAL ELEVATOR - 301 (1)": 1.0,
+        "DENTAL ELEVATOR - 34S (J)": 1.0,
+        "DENTAL EUGENOL ANESTHETIC 1ML ORAL SYRINGE": 2.0,
+        "DENTAL EXPLORER/PROBE (E)": 1.0,
+        "DENTAL FORCEPS-10S (A)": 1.0,
+        "DENTAL FORCEPS-151A (B)": 1.0,
+        "DENTAL FORCEPS-17 (C)": 1.0,
+        "DENTAL MIRROR (H)": 1.0,
+        "DENTAL SYRINGE (TUBEX)": 0.0,
+        "DERMABOND APPLICATOR 0.5ML": 1.0,
+        "DEXAMETHASONE (DECADRON) 10MG INJECTABLE": 1.0,
+        "DIAMOX (ACETAZOLAMIDE) 250 MG TABLETS": 6.0,
+        "DIFLUCAN (FLUCONAZOLE) 150 MG": 1.0,
+        "DILANTIN (PHENYTOIN) 300MG CAPSULES": 6.0,
+        "DILAUDID (HYDROMORPHONE) 2MG/ML, 1ML SYRINGE": 6.0,
+        "DISPOSABLE OTOSCOPE SPECULA": 0.0,
+        "DULCOLAX (BISACODYL) TABLET 5MG": 16.0,
+        "EAR CURETTE": 0.0,
+        "EAR WICK": 2.0,
+        "EFFEXOR XR (VENLAFAXINE XR) 75 MG CAPSULES": 0.0,
+        "ENDOTRACHEAL STYLET": 1.0,
+        "EPIPEN 1:1000": 1.0,
+        "EPT": 1.0,
+        "ERTAPENEM 1GM": 6.0,
+        "ERYTHROMYCIN OINTMENT 0.5%, 3.5 GM TUBE": 1.0,
+        "ESTROGEN 1.25 MG TABLETS": 7.0,
+        "ETHINYL ESTRADIOL/NORGESTREL 0.05 MG/0.5 MG": 0.0,
+        "EYE SHIELD": 0.0,
+        "EYE SIMULATOR CORNEA": 0.0,
+        "EYE WASH GOGGLES & TUBING": 1.0,
+        "EYEWASH WASTE WATER BAG": 3.0,
+        "FINGER SPLINT": 1.0,
+        "FLAGYL (METRONIDAZOLE) 500MG": 30.0,
+        "FLUOCINONIDE 0.05%, 30GM TUBE": 1.0,
+        "FLUORESCEIN 1MG STRIPS": 6.0,
+        "FLUTICASONE 220MCG, 12GM INHALER": 0.0,
+        "FOAM ELECTRODES": 10.0,
+        "G1 CAMCORDER": 0.0,
+        "GAUZE PADS (4X4)": 0.0,
+        "HEIMLICH MANEUVER": 1.0,
+        "HEMOSTATS": 1.0,
+        "HOT AND COLD PAD": 0.0,
+        "ILMA CUE CARD": 1.0,
+        "ILMA ENDOTRACHEAL TUBE 7.0/7.5 & ENDOTRACHEAL TUBE 7.0/8.0": 1.0,
+        "ILMA HARDWARE": 0.0,
+        "ILMA STABILIZING ROD": 1.0,
+        "ILMA SYRINGE": 0.0,
+        "IMODIUM (LOPERAMIDE HCL) 2 MG TABLET": 24.0,
+        "INTRAOSSEOUS DEVICE STARTER KIT": 1.0,
+        "INTRAOSSEOUS INJECTION DEVICE": 1.0,
+        "IODINE SWAB STICK": 0.0,
+        "IV ADMINISTRATION SET": 2.0,
+        "IV CAP": 2.0,
+        "IV CATHETER (14G)": 0.0,
+        "IV CATHETER (18G)": 2.0,
+        "IV CATHETER (20G)": 2.0,
+        "IV CATHETER (22G)": 1.0,
+        "IV FLUID 1L (1000ML)": 0.0,
+        "IV PRESSURE INFUSER": 1.0,
+        "KETAMINE 50 MG/ML, 10 ML MULTI DOSE VIAL": 1.0,
+        "LARYNGOSCOPE (BLADE)": 0.0,
+        "LARYNGOSCOPE HANDLE": 0.0,
+        "LEVAQUIN (LEVOFLOXACIN) 500MG": 0.0,
+        "LIDOCAINE (XYLOCAINE) CARDIAC 2% (20MG/ML) 5ML SYRINGE": 0.0,
+        "LIDOCAINE (XYLOCAINE) PLAIN 1%, 10ML MULTI DOSE VIAL": 1.0,
+        "LIDOCAINE JELLY 2% 30ML TUBE": 2.0,
+        "LIDOCAINE W/ EPINEPHRINE (XYLOCAINE) 2%, 2-ML UNITS 1:100,000 EPI, 20 ML. MULTI DOSE VIALS.": 1.0,
+        "LOPRESSOR (METOPROLOL) 50 MG": 62.0,
+        "LOTRIMIN AF CREAM (CLOTRIMAZOLE) 1%, 30GM TUBE": 2.0,
+        "MAXIMUM ABSORBENCY GARMENT (MAG)": 0.0,
+        "MEDICAL TAPE": 0.0,
+        "MELATONIN 3 MG": 0.0,
+        "MIRROR": 0.0,
+        "MOTRIN (IBUPROFEN) 400MG": 55.0,
+        "MOXIFLOXACIN (AVELOX) 0.5%, 3ML BOTTLE": 1.0,
+        "MUPIROCIN (BACTROBAN) 2%, 22 GM TUBE": 1.0,
+        "NASAL AIRWAY 6MM": 0.0,
+        "NASAL AIRWAY 7MM": 0.0,
+        "NASAL PACKING (POSTERIOR NASAL PACKING)": 1.0,
+        "NEEDLE (23G)": 0.0,
+        "NEEDLE [25G]": 1.0,
+        "NEEDLE DRIVER (AA)": 1.0,
+        "NEEDLE PLASTIC": 0.0,
+        "NITRILE GLOVES (LARGE, MEDIUM, AND SMALL) (PAIR)": 0.0,
+        "NITROGLYCERIN TABLET 0.4MG": 10.0,
+        "NONSTICK BANDAGE (TELFA PADS)": 0.0,
+        "NYLON SUTURE 2.0": 2.0,
+        "NYLON SUTURE 5.0": 0.0,
+        "ORAL AIRWAY": 0.0,
+        "OTOSCOPE HANDLE": 1.0,
+        "OTOSCOPE HEAD": 1.0,
+        "OTOSCOPE USB CABLE": 1.0,
+        "OXYGEN MASK - RESUSCITATION MASK": 0.0,
+        "OXYGEN TUBING": 0.0,
+        "PANOPTIC OPHTHALMOSCOPE": 1.0,
+        "PENLIGHT": 1.0,
+        "PEPTO-BISMOL 262MG CHEWABLE TABS": 6.0,
+        "PHENERGAN (PROMETHAZINE TABLET) 25 MG": 4.0,
+        "PREDNISONE 20 MG": 4.0,
+        "PRILOSEC 20MG": 0.0,
+        "PROMETHAZINE INJECTABLE (PHENERGAN) 50MG/ML SINGLE DOSE VIAL": 2.0,
+        "PROPARACAINE EYE DROPS 0.5%, 15ML BOTTLE": 0.0,
+        "PROVIGIL (MODAFINIL) 200 MG TABLETS": 0.0,
+        "PSYCHOTHERAPY": 1.0,
+        "REFRESH ARTIFICIAL TEARS (CARBOXYMETHYLCELLULOSE) 0.5%, 0.4ML BOTTLE": 6.0,
+        "REFRESH EYE OINTMENT (PETROLATUM WHITE AND MINERAL OIL) 42.5%; 57.3%, 3.5GM": 0.0,
+        "ROBINUL (GLYCOPYRROLATE) 0.2MG/ML": 0.0,
+        "ROCEPHIN (CEFTRIAXONE) 1 GM": 1.0,
+        "ROLLED GAUZE": 0.0,
+        "SALINE NOSE SPRAY 22ML BOTTLE": 0.0,
+        "SAM SPLINT-LEG/ARM SPLINT": 0.0,
+        "SCALPEL #11 (SCALPEL BLADE & HANDLE)": 1.0,
+        "SCISSORS - TRAUMA": 0.0,
+        "SHARPS CONTAINER": 0.0,
+        "SILVER NITRATE STICK 75%/25%": 0.0,
+        "SKIN STAPLE REMOVER": 1.0,
+        "SKIN STAPLER": 1.0,
+        "SMOOTH FORCEPS": 1.0,
+        "SPACE ANTICIPATION GLASSES": 0.0,
+        "SPACE STATION EYE WASH": 1.0,
+        "STERILE GLOVES (LARGE, MEDIUM, AND SMALL) (PAIR)": 0.0,
+        "STERILE WATER 10 ML VIAL": 0.0,
+        "STETHOSCOPE": 1.0,
+        "STETHOSCOPE EAR PIECES": 0.0,
+        "SUCTION CARTRIDGE": 0.0,
+        "SUCTION DEVICE": 0.0,
+        "SUCTION DEVICE COLLECTION BAG": 0.0,
+        "SUCTION DEVICE SYRINGE": 0.0,
+        "SUCTION TIP - MOUTH (CURETTE)": 0.0,
+        "SUCTION TUBING - ENDOTRACHEAL TUBE": 0.0,
+        "SUCTION TUBING - GASTRIC TUBE": 1.0,
+        "SUDAFED (PSEUDOEPHEDRINE) 30MG": 0.0,
+        "SUDAFED 12 HOUR (PSEUDOEPHEDRINE) 120 MG": 6.0,
+        "SURGICAL LUBRICANT": 0.0,
+        "SURGICAL TOOLS KIT": 0.0,
+        "SUTURE SCISSORS (BB)": 0.0,
+        "SYRINGE (10CC)": 3.0,
+        "SYRINGE (35CC)": 0.0,
+        "SYRINGE (3CC)": 2.0,
+        "SYRINGE (5CC)": 0.0,
+        "SYRINGE (60ML)": 1.0,
+        "TAMSULOSIN 0.4 MG TABLET": 10.0,
+        "TEMPORARY TOOTH FILLING": 0.0,
+        "THERMOMETER": 0.0,
+        "TOBRAMYCIN AND DEXAMETHASONE 0.3%; 0.1%, 10ML BOTTLE": 0.0,
+        "TONGUE DEPRESSOR": 0.0,
+        "TONOMETER": 0.0,
+        "TONOMETER TIP COVER": 0.0,
+        "TOOTHED FORCEPS (EE)": 0.0,
+        "TORADOL (KETOROLAC) 30MG/ML, 2ML SINGLE DOSE VIAL": 4.0,
+        "TOURNIQUET": 1.0,
+        "TROPICAMIDE 1%": 0.0,
+        "TYLENOL (ACETAMINOPHEN) 325 MG": 96.0,
+        "ULTRASOUND GEL": 2.0,
+        "ULTRASOUND MACHINE": 0.0,
+        "URINARY COLLECTION BAG (LEG BAG)": 1.0,
+        "URINE CATHETER COUDE": 0.0,
+        "URINE CATHETER FOLEY": 0.0,
+        "URINE CATHETER SHORT": 3.0,
+        "URINE CATHETER STRAIGHT": 3.0,
+        "URINE CHEMSTRIPS": 9.0,
+        "URINE COLOR CHART": 0.0,
+        "VALACYCLOVIR 1 GM TABLET": 21.0,
+        "VALIUM (DIAZEPAM) 5 MG/ML, 2 ML SYRINGE": 1.0,
+        "VARIABLE OXYGEN SYSTEM": 0.0,
+        "VICODIN HP (HYDROCODONE/ ACETAMINOPHEN HP) 10 MG/660 MG": 36.0,
+        "VOS INTUBATED PATIENT HARDWARE (VENTILATOR/RESPIRATOR)": 0.0,
+        "WATER": 0.0,
+        "WOUND PACKING": 0.0,
+        "ZANTAC (RANITIDINE) 150 MG": 4.0,
+        "ZIPRASIDONE (GEODON 20MG/ML)": 0.0,
+        "ZITHROMAX (AZITHROMYCIN) 250 MG": 12.0,
+        "ZOFRAN (ONDANSETRON) 8 MG TABLET": 12.0,
+        "ZOLOFT (SERTRALINE) 50 MG": 20.0,
+        "ZYRTEC (CETIRIZINE) 10 MG TABLET": 0.0
+      },
+      "outcomes": {
+        "20lb_inf_vol": {
+          "tme": {
+            "mean": 17.69,
+            "ci95": [
+              11.0,
+              25.0
+            ]
+          },
+          "chi": {
+            "mean": 97.2,
+            "ci95": [
+              93.66,
+              98.88
+            ]
+          },
+          "pevac": 0.0065,
+          "evac_ci95": [
+            0.0059,
+            0.007
+          ],
+          "plocl": 0.0005,
+          "locl_ci95": [
+            0.0003,
+            0.0006
+          ]
+        },
+        "20lb_13721cc": {
+          "tme": {
+            "mean": 17.7,
+            "ci95": [
+              11.0,
+              25.0
+            ]
+          },
+          "chi": {
+            "mean": 97.2,
+            "ci95": [
+              93.66,
+              98.87
+            ]
+          },
+          "pevac": 0.0074,
+          "evac_ci95": [
+            0.0068,
+            0.0079
+          ],
+          "plocl": 0.0005,
+          "locl_ci95": [
+            0.0004,
+            0.0007
+          ]
+        }
+      },
+      "top10_evac_inf_vol": [
+        {
+          "scenario": "BEST CASE",
+          "treated": "PARTIAL",
+          "condition": "FINGER DISLOCATION",
+          "category": "INJURY/TRAUMA",
+          "count_100k": 80.0,
+          "pct": 12.27
+        },
+        {
+          "scenario": "WORST CASE",
+          "treated": "PARTIAL",
+          "condition": "SKIN INFECTION",
+          "category": "MEDICAL",
+          "count_100k": 56.0,
+          "pct": 8.59
+        },
+        {
+          "scenario": "WORST CASE",
+          "treated": "PARTIAL",
+          "condition": "URINARY TRACT INFECTION",
+          "category": "MEDICAL",
+          "count_100k": 50.0,
+          "pct": 7.67
+        },
+        {
+          "scenario": "WORST CASE",
+          "treated": "PARTIAL",
+          "condition": "NEPHROLITHIASIS",
+          "category": "MEDICAL",
+          "count_100k": 40.0,
+          "pct": 6.13
+        },
+        {
+          "scenario": "WORST CASE",
+          "treated": "PARTIAL",
+          "condition": "SKIN LACERATION",
+          "category": "INJURY/TRAUMA",
+          "count_100k": 37.0,
+          "pct": 5.67
+        },
+        {
+          "scenario": "WORST CASE",
+          "treated": "PARTIAL",
+          "condition": "ACUTE SINUSITIS",
+          "category": "MEDICAL",
+          "count_100k": 28.0,
+          "pct": 4.29
+        },
+        {
+          "scenario": "WORST CASE",
+          "treated": "PARTIAL",
+          "condition": "HEADACHE (SPACE ADAPTATION)",
+          "category": "MEDICAL",
+          "count_100k": 27.0,
+          "pct": 4.14
+        },
+        {
+          "scenario": "WORST CASE",
+          "treated": "PARTIAL",
+          "condition": "DENTAL ABSCESS",
+          "category": "MEDICAL",
+          "count_100k": 27.0,
+          "pct": 4.14
+        },
+        {
+          "scenario": "WORST CASE",
+          "treated": "PARTIAL",
+          "condition": "DIARRHEA",
+          "category": "MEDICAL",
+          "count_100k": 26.0,
+          "pct": 3.99
+        },
+        {
+          "scenario": "WORST CASE",
+          "treated": "PARTIAL",
+          "condition": "DENTAL EXPOSED PULP",
+          "category": "MEDICAL",
+          "count_100k": 26.0,
+          "pct": 3.99
+        }
+      ],
+      "top10_evac_13721cc": [
+        {
+          "scenario": "BEST CASE",
+          "treated": "PARTIAL",
+          "condition": "FINGER DISLOCATION",
+          "category": "INJURY/TRAUMA",
+          "count_100k": 98.0,
+          "pct": 13.23
+        },
+        {
+          "scenario": "WORST CASE",
+          "treated": "PARTIAL",
+          "condition": "SKIN INFECTION",
+          "category": "MEDICAL",
+          "count_100k": 43.0,
+          "pct": 5.8
+        },
+        {
+          "scenario": "WORST CASE",
+          "treated": "PARTIAL",
+          "condition": "NEPHROLITHIASIS",
+          "category": "MEDICAL",
+          "count_100k": 41.0,
+          "pct": 5.53
+        },
+        {
+          "scenario": "WORST CASE",
+          "treated": "PARTIAL",
+          "condition": "DIARRHEA",
+          "category": "MEDICAL",
+          "count_100k": 40.0,
+          "pct": 5.4
+        },
+        {
+          "scenario": "WORST CASE",
+          "treated": "PARTIAL",
+          "condition": "HEADACHE (SPACE ADAPTATION)",
+          "category": "MEDICAL",
+          "count_100k": 38.0,
+          "pct": 5.13
+        },
+        {
+          "scenario": "WORST CASE",
+          "treated": "PARTIAL",
+          "condition": "SHOULDER SPRAIN/STRAIN",
+          "category": "INJURY/TRAUMA",
+          "count_100k": 36.0,
+          "pct": 4.86
+        },
+        {
+          "scenario": "WORST CASE",
+          "treated": "PARTIAL",
+          "condition": "SKIN LACERATION",
+          "category": "INJURY/TRAUMA",
+          "count_100k": 31.0,
+          "pct": 4.18
+        },
+        {
+          "scenario": "WORST CASE",
+          "treated": "PARTIAL",
+          "condition": "ACUTE SINUSITIS",
+          "category": "MEDICAL",
+          "count_100k": 27.0,
+          "pct": 3.64
+        },
+        {
+          "scenario": "WORST CASE",
+          "treated": "PARTIAL",
+          "condition": "NECK SPRAIN/STRAIN",
+          "category": "INJURY/TRAUMA",
+          "count_100k": 26.0,
+          "pct": 3.51
+        },
+        {
+          "scenario": "WORST CASE",
+          "treated": "PARTIAL",
+          "condition": "SEPSIS",
+          "category": "MEDICAL",
+          "count_100k": 26.0,
+          "pct": 3.51
+        }
+      ]
+    },
+    "S-20190904-417_orion_kit_validation": {
+      "duration_days": 21,
+      "orbit_regime": "cislunar",
+      "crew": [
+        {
+          "id": "Crew 1",
+          "sex": "male",
+          "crowns": true,
+          "num_evas": 0,
+          "cac": true,
+          "contacts": true,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 2",
+          "sex": "male",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": true,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 3",
+          "sex": "male",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": false,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 4",
+          "sex": "female",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": true,
+          "contacts": false,
+          "prior_abdominal_surgery": true
+        }
+      ],
+      "excluded_conditions": [
+        "abdominal-injury-cliff.pdf",
+        "acute-compartment-syndrome-cliff.pdf",
+        "chest-injury-cliff.pdf",
+        "elbow-dislocation-cliff.pdf",
+        "head-injury-cliff.pdf",
+        "hip-proximal-femur-fracture-cliff.pdf",
+        "lower-extremity-le-stress-fracture-cliff.pdf",
+        "lumbar-spine-fracture-cliff.pdf",
+        "shoulder-dislocation-cliff.pdf",
+        "neurogenic-shock-cliff.pdf",
+        "traumatic-hypovolemic-shock-cliff.pdf",
+        "visual-impairment-and-or-increased-intracranial-pressure-viipspace-adaptation-cliff.pdf",
+        "barotrauma-ear-sinus-block-cliff.pdf"
+      ],
+      "depression_bc_only": true,
+      "node3_fire_rates": {
+        "burns_secondary_to_fire": {
+          "rate_per_py": 0.00613,
+          "wc_evac_override": 0.0486
+        },
+        "smoke_inhalation": {
+          "rate_per_py": 0.00613,
+          "wc_evac_override": 0.0486
+        }
+      },
+      "kit_46_63lb_29755cc": {
+        "ABSORBABLE SUTURE 3.0": 2.0,
+        "ACE BANDAGE 2 INCHES": 1.0,
+        "ACE BANDAGE 3 INCHES": 1.0,
+        "ACE BANDAGE 4 INCHES": 1.0,
+        "AFRIN (OXYMETAXOLINE) 0.05% 15ML BOTTLE": 2.0,
+        "ALBUTEROL INHALER (PROVENTIL) 90 MCG, 6.7 GM": 2.0,
+        "AMBIEN 10MG TABLET": 20.0,
+        "AMBU BAG AND MASK": 1.0,
+        "ANTIVERT (MECLIZINE) 25 MG": 20.0,
+        "ASPIRIN 325MG TAB.": 6.0,
+        "ATIVAN (LORAZEPAM) 1 MG TABLET": 15.0,
+        "BACITRACIN 500 UNITS/GM. 28 GM TUBE": 1.0,
+        "BACTRIM DS (SULFAMETHOXAZOLE/TRIMETHOPRIM) 800 MG/160 MG TABLET": 52.0,
+        "BANDAID STRIP": 15.0,
+        "BENADRYL 25 MG CAPSULE": 26.0,
+        "BENADRYL 50 MG/ML, 1ML INJECTABLE": 1.0,
+        "BLOOD OXIMETER": 1.0,
+        "BLOOD PRESSURE/ECG MONITOR": 1.0,
+        "BLOOD PRESSURE CUFF - LARGE": 1.0,
+        "BOUGIE ET TUBE INTRODUCER": 1.0,
+        "BZK WIPES": 20.0,
+        "CIPROFLOXACIN AND DEXAMETHASONE (CIPRODEX) 3%,7%, 7.5 ML BOTTLE": 1.0,
+        "CLEOCIN (CLINDAMYCIN) 300MG": 21.0,
+        "COTTON SWABS": 6.0,
+        "DENTAL ADHESIVE (76 GRAMS)": 1.0,
+        "DENTAL ADHESIVE TIP": 1.0,
+        "DENTAL AMALGAM FILE": 1.0,
+        "DENTAL ELEVATOR - 301 (1)": 1.0,
+        "DENTAL ELEVATOR - 34S (J)": 1.0,
+        "DENTAL EXPLORER/PROBE (E)": 1.0,
+        "DENTAL FORCEPS-10S (A)": 1.0,
+        "DENTAL FORCEPS-151A (B)": 1.0,
+        "DENTAL FORCEPS-17 (C)": 1.0,
+        "DENTAL MIRROR (H)": 1.0,
+        "DERMABOND APPLICATOR 0.5ML": 2.0,
+        "DEXAMETHASONE (DECADRON) 10MG INJECTABLE": 5.0,
+        "DIAMOX (ACETAZOLAMIDE) 250 MG TABLETS": 15.0,
+        "DIFLUCAN (FLUCONAZOLE) 150 MG": 3.0,
+        "DILAUDID (HYDROMORPHONE) 2MG/ML, 1ML SYRINGE": 4.0,
+        "DISPOSABLE OTOSCOPE SPECULA": 2.0,
+        "DULCOLAX (BISACODYL) TABLET 5MG": 16.0,
+        "EAR CURETTE": 1.0,
+        "ENDOTRACHEAL STYLET": 1.0,
+        "EPIPENS 1:1000": 2.0,
+        "ERTAPENEM 1GM": 4.0,
+        "ERYTHROMYCIN OINTMENT 0.5%, 3.5 GM TUBE": 1.0,
+        "ETHINYL ESTRADIOL/NORGESTREL 0.05 MG/0.5 MG": 21.0,
+        "FLUOCINONIDE 0.05%, 30GM TUBE": 1.0,
+        "FLUORESCEIN 1MG STRIPS": 2.0,
+        "GAUZE PADS (4X4)": 10.0,
+        "ILMA ENDOTRACHEAL TUBE 7.0/7.5 & ENDOTRACHEAL TUBE 7.0/8.0": 3.0,
+        "IMODIUM (LOPERAMIDE HCL) 2 MG TABLET": 24.0,
+        "IODINE SWAB STICK": 3.0,
+        "IV CATHETER (14G)": 1.0,
+        "IV CATHETER (20G)": 4.0,
+        "IV CATHETER (22G)": 2.0,
+        "KETAMINE 50 MG/ML, 10 ML MULTI DOSE VIAL": 3.0,
+        "LARYNGOSCOPE (BLADE)": 1.0,
+        "LARYNGOSCOPE HANDLE": 1.0,
+        "LEVAQUIN (LEVOFLOXACIN) 500MG": 25.0,
+        "LIDOCAINE (XYLOCAINE) PLAIN 1%, 10ML MULTI DOSE VIAL": 6.0,
+        "LOPRESSOR (METOPROLOL) 50 MG": 30.0,
+        "LOTRIMIN AF CREAM (CLOTRIMAZOLE) 1%, 30GM TUBE": 1.0,
+        "MEDICAL TAPE": 2.0,
+        "MIRROR": 1.0,
+        "MOTRIN (IBUPROFEN) 400MG": 80.0,
+        "MOXIFLOXACIN (AVELOX) 0.5%, 3ML BOTTLE": 1.0,
+        "NASAL AIRWAY 6MM": 1.0,
+        "NASAL AIRWAY 7MM": 1.0,
+        "NASAL PACKING (POSTERIOR NASAL PACKING)": 1.0,
+        "NEEDLE (23G)": 10.0,
+        "NEEDLE (25G)": 5.0,
+        "NEEDLE DRIVER (AA)": 1.0,
+        "NITRILE GLOVES (LARGE, MEDIUM, AND SMALL) (PAIR)": 3.0,
+        "NITROGLYCERIN TABLET 0.4MG": 10.0,
+        "NONSTICK BANDAGE (TELFA PADS)": 8.0,
+        "NYLON SUTURE 2.0": 1.0,
+        "NYLON SUTURE 5.0": 1.0,
+        "ORAL AIRWAY": 1.0,
+        "OTOSCOPE HANDLE": 1.0,
+        "OTOSCOPE HEAD": 1.0,
+        "OXYGEN TUBING": 1.0,
+        "PANOPTIC OPHTHALMOSCOPE": 1.0,
+        "PENLIGHT": 1.0,
+        "PEPTO-BISMOL 262MG CHEWABLE TABS": 12.0,
+        "PREDNISONE 20 MG": 24.0,
+        "PRILOSEC 20MG": 14.0,
+        "PROPARACAINE EYE DROPS 0.5%, 15ML BOTTLE": 1.0,
+        "PROVIGIL (MODAFINIL) 200 MG TABLETS": 10.0,
+        "REFRESH ARTIFICIAL TEARS (CARBOXYMETHYLCELLULOSE) 0.5%, 0.4ML BOTTLE": 6.0,
+        "ROCEPHIN (CEFTRIAXONE) 1 GM": 4.0,
+        "STERILE GLOVES (LARGE, MEDIUM, AND SMALL) (PAIR)": 2.0,
+        "STETHOSCOPE": 1.0,
+        "SUCTION TUBING - GASTRIC TUBE": 1.0,
+        "SUDAFED 12 HOUR (PSEUDOEPHEDRINE) 120 MG": 2.0,
+        "SURGICAL LUBRICANT": 4.0,
+        "SYRINGE (10CC)": 3.0,
+        "SYRINGE (3CC)": 2.0,
+        "SYRINGE (60ML)": 1.0,
+        "TAMSULOSIN 0.4 MG TABLET": 10.0,
+        "TEMPORARY TOOTH FILLING": 1.0,
+        "THERMOMETER": 1.0,
+        "TONOMETER": 1.0,
+        "TONOMETER TIP COVER": 1.0,
+        "TORADOL (KETOROLAC) 30MG/ML, 2ML SINGLE DOSE VIAL": 4.0,
+        "TOURNIQUET": 1.0,
+        "TYLENOL (ACETAMINOPHEN) 325 MG": 77.0,
+        "URINARY COLLECTION BAG (LEG BAG)": 1.0,
+        "URINE CATHETER FOLEY": 1.0,
+        "URINE CATHETER SHORT": 2.0,
+        "URINE CATHETER STRAIGHT": 2.0,
+        "VALACYCLOVIR 1 GM TABLET": 21.0,
+        "VALIUM (DIAZEPAM) 5 MG/ML, 2 ML SYRINGE": 2.0,
+        "VICODIN HP (HYDROCODONE/ACETAMINOPHEN HP) 10 MG/660 MG": 18.0,
+        "ZITHROMAX (AZITHROMYCIN) 250 MG": 20.0,
+        "ZOFRAN (ONDANSETRON) 8 MG TABLET": 12.0,
+        "ABILIFY (ARIPIPRAZOLE) 5 MG": 0.0,
+        "ABILIFY (ARIPIPRAZOLE) 7.5 MG/ML, 1.3 ML": 0.0,
+        "ADRENALINE (EPINEPHRINE 1:10000) 10ML": 0.0,
+        "AED": 0.0,
+        "AMOXICILLIN 500 MG CAPSULE": 0.0,
+        "ATROPINE 1 MG, 10ML SYRINGE.": 0.0,
+        "BANDAID (2X3)": 0.0,
+        "BANDAID (KNUCKLE)": 0.0,
+        "BANDAID DOT": 0.0,
+        "BENZOCAINE SWAB STICK ORAL 20%, 0.15 ML SWAB": 0.0,
+        "BIOHAZARD TRASH BAG": 0.0,
+        "BLOOD PRESSURE CUFF - SMALL": 0.0,
+        "BURN BANDAGE": 0.0,
+        "CAMERA": 0.0,
+        "CLARITIN (LORATADINE) 10MG TABLET": 0.0,
+        "CLEAR BANDAGE": 0.0,
+        "CMRS": 0.0,
+        "COTTON PELLET": 0.0,
+        "CYCLOPENTOLATE 2% 15ML BOTTLE.": 0.0,
+        "DCS EXAMINATION SCORECARD": 0.0,
+        "DEBROX FOR EARWAX (CARBAMIDE PEROXIDE) 6.5% 15ML BOTTLE": 0.0,
+        "DENTAL CARVER FILE (G)": 0.0,
+        "DENTAL CROWN REMOVER": 0.0,
+        "DENTAL EUGENOL ANESTHETIC 1ML ORAL SYRINGE": 0.0,
+        "DENTAL SYRINGE (TUBEX)": 0.0,
+        "DILANTIN (PHENYTOIN) 300MG CAPSULES": 0.0,
+        "EAR WICK": 0.0,
+        "EFFEXOR XR (VENLAFAXINE XR) 75 MG CAPSULES": 0.0,
+        "EPT": 0.0,
+        "ESTROGEN 1.25 MG TABLETS": 0.0,
+        "EYE SHIELD": 0.0,
+        "EYE SIMULATOR CORNEA": 0.0,
+        "EYE WASH GOGGLES & TUBING": 0.0,
+        "EYEWASH WASTE WATER BAG": 0.0,
+        "FINGER SPLINT": 0.0,
+        "FLAGYL (METRONIDAZOLE) 500MG": 0.0,
+        "FLUTICASONE 220MCG, 12GM INHALER": 0.0,
+        "FOAM ELECTRODES": 0.0,
+        "G1 CAMCORDER": 0.0,
+        "HEIMLICH MANEUVER": 0.0,
+        "HEMOSTATS": 0.0,
+        "HOT AND COLD PAD": 0.0,
+        "ILMA CUE CARD": 0.0,
+        "ILMA HARDWARE": 0.0,
+        "ILMA STABILIZING ROD": 0.0,
+        "ILMA SYRINGE": 0.0,
+        "INTRAOSSEOUS DEVICE STARTER KIT": 0.0,
+        "INTRAOSSEOUS INJECTION DEVICE": 0.0,
+        "IV ADMINISTRATION SET": 0.0,
+        "IV CAP": 0.0,
+        "IV CATHETER (18G)": 0.0,
+        "IV FLUID 1L (1000ML)": 0.0,
+        "IV PRESSURE INFUSER": 0.0,
+        "LIDOCAINE (XYLOCAINE) CARDIAC 2% (20MG/ML) 5ML SYRINGE": 0.0,
+        "LIDOCAINE JELLY 2% 30ML TUBE": 0.0,
+        "LIDOCAINE W/ EPINEPHRINE (XYLOCAINE) 2%, 2-ML UNITS 1:100,000 EPI, 20 ML. MULTI DOSE VIALS.": 0.0,
+        "MAXIMUM ABSORBENCY GARMENT (MAG)": 0.0,
+        "MELATONIN 3 MG": 0.0,
+        "MUPIROCIN (BACTROBAN) 2%, 22 GM TUBE": 0.0,
+        "NEEDLE PLASTIC": 0.0,
+        "OTOSCOPE USB CABLE": 0.0,
+        "OXYGEN MASK - RESUSCITATION MASK": 0.0,
+        "PHENERGAN (PROMETHAZINE TABLET) 25 MG": 0.0,
+        "PROMETHAZINE INJECTABLE (PHENERGAN) 50MG/ML SINGLE DOSE VIAL": 0.0,
+        "PSYCHOTHERAPY": 0.0,
+        "REFRESH EYE OINTMENT (PETROLATUM WHITE AND MINERAL OIL) 42.5%; 57.3%, 3.5GM": 0.0,
+        "ROBINUL (GLYCOPYRROLATE) 0.2MG/ML": 0.0,
+        "ROLLED GAUZE": 0.0,
+        "SALINE NOSE SPRAY 22ML BOTTLE": 0.0,
+        "SAM SPLINT - LEG/ARM SPLINT": 0.0,
+        "SCALPEL #11 (SCALPEL BLADE & HANDLE)": 0.0,
+        "SCISSORS-TRAUMA": 0.0,
+        "SHARPS CONTAINER": 0.0,
+        "SILVER NITRATE STICK 75%/25%": 0.0,
+        "SKIN STAPLE REMOVER": 0.0,
+        "SKIN STAPLER": 0.0,
+        "SMOOTH FORCEPS": 0.0,
+        "SPACE ANTICIPATION GLASSES": 0.0,
+        "SPACE STATION EYE WASH": 0.0,
+        "STERILE WATER 10 ML VIAL": 0.0,
+        "STETHOSCOPE EAR PIECES": 0.0,
+        "SUCTION CARTRIDGE": 0.0,
+        "SUCTION DEVICE": 0.0,
+        "SUCTION DEVICE COLLECTION BAG": 0.0,
+        "SUCTION DEVICE SYRINGE": 0.0,
+        "SUCTION TIP - MOUTH (CURETTE)": 0.0,
+        "SUCTION TUBING - ENDOTRACHEAL TUBE": 0.0,
+        "SUDAFED (PSEUDOEPHEDRINE) 30MG": 0.0,
+        "SURGICAL TOOLS KIT": 0.0,
+        "SUTURE SCISSORS (BB)": 0.0,
+        "SYRINGE (35CC)": 0.0,
+        "SYRINGE (5CC)": 0.0,
+        "TOBRAMYCIN AND DEXAMETHASONE 0.3%; 0.1%, 10ML BOTTLE": 0.0,
+        "TONGUE DEPRESSOR": 0.0,
+        "TOOTHED FORCEPS (EE)": 0.0,
+        "TROPICAMIDE 1%": 0.0,
+        "ULTRASOUND GEL": 0.0,
+        "ULTRASOUND MACHINE": 0.0,
+        "URINE CATHETER COUDE": 0.0,
+        "URINE CHEMSTRIPS": 0.0,
+        "URINE COLOR CHART": 0.0,
+        "VARIABLE OXYGEN SYSTEM": 0.0,
+        "VOS INTUBATED PATIENT HARDWARE (VENTILATOR/RESPIRATOR)": 0.0,
+        "WATER": 0.0,
+        "WOUND PACKING": 0.0,
+        "ZANTAC (RANITIDINE) 150 MG": 0.0,
+        "ZIPRASIDONE (GEODON 20MG/ML)": 0.0,
+        "ZOLOFT (SERTRALINE) 50 MG": 0.0,
+        "ZYRTEC (CETIRIZINE) 10 MG TABLET": 0.0
+      },
+      "outcomes": {
+        "46_63lb_29755cc": {
+          "tme": {
+            "mean": 17.61,
+            "ci95": [
+              11.0,
+              25.0
+            ]
+          },
+          "chi": {
+            "mean": 96.38,
+            "ci95": [
+              85.59,
+              98.75
+            ]
+          },
+          "pevac": 0.0426,
+          "evac_ci95": [
+            0.0415,
+            0.0439
+          ],
+          "plocl": 0.0006,
+          "locl_ci95": [
+            0.0005,
+            0.0008
+          ]
+        },
+        "20lb_inf_vol_comparison": {
+          "tme": {
+            "mean": 17.69,
+            "ci95": [
+              11.0,
+              25.0
+            ]
+          },
+          "chi": {
+            "mean": 97.2,
+            "ci95": [
+              93.66,
+              98.88
+            ]
+          },
+          "pevac": 0.0065,
+          "evac_ci95": [
+            0.0059,
+            0.007
+          ],
+          "plocl": 0.0005,
+          "locl_ci95": [
+            0.0003,
+            0.0006
+          ]
+        }
+      },
+      "top10_evac_46_63lb": [
+        {
+          "scenario": "BEST CASE",
+          "treated": "PARTIAL",
+          "condition": "EYE CHEMICAL BURN",
+          "count_100k": 1558.0
+        },
+        {
+          "scenario": "BEST CASE",
+          "treated": "PARTIAL",
+          "condition": "URINARY RETENTION (SPACE ADAPTATION)",
+          "count_100k": 976.0
+        },
+        {
+          "scenario": "WORST CASE",
+          "treated": "PARTIAL",
+          "condition": "EYE CHEMICAL BURN",
+          "count_100k": 235.0
+        },
+        {
+          "scenario": "BEST CASE",
+          "treated": "PARTIAL",
+          "condition": "FINGER DISLOCATION",
+          "count_100k": 232.0
+        },
+        {
+          "scenario": "WORST CASE",
+          "treated": "PARTIAL",
+          "condition": "URINARY RETENTION (SPACE ADAPTATION)",
+          "count_100k": 145.0
+        },
+        {
+          "scenario": "WORST CASE",
+          "treated": "PARTIAL",
+          "condition": "DIARRHEA",
+          "count_100k": 136.0
+        },
+        {
+          "scenario": "WORST CASE",
+          "treated": "PARTIAL",
+          "condition": "URINARY TRACT INFECTION",
+          "count_100k": 108.0
+        },
+        {
+          "scenario": "WORST CASE",
+          "treated": "PARTIAL",
+          "condition": "SKIN LACERATION",
+          "count_100k": 94.0
+        },
+        {
+          "scenario": "WORST CASE",
+          "treated": "PARTIAL",
+          "condition": "GASTROENTERITIS",
+          "count_100k": 84.0
+        },
+        {
+          "scenario": "WORST CASE",
+          "treated": "PARTIAL",
+          "condition": "OTITIS MEDIA",
+          "count_100k": 48.0
+        }
+      ],
+      "top10_locl_46_63lb": [
+        {
+          "scenario": "BEST CASE",
+          "treated": "PARTIAL",
+          "condition": "SEPSIS",
+          "count_100k": 15.0
+        },
+        {
+          "scenario": "WORST CASE",
+          "treated": "PARTIAL",
+          "condition": "SEPSIS",
+          "count_100k": 14.0
+        },
+        {
+          "scenario": "WORST CASE",
+          "treated": "PARTIAL",
+          "condition": "MEDICATION OVERDOSE/ADVERSE REACTION",
+          "count_100k": 13.0
+        },
+        {
+          "scenario": "BEST CASE",
+          "treated": "PARTIAL",
+          "condition": "ANAPHYLAXIS",
+          "count_100k": 4.0
+        },
+        {
+          "scenario": "WORST CASE",
+          "treated": "PARTIAL",
+          "condition": "STROKE (CEREBROVASCULAR ACCIDENT)",
+          "count_100k": 4.0
+        },
+        {
+          "scenario": "WORST CASE",
+          "treated": "PARTIAL",
+          "condition": "TOXIC EXPOSURE (AMMONIA)",
+          "count_100k": 2.0
+        },
+        {
+          "scenario": "WORST CASE",
+          "treated": "PARTIAL",
+          "condition": "ACUTE DIVERTICULITIS",
+          "count_100k": 2.0
+        },
+        {
+          "scenario": "WORST CASE",
+          "treated": "PARTIAL",
+          "condition": "CHOKING/OBSTRUCTED AIRWAY",
+          "count_100k": 1.0
+        },
+        {
+          "scenario": "WORST CASE",
+          "treated": "PARTIAL",
+          "condition": "BURNS SECONDARY TO FIRE",
+          "count_100k": 1.0
+        },
+        {
+          "scenario": "BEST CASE",
+          "treated": "PARTIAL",
+          "condition": "APPENDICITIS",
+          "count_100k": 1.0
+        }
+      ],
+      "source_pdf": "orion-medical-kit-validation.pdf"
+    },
+    "S-20190515-411_orion_10_5day": {
+      "duration_days": 10.5,
+      "orbit_regime": "cislunar",
+      "crew": [
+        {
+          "id": "Crew 1",
+          "sex": "male",
+          "crowns": true,
+          "num_evas": 0,
+          "cac": true,
+          "contacts": true,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 2",
+          "sex": "male",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": true,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 3",
+          "sex": "male",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": false,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 4",
+          "sex": "female",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": true,
+          "contacts": false,
+          "prior_abdominal_surgery": true
+        }
+      ],
+      "kit_20lb_13721cc": {
+        "ABILIFY (ARIPIPRAZOLE) 5 MG": 0.0,
+        "ABILIFY (ARIPIPRAZOLE) 7.5 MG/ML, 1.3 ML": 0.0,
+        "ABSORBABLE SUTURE 3.0": 2.0,
+        "ACE BANDAGE 2 INCHES": 1.0,
+        "ACE BANDAGE 3 INCHES": 1.0,
+        "ACE BANDAGE 4 INCHES": 1.0,
+        "ADRENALINE (EPINEPHRINE 1:10000) 10ML": 0.0,
+        "AED": 0.0,
+        "AFRIN (OXYMETAZOLINE) 0.05% 15ML BOTTLE": 1.0,
+        "ALBUTEROL INHALER (PROVENTIL) 90 MCG, 6.7 GM": 2.0,
+        "AMBIEN 10MG TABLET": 11.0,
+        "AMBU BAG AND MASK": 0.0,
+        "AMOXICILLIN 500 MG CAPSULE": 22.0,
+        "ANTIVERT (MECLIZINE) 25 MG": 0.0,
+        "ASPIRIN 325MG TAB.": 1.0,
+        "ATIVAN (LORAZEPAM) 1 MG TABLET": 42.0,
+        "ATROPINE 1 MG, 10ML SYRINGE.": 0.0,
+        "BACITRACIN 500 UNITS/GM. 28 GM TUBE": 1.0,
+        "BACTRIM DS (SULFAMETHOXAZOLE/TRIMETHOPRIM) 800 MG/160 MG TABLET": 40.0,
+        "BANDAID (2X3)": 0.0,
+        "BANDAID (KNUCKLE)": 0.0,
+        "BANDAID DOT": 0.0,
+        "BANDAID STRIP": 0.0,
+        "BENADRYL 25 MG CAPSULE": 26.0,
+        "BENADRYL 50 MG/ML, 1ML INJECTABLE": 1.0,
+        "BENZOCAINE SWAB STICK ORAL 20%, 0.15 ML SWAB": 0.0,
+        "BIOHAZARD TRASH BAG": 0.0,
+        "BLOOD OXIMETER": 1.0,
+        "BLOOD PRESSURE/ECG MONITOR": 0.0,
+        "BLOOD PRESSURE CUFF - LARGE": 0.0,
+        "BLOOD PRESSURE CUFF - SMALL": 0.0,
+        "BOUGIE ET TUBE INTRODUCER": 0.0,
+        "BURN BANDAGE": 0.0,
+        "BZK WIPES": 0.0,
+        "CAMERA": 0.0,
+        "CIPROFLOXACIN AND DEXAMETHASONE (CIPRODEX) 3%,7%, 7.5 ML BOTTLE": 1.0,
+        "CLARITIN (LORATADINE) 10MG TABLET": 0.0,
+        "CLEAR BANDAGE": 0.0,
+        "CLEOCIN (CLINDAMYCIN) 300MG": 21.0,
+        "CMRS": 0.0,
+        "COTTON BALLS": 0.0,
+        "COTTON PELLET": 0.0,
+        "COTTON SWABS": 0.0,
+        "CYCLOPENTOLATE 2% 15ML BOTTLE.": 1.0,
+        "DCS EXAMINATION SCORECARD": 0.0,
+        "DEBROX FOR EARWAX (CARBAMIDE PEROXIDE) 6.5% 15ML BOTTLE": 0.0,
+        "DENTAL ADHESIVE (76 GRAMS)": 1.0,
+        "DENTAL ADHESIVE TIP": 1.0,
+        "DENTAL AMALGAM FILE": 0.0,
+        "DENTAL CARVER FILE (G)": 1.0,
+        "DENTAL CROWN REMOVER": 0.0,
+        "DENTAL ELEVATOR - 301 (1)": 1.0,
+        "DENTAL ELEVATOR - 34S (J)": 1.0,
+        "DENTAL EUGENOL ANESTHETIC 1ML ORAL SYRINGE": 2.0,
+        "DENTAL EXPLORER/PROBE (E)": 1.0,
+        "DENTAL FORCEPS-10S (A)": 1.0,
+        "DENTAL FORCEPS-151A (B)": 1.0,
+        "DENTAL FORCEPS-17 (C)": 1.0,
+        "DENTAL MIRROR (H)": 1.0,
+        "DENTAL SYRINGE (TUBEX)": 0.0,
+        "DERMABOND APPLICATOR 0.5ML": 1.0,
+        "DEXAMETHASONE (DECADRON) 10MG INJECTABLE": 1.0,
+        "DIAMOX (ACETAZOLAMIDE) 250 MG TABLETS": 6.0,
+        "DIFLUCAN (FLUCONAZOLE) 150 MG": 1.0,
+        "DILANTIN (PHENYTOIN) 300MG CAPSULES": 6.0,
+        "DILAUDID (HYDROMORPHONE) 2MG/ML, 1ML SYRINGE": 6.0,
+        "DISPOSABLE OTOSCOPE SPECULA": 0.0,
+        "DULCOLAX (BISACODYL) TABLET 5MG": 16.0,
+        "EAR CURETTE": 0.0,
+        "EAR WICK": 2.0,
+        "EFFEXOR XR (VENLAFAXINE XR) 75 MG CAPSULES": 0.0,
+        "ENDOTRACHEAL STYLET": 1.0,
+        "EPIPEN 1:1000": 1.0,
+        "EPT": 1.0,
+        "ERTAPENEM 1GM": 6.0,
+        "ERYTHROMYCIN OINTMENT 0.5%, 3.5 GM TUBE": 1.0,
+        "ESTROGEN 1.25 MG TABLETS": 7.0,
+        "ETHINYL ESTRADIOL/NORGESTREL 0.05 MG/0.5 MG": 0.0,
+        "EYE SHIELD": 0.0,
+        "EYE SIMULATOR CORNEA": 0.0,
+        "EYE WASH GOGGLES & TUBING": 1.0,
+        "EYEWASH WASTE WATER BAG": 3.0,
+        "FINGER SPLINT": 1.0,
+        "FLAGYL (METRONIDAZOLE) 500MG": 30.0,
+        "FLUOCINONIDE 0.05%, 30GM TUBE": 1.0,
+        "FLUORESCEIN 1MG STRIPS": 6.0,
+        "FLUTICASONE 220MCG, 12GM INHALER": 0.0,
+        "FOAM ELECTRODES": 10.0,
+        "G1 CAMCORDER": 0.0,
+        "GAUZE PADS (4X4)": 0.0,
+        "HEIMLICH MANEUVER": 1.0,
+        "HEMOSTATS": 1.0,
+        "HOT AND COLD PAD": 0.0,
+        "ILMA CUE CARD": 1.0,
+        "ILMA ENDOTRACHEAL TUBE 7.0/7.5 & ENDOTRACHEAL TUBE 7.0/8.0": 1.0,
+        "ILMA HARDWARE": 0.0,
+        "ILMA STABILIZING ROD": 1.0,
+        "ILMA SYRINGE": 0.0,
+        "IMODIUM (LOPERAMIDE HCL) 2 MG TABLET": 24.0,
+        "INTRAOSSEOUS DEVICE STARTER KIT": 1.0,
+        "INTRAOSSEOUS INJECTION DEVICE": 1.0,
+        "IODINE SWAB STICK": 0.0,
+        "IV ADMINISTRATION SET": 2.0,
+        "IV CAP": 2.0,
+        "IV CATHETER (14G)": 0.0,
+        "IV CATHETER (18G)": 2.0,
+        "IV CATHETER (20G)": 2.0,
+        "IV CATHETER (22G)": 1.0,
+        "IV FLUID 1L (1000ML)": 0.0,
+        "IV PRESSURE INFUSER": 1.0,
+        "KETAMINE 50 MG/ML, 10 ML MULTI DOSE VIAL": 1.0,
+        "LARYNGOSCOPE (BLADE)": 0.0,
+        "LARYNGOSCOPE HANDLE": 0.0,
+        "LEVAQUIN (LEVOFLOXACIN) 500MG": 0.0,
+        "LIDOCAINE (XYLOCAINE) CARDIAC 2% (20MG/ML) 5ML SYRINGE": 0.0,
+        "LIDOCAINE (XYLOCAINE) PLAIN 1%, 10ML MULTI DOSE VIAL": 1.0,
+        "LIDOCAINE JELLY 2% 30ML TUBE": 2.0,
+        "LIDOCAINE W/ EPINEPHRINE (XYLOCAINE) 2%, 2-ML UNITS 1100,000 :EPI, 20 ML. MULTI DOSE VIALS.": 1.0,
+        "LOPRESSOR (METOPROLOL) 50 MG": 62.0,
+        "LOTRIMIN AF CREAM (CLOTRIMAZOLE) 1%, 30GM TUBE": 2.0,
+        "MAXIMUM ABSORBENCY GARMENT (MAG)": 0.0,
+        "MEDICAL TAPE": 0.0,
+        "MELATONIN 3 MG": 0.0,
+        "MIRROR": 0.0,
+        "MOTRIN (IBUPROFEN) 400MG": 55.0,
+        "MOXIFLOXACIN (AVELOX) 0.5%, 3ML BOTTLE": 1.0,
+        "MUPIROCIN (BACTROBAN) 2%, 22 GM TUBE": 1.0,
+        "NASAL AIRWAY 6MM": 0.0,
+        "NASAL AIRWAY 7MM": 0.0,
+        "NASAL PACKING (POSTERIOR NASAL PACKING)": 1.0,
+        "NEEDLE (23G)": 0.0,
+        "NEEDLE (25G)": 1.0,
+        "NEEDLE DRIVER (AA)": 1.0,
+        "NEEDLE PLASTIC": 0.0,
+        "NITRILE GLOVES (LARGE, MEDIUM, AND SMALL) (PAIR)": 0.0,
+        "NITROGLYCERIN TABLET 0.4MG": 10.0,
+        "NONSTICK BANDAGE (TELFA PADS)": 0.0,
+        "NYLON SUTURE 2.0": 2.0,
+        "NYLON SUTURE 5.0": 0.0,
+        "ORAL AIRWAY": 0.0,
+        "OTOSCOPE HANDLE": 1.0,
+        "OTOSCOPE HEAD": 1.0,
+        "OTOSCOPE USB CABLE": 1.0,
+        "OXYGEN MASK - RESUSCITATION MASK": 0.0,
+        "OXYGEN TUBING": 0.0,
+        "PANOPTIC OPHTHALMOSCOPE": 1.0,
+        "PENLIGHT": 1.0,
+        "PEPTO-BISMOL 262MG CHEWABLE TABS": 6.0,
+        "PHENERGAN (PROMETHAZINE TABLET) 25 MG": 4.0,
+        "PREDNISONE 20 MG": 4.0,
+        "PRILOSEC 20MG": 0.0,
+        "PROMETHAZINE INJECTABLE (PHENERGAN) 50MG/ML SINGLE DOSE VIAL": 2.0,
+        "PROPARACAINE EYE DROPS 0.5%, 15ML BOTTLE": 0.0,
+        "PROVIGIL (MODAFINIL) 200 MG TABLETS": 0.0,
+        "PSYCHOTHERAPY": 1.0,
+        "REFRESH ARTIFICIAL TEARS (CARBOXYMETHYLCELLULOSE) 0.5%, 0.4ML BOTTLE": 6.0,
+        "REFRESH EYE OINTMENT (PETROLATUM WHITE AND MINERAL OIL) 42.5%; 57.3%, 3.5GM": 0.0,
+        "ROBINUL (GLYCOPYRROLATE) 0.2MG/ML": 0.0,
+        "ROCEPHIN (CEFTRIAXONE) 1 GM": 1.0,
+        "ROLLED GAUZE": 0.0,
+        "SALINE NOSE SPRAY 22ML BOTTLE": 0.0,
+        "SAM SPLINT - LEG/ARM SPLINT": 0.0,
+        "SCALPEL #11 (SCALPEL BLADE & HANDLE)": 1.0,
+        "SCISSORS - TRAUMA": 0.0,
+        "SHARPS CONTAINER": 0.0,
+        "SILVER NITRATE STICK 75%/25%": 0.0,
+        "SKIN STAPLE REMOVER": 1.0,
+        "SKIN STAPLER": 1.0,
+        "SMOOTH FORCEPS": 1.0,
+        "SPACE ANTICIPATION GLASSES": 0.0,
+        "SPACE STATION EYE WASH": 1.0,
+        "STERILE GLOVES (LARGE, MEDIUM, AND SMALL) (PAIR)": 0.0,
+        "STERILE WATER 10 ML VIAL": 0.0,
+        "STETHOSCOPE": 1.0,
+        "STETHOSCOPE EAR PIECES": 0.0,
+        "SUCTION CARTRIDGE": 0.0,
+        "SUCTION DEVICE": 0.0,
+        "SUCTION DEVICE COLLECTION BAG": 0.0,
+        "SUCTION DEVICE SYRINGE": 0.0,
+        "SUCTION TIP - MOUTH (CURETTE)": 0.0,
+        "SUCTION TUBING - ENDOTRACHEAL TUBE": 0.0,
+        "SUCTION TUBING - GASTRIC TUBE": 1.0,
+        "SUDAFED (PSEUDOEPHEDRINE) 30MG": 0.0,
+        "SUDAFED 12 HOUR (PSEUDOEPHEDRINE) 120 MG": 6.0,
+        "SURGICAL LUBRICANT": 0.0,
+        "SURGICAL TOOLS KIT": 0.0,
+        "SUTURE SCISSORS (BB)": 0.0,
+        "SYRINGE (10CC)": 3.0,
+        "SYRINGE (35CC)": 0.0,
+        "SYRINGE (3CC)": 2.0,
+        "SYRINGE (5CC)": 0.0,
+        "SYRINGE (60ML)": 1.0,
+        "TAMSULOSIN 0.4 MG TABLET": 10.0,
+        "TEMPORARY TOOTH FILLING": 0.0,
+        "THERMOMETER": 0.0,
+        "TOBRAMYCIN AND DEXAMETHASONE 0.3%; 0.1%, 10ML BOTTLE": 0.0,
+        "TONGUE DEPRESSOR": 0.0,
+        "TONOMETER": 0.0,
+        "TONOMETER TIP COVER": 0.0,
+        "TOOTHED FORCEPS (EE)": 0.0,
+        "TORADOL (KETOROLAC) 30MG/ML, 2ML SINGLE DOSE VIAL": 4.0,
+        "TOURNIQUET": 1.0,
+        "TROPICAMIDE 1%": 0.0,
+        "TYLENOL (ACETAMINOPHEN) 325 MG": 96.0,
+        "ULTRASOUND GEL": 2.0,
+        "ULTRASOUND MACHINE": 0.0,
+        "URINARY COLLECTION BAG (LEG BAG)": 1.0,
+        "URINE CATHETER COUDE": 0.0,
+        "URINE CATHETER FOLEY": 0.0,
+        "URINE CATHETER SHORT": 3.0,
+        "URINE CATHETER STRAIGHT": 3.0,
+        "URINE CHEMSTRIPS": 9.0,
+        "URINE COLOR CHART": 0.0,
+        "VALACYCLOVIR 1 GM TABLET": 21.0,
+        "VALIUM (DIAZEPAM) 5 MG/ML, 2 ML SYRINGE": 1.0,
+        "VARIABLE OXYGEN SYSTEM": 0.0,
+        "VICODIN HP (HYDROCODONE/ ACETAMINOPHEN HP) 10 MG/660 MG": 36.0,
+        "VOS INTUBATED PATIENT HARDWARE (VENTILATOR/RESPIRATOR)": 0.0,
+        "WATER": 0.0,
+        "WOUND PACKING": 0.0,
+        "ZANTAC (RANITIDINE) 150 MG": 4.0,
+        "ZIPRASIDONE (GEODON 20MG/ML)": 0.0,
+        "ZITHROMAX (AZITHROMYCIN) 250 MG": 12.0,
+        "ZOFRAN (ONDANSETRON) 8 MG TABLET": 12.0,
+        "ZOLOFT (SERTRALINE) 50 MG": 20.0,
+        "ZYRTEC (CETIRIZINE) 10 MG TABLET": 0.0
+      },
+      "outcomes": {
+        "tme": {
+          "mean": 14.55,
+          "ci95": [
+            9.0,
+            20.0
+          ]
+        },
+        "chi": {
+          "mean": 95.81,
+          "ci95": [
+            91.53,
+            98.31
+          ]
+        },
+        "pevac": 0.004,
+        "evac_ci95": [
+          0.0036,
+          0.0044
+        ],
+        "plocl": 0.00015,
+        "locl_ci95": [
+          8e-05,
+          0.00023
+        ]
+      }
+    }
+  },
+  "training_imm_S403": {
+    "service_request": "S-20180521-403",
+    "imed_lockdown": "26 (2/21/2017)",
+    "drm1_iss_6mo": {
+      "duration_days": 180,
+      "orbit_regime": "leo",
+      "crew": [
+        {
+          "id": "Crew 1",
+          "sex": "male",
+          "cac": false,
+          "crowns": false,
+          "contacts": false,
+          "prior_abdominal_surgery": false,
+          "num_evas": 0
+        },
+        {
+          "id": "Crew 2",
+          "sex": "female",
+          "cac": false,
+          "crowns": true,
+          "contacts": true,
+          "prior_abdominal_surgery": false,
+          "num_evas": 3
+        },
+        {
+          "id": "Crew 3",
+          "sex": "male",
+          "cac": false,
+          "crowns": false,
+          "contacts": false,
+          "prior_abdominal_surgery": false,
+          "num_evas": 0
+        },
+        {
+          "id": "Crew 4",
+          "sex": "male",
+          "cac": false,
+          "crowns": false,
+          "contacts": false,
+          "prior_abdominal_surgery": false,
+          "num_evas": 0
+        },
+        {
+          "id": "Crew 5",
+          "sex": "male",
+          "cac": false,
+          "crowns": false,
+          "contacts": false,
+          "prior_abdominal_surgery": false,
+          "num_evas": 3
+        }
+      ],
+      "condition_prob_gt_0": {
+        "SLEEP DISORDER": {
+          "p_gt_0": 1.0,
+          "p_bc": 0.995,
+          "p_wc": 0.005
+        },
+        "SKIN ABRASION": {
+          "p_gt_0": 0.9998,
+          "p_bc": 0.9448,
+          "p_wc": 0.055
+        },
+        "SKIN RASH": {
+          "p_gt_0": 0.9998,
+          "p_bc": 0.9948,
+          "p_wc": 0.005
+        },
+        "SPACE MOTION SICKNESS (SPACE ADAPTATION)": {
+          "p_gt_0": 0.9986,
+          "p_bc": 0.8488,
+          "p_wc": 0.1498
+        },
+        "EYE IRRITATION/ABRASION": {
+          "p_gt_0": 0.9983,
+          "p_bc": 0.9933,
+          "p_wc": 0.005
+        },
+        "HEADACHE (LATE)": {
+          "p_gt_0": 0.9886,
+          "p_bc": 0.9788,
+          "p_wc": 0.0099
+        },
+        "NASAL CONGESTION (SPACE ADAPTATION)": {
+          "p_gt_0": 0.9878,
+          "p_bc": 0.9829,
+          "p_wc": 0.0049
+        },
+        "BACK PAIN (SPACE ADAPTATION)": {
+          "p_gt_0": 0.9757,
+          "p_bc": 0.9611,
+          "p_wc": 0.0146
+        },
+        "DIARRHEA": {
+          "p_gt_0": 0.951,
+          "p_bc": 0.9367,
+          "p_wc": 0.0143
+        },
+        "RESPIRATORY INFECTION": {
+          "p_gt_0": 0.951,
+          "p_bc": 0.9367,
+          "p_wc": 0.0143
+        },
+        "INSOMNIA (SPACE ADAPTATION)": {
+          "p_gt_0": 0.9498,
+          "p_bc": 0.9451,
+          "p_wc": 0.0047
+        },
+        "BACK SPRAIN/STRAIN": {
+          "p_gt_0": 0.9466,
+          "p_bc": 0.9277,
+          "p_wc": 0.0189
+        },
+        "BAROTRAUMA (EAR/SINUS BLOCK)": {
+          "p_gt_0": 0.9411,
+          "p_bc": 0.927,
+          "p_wc": 0.0141
+        },
+        "HEADACHE (SPACE ADAPTATION)": {
+          "p_gt_0": 0.8848,
+          "p_bc": 0.8317,
+          "p_wc": 0.0531
+        },
+        "VISUAL IMPAIRMENT AND/OR INCREASED INTRACRANIAL PRESSURE (VIIP)(SPACE ADAPTATION)": {
+          "p_gt_0": 0.8756,
+          "p_bc": 0.8143,
+          "p_wc": 0.0613
+        },
+        "SHOULDER SPRAIN/STRAIN": {
+          "p_gt_0": 0.875,
+          "p_bc": 0.8575,
+          "p_wc": 0.0175
+        },
+        "HEADACHE (CO2 INDUCED)": {
+          "p_gt_0": 0.8392,
+          "p_bc": 0.8182,
+          "p_wc": 0.021
+        },
+        "SKIN INFECTION": {
+          "p_gt_0": 0.6951,
+          "p_bc": 0.6708,
+          "p_wc": 0.0243
+        },
+        "ELBOW SPRAIN/STRAIN": {
+          "p_gt_0": 0.6783,
+          "p_bc": 0.6648,
+          "p_wc": 0.0136
+        },
+        "ANKLE SPRAIN/STRAIN": {
+          "p_gt_0": 0.6464,
+          "p_bc": 0.6335,
+          "p_wc": 0.0129
+        },
+        "URINARY TRACT INFECTION": {
+          "p_gt_0": 0.6366,
+          "p_bc": 0.6047,
+          "p_wc": 0.0318
+        },
+        "ALLERGIC REACTION (MILD TO MODERATE)": {
+          "p_gt_0": 0.634,
+          "p_bc": 0.6086,
+          "p_wc": 0.0254
+        },
+        "PHARYNGITIS": {
+          "p_gt_0": 0.634,
+          "p_bc": 0.6055,
+          "p_wc": 0.0285
+        },
+        "CONSTIPATION (SPACE ADAPTATION)": {
+          "p_gt_0": 0.6065,
+          "p_bc": 0.6035,
+          "p_wc": 0.003
+        },
+        "NECK SPRAIN/STRAIN": {
+          "p_gt_0": 0.5729,
+          "p_bc": 0.5614,
+          "p_wc": 0.0115
+        },
+        "MOUTH ULCER": {
+          "p_gt_0": 0.5606,
+          "p_bc": 0.5326,
+          "p_wc": 0.028
+        },
+        "PARESTHESIAS SECONDARY TO EXTRAVEHICULAR ACTIVITY": {
+          "p_gt_0": 0.4869,
+          "p_bc": 0.4723,
+          "p_wc": 0.0146
+        },
+        "KNEE SPRAIN/STRAIN": {
+          "p_gt_0": 0.484,
+          "p_bc": 0.4743,
+          "p_wc": 0.0097
+        },
+        "ACUTE SINUSITIS": {
+          "p_gt_0": 0.422,
+          "p_bc": 0.3883,
+          "p_wc": 0.0338
+        },
+        "EYE CHEMICAL BURN": {
+          "p_gt_0": 0.422,
+          "p_bc": 0.3904,
+          "p_wc": 0.0317
+        },
+        "INDIGESTION": {
+          "p_gt_0": 0.422,
+          "p_bc": 0.3925,
+          "p_wc": 0.0295
+        },
+        "HEARING LOSS": {
+          "p_gt_0": 0.3885,
+          "p_bc": 0.2428,
+          "p_wc": 0.1457
+        },
+        "WRIST SPRAIN/STRAIN": {
+          "p_gt_0": 0.3766,
+          "p_bc": 0.371,
+          "p_wc": 0.0056
+        },
+        "EYE INFECTION": {
+          "p_gt_0": 0.3667,
+          "p_bc": 0.3374,
+          "p_wc": 0.0293
+        },
+        "FINGERNAIL DELAMINATION SECONDARY TO EXTRAVEHICULAR ACTIVITY": {
+          "p_gt_0": 0.3309,
+          "p_bc": 0.3127,
+          "p_wc": 0.0182
+        },
+        "HIP SPRAIN/STRAIN": {
+          "p_gt_0": 0.3148,
+          "p_bc": 0.3085,
+          "p_wc": 0.0063
+        },
+        "GASTROENTERITIS": {
+          "p_gt_0": 0.3061,
+          "p_bc": 0.2817,
+          "p_wc": 0.0245
+        },
+        "CHOKING/OBSTRUCTED AIRWAY": {
+          "p_gt_0": 0.2398,
+          "p_bc": 0.2386,
+          "p_wc": 0.0012
+        },
+        "OTITIS EXTERNA": {
+          "p_gt_0": 0.2398,
+          "p_bc": 0.2362,
+          "p_wc": 0.0036
+        },
+        "OTITIS MEDIA": {
+          "p_gt_0": 0.2398,
+          "p_bc": 0.2158,
+          "p_wc": 0.024
+        },
+        "VAGINAL YEAST INFECTION": {
+          "p_gt_0": 0.1756,
+          "p_bc": 0.1493,
+          "p_wc": 0.0263
+        },
+        "HEMORRHOIDS": {
+          "p_gt_0": 0.167,
+          "p_bc": 0.1662,
+          "p_wc": 0.0008
+        },
+        "MEDICATION OVERDOSE/ADVERSE REACTION": {
+          "p_gt_0": 0.167,
+          "p_bc": 0.1662,
+          "p_wc": 0.0008
+        },
+        "LOWER EXTREMITY (LE) STRESS FRACTURE": {
+          "p_gt_0": 0.1109,
+          "p_bc": 0.0981,
+          "p_wc": 0.0127
+        },
+        "FINGER DISLOCATION": {
+          "p_gt_0": 0.0873,
+          "p_bc": 0.0869,
+          "p_wc": 0.0004
+        },
+        "HERPES ZOSTER REACTIVATION (SHINGLES)": {
+          "p_gt_0": 0.0873,
+          "p_bc": 0.0751,
+          "p_wc": 0.0122
+        },
+        "INFLUENZA": {
+          "p_gt_0": 0.0873,
+          "p_bc": 0.0655,
+          "p_wc": 0.0218
+        },
+        "SKIN LACERATION": {
+          "p_gt_0": 0.0873,
+          "p_bc": 0.0218,
+          "p_wc": 0.0655
+        },
+        "URINARY RETENTION (SPACE ADAPTATION)": {
+          "p_gt_0": 0.0816,
+          "p_bc": 0.0694,
+          "p_wc": 0.0122
+        },
+        "URINARY INCONTINENCE (SPACE ADAPTATION)": {
+          "p_gt_0": 0.0556,
+          "p_bc": 0.0508,
+          "p_wc": 0.0047
+        },
+        "DENTAL EXPOSED PULP": {
+          "p_gt_0": 0.049,
+          "p_bc": 0.0387,
+          "p_wc": 0.0103
+        },
+        "DECOMPRESSION SICKNESS SECONDARY TO EXTRAVEHICULAR ACTIVITY": {
+          "p_gt_0": 0.0462,
+          "p_bc": 0.0458,
+          "p_wc": 0.0005
+        },
+        "NOSE BLEED (SPACE ADAPTATION)": {
+          "p_gt_0": 0.0444,
+          "p_bc": 0.0428,
+          "p_wc": 0.0016
+        },
+        "SMOKE INHALATION": {
+          "p_gt_0": 0.0442,
+          "p_bc": 0.038,
+          "p_wc": 0.0062
+        },
+        "ABNORMAL UTERINE BLEEDING": {
+          "p_gt_0": 0.0257,
+          "p_bc": 0.0252,
+          "p_wc": 0.0005
+        },
+        "DENTAL CARIES": {
+          "p_gt_0": 0.0233,
+          "p_bc": 0.0146,
+          "p_wc": 0.0086
+        },
+        "DENTAL ABSCESS": {
+          "p_gt_0": 0.0202,
+          "p_bc": 0.016,
+          "p_wc": 0.0042
+        },
+        "HYPERTENSION": {
+          "p_gt_0": 0.016,
+          "p_bc": 0.0142,
+          "p_wc": 0.0018
+        },
+        "DENTAL FILLING LOSS": {
+          "p_gt_0": 0.0127,
+          "p_bc": 0.0116,
+          "p_wc": 0.0011
+        },
+        "BURNS SECONDARY TO FIRE": {
+          "p_gt_0": 0.0125,
+          "p_bc": 0.0125,
+          "p_wc": 0.0001
+        },
+        "NEPHROLITHIASIS": {
+          "p_gt_0": 0.0099,
+          "p_bc": 0.006,
+          "p_wc": 0.0039
+        },
+        "ACUTE PROSTATITIS": {
+          "p_gt_0": 0.0098,
+          "p_bc": 0.0091,
+          "p_wc": 0.0006
+        },
+        "DEPRESSION": {
+          "p_gt_0": 0.0076,
+          "p_bc": 0.007,
+          "p_wc": 0.0006
+        },
+        "ANXIETY": {
+          "p_gt_0": 0.0073,
+          "p_bc": 0.007,
+          "p_wc": 0.0003
+        },
+        "DENTAL AVULSION (TOOTH LOSS)": {
+          "p_gt_0": 0.0073,
+          "p_bc": 0.0056,
+          "p_wc": 0.0017
+        },
+        "ACUTE RADIATION SYNDROME": {
+          "p_gt_0": 0.0064,
+          "p_bc": 0.0064,
+          "p_wc": 0.0
+        },
+        "SEPSIS": {
+          "p_gt_0": 0.006,
+          "p_bc": 0.004,
+          "p_wc": 0.002
+        },
+        "WRIST FRACTURE": {
+          "p_gt_0": 0.0059,
+          "p_bc": 0.0047,
+          "p_wc": 0.0012
+        },
+        "ACUTE ARTHRITIS": {
+          "p_gt_0": 0.0049,
+          "p_bc": 0.0048,
+          "p_wc": 0.0001
+        },
+        "ACUTE DIVERTICULITIS": {
+          "p_gt_0": 0.0035,
+          "p_bc": 0.0026,
+          "p_wc": 0.0009
+        },
+        "DENTAL CROWN LOSS": {
+          "p_gt_0": 0.0026,
+          "p_bc": 0.0022,
+          "p_wc": 0.0004
+        },
+        "APPENDICITIS": {
+          "p_gt_0": 0.0023,
+          "p_bc": 0.0019,
+          "p_wc": 0.0004
+        },
+        "STROKE (CEREBROVASCULAR ACCIDENT)": {
+          "p_gt_0": 0.0023,
+          "p_bc": 0.0015,
+          "p_wc": 0.0008
+        },
+        "ACUTE CHOLECYSTITIS/BILIARY COLIC": {
+          "p_gt_0": 0.0022,
+          "p_bc": 0.002,
+          "p_wc": 0.0002
+        },
+        "TRAUMATIC HYPOVOLEMIC SHOCK": {
+          "p_gt_0": 0.0016,
+          "p_bc": 0.001,
+          "p_wc": 0.0006
+        },
+        "ANGINA/MYOCARDIAL INFARCTION": {
+          "p_gt_0": 0.0015,
+          "p_bc": 0.0013,
+          "p_wc": 0.0002
+        },
+        "ATRIAL FIBRILLATION/ ATRIAL FLUTTER": {
+          "p_gt_0": 0.0015,
+          "p_bc": 0.0012,
+          "p_wc": 0.0003
+        },
+        "ANAPHYLAXIS": {
+          "p_gt_0": 0.0012,
+          "p_bc": 0.0012,
+          "p_wc": 0.0
+        },
+        "ABDOMINAL WALL HERNIA": {
+          "p_gt_0": 0.0011,
+          "p_bc": 0.001,
+          "p_wc": 0.0001
+        },
+        "HEAD INJURY": {
+          "p_gt_0": 0.0011,
+          "p_bc": 0.0005,
+          "p_wc": 0.0006
+        },
+        "EYE CORNEAL ULCER": {
+          "p_gt_0": 0.0009,
+          "p_bc": 0.0009,
+          "p_wc": 0.0
+        },
+        "HIP/PROXIMAL FEMUR FRACTURE": {
+          "p_gt_0": 0.0009,
+          "p_bc": 0.0001,
+          "p_wc": 0.0008
+        },
+        "ACUTE PANCREATITIS": {
+          "p_gt_0": 0.0008,
+          "p_bc": 0.0006,
+          "p_wc": 0.0001
+        },
+        "SEIZURES": {
+          "p_gt_0": 0.0007,
+          "p_bc": 0.0006,
+          "p_wc": 0.0001
+        },
+        "CHEST INJURY": {
+          "p_gt_0": 0.0006,
+          "p_bc": 0.0002,
+          "p_wc": 0.0004
+        },
+        "LUMBAR SPINE FRACTURE": {
+          "p_gt_0": 0.0005,
+          "p_bc": 0.0004,
+          "p_wc": 0.0001
+        },
+        "ABDOMINAL INJURY": {
+          "p_gt_0": 0.0004,
+          "p_bc": 0.0003,
+          "p_wc": 0.0001
+        },
+        "TOXIC EXPOSURE (AMMONIA)": {
+          "p_gt_0": 0.0004,
+          "p_bc": 0.0,
+          "p_wc": 0.0004
+        },
+        "RETINAL DETACHMENT": {
+          "p_gt_0": 0.0003,
+          "p_bc": 0.0001,
+          "p_wc": 0.0002
+        },
+        "ACUTE ANGLE-CLOSURE GLAUCOMA": {
+          "p_gt_0": 0.0001,
+          "p_bc": 0.0001,
+          "p_wc": 0.0
+        },
+        "ACUTE COMPARTMENT SYNDROME": {
+          "p_gt_0": 0.0001,
+          "p_bc": 0.0001,
+          "p_wc": 0.0001
+        },
+        "ALTITUDE SICKNESS": {
+          "p_gt_0": 0.0001,
+          "p_bc": 0.0001,
+          "p_wc": 0.0
+        },
+        "ELBOW DISLOCATION": {
+          "p_gt_0": 0.0001,
+          "p_bc": 0.0001,
+          "p_wc": 0.0
+        },
+        "SHOULDER DISLOCATION": {
+          "p_gt_0": 0.0001,
+          "p_bc": 0.0,
+          "p_wc": 0.0001
+        },
+        "BEHAVIORAL EMERGENCY": {
+          "p_gt_0": 0.0,
+          "p_bc": 0.0,
+          "p_wc": 0.0
+        },
+        "CARDIOGENIC SHOCK SECONDARY TO MYOCARDIAL INFARCTION": {
+          "p_gt_0": 0.0,
+          "p_bc": 0.0,
+          "p_wc": 0.0
+        },
+        "EYE PENETRATION (FOREIGN BODY)": {
+          "p_gt_0": 0.0,
+          "p_bc": 0.0,
+          "p_wc": 0.0
+        },
+        "NEUROGENIC SHOCK": {
+          "p_gt_0": 0.0,
+          "p_bc": 0.0,
+          "p_wc": 0.0
+        },
+        "SUDDEN CARDIAC ARREST": {
+          "p_gt_0": 0.0,
+          "p_bc": 0.0,
+          "p_wc": 0.0
+        }
+      },
+      "resource_mean_qty": {
+        "TYLENOL (ACETAMINOPHEN) 325 MG": 88.40628,
+        "MOTRIN (IBUPROFEN) 400MG": 77.07638,
+        "BENADRYL 25 MG CAPSULE": 35.32253,
+        "BZK WIPES": 25.44966,
+        "BACTRIM DS (SULFAMETHOXAZOLE/TRIMETHOPRIM) 800 MG/160 MG TABLET": 24.76568,
+        "NITRILE GLOVES (LARGE, MEDIUM, AND SMALL) (PAIR)": 18.60009,
+        "GAUZE PADS (4X4)": 18.37014,
+        "BANDAID STRIP": 16.18444,
+        "AMBIEN 10MG TABLET": 14.28958,
+        "COTTON SWABS": 14.10355,
+        "CAMERA": 10.39385,
+        "PANOPTIC OPHTHALMOSCOPE": 10.39262,
+        "DIAMOX (ACETAZOLAMIDE) 250 MG TABLETS": 10.227,
+        "FLUORESCEIN 1MG STRIPS": 10.22135,
+        "THERMOMETER": 9.50675,
+        "HOT AND COLD PAD": 9.25105,
+        "REFRESH ARTIFICIAL TEARS (CARBOXYMETHYLCELLULOSE) 0.5%, 0.4ML BOTTLE": 9.0588142,
+        "DISPOSABLE OTOSCOPE SPECULA": 8.90193,
+        "VICODIN HP (HYDROCODONE/ ACETAMINOPHEN HP) 10 MG/660 MG": 5.75763,
+        "SYRINGE (3CC)": 5.46854,
+        "IMODIUM (LOPERAMIDE HCL) 2 MG TABLET": 4.9237,
+        "AMOXICILLIN 500 MG CAPSULE": 4.78396,
+        "STETHOSCOPE": 4.77737,
+        "SUDAFED 12 HOUR (PSEUDOEPHEDRINE) 120 MG": 4.60552,
+        "BENZOCAINE SWAB STICK ORAL 20%, 0.15 ML SWAB": 4.28625,
+        "OTOSCOPE HANDLE": 3.95963,
+        "OTOSCOPE HEAD": 3.95963,
+        "OTOSCOPE USB CABLE": 3.95963,
+        "SHARPS CONTAINER": 3.89664,
+        "PROMETHAZINE INJECTABLE (PHENERGAN) 50MG/ML SINGLE DOSE VIAL": 3.816545,
+        "URINE CHEMSTRIPS": 3.80625,
+        "CLEOCIN (CLINDAMYCIN) 300MG": 3.6922,
+        "PHENERGAN (PROMETHAZINE TABLET) 25 MG": 3.6015,
+        "ACE BANDAGE 3 INCHES": 3.47032,
+        "BLOOD OXIMETER": 3.40097,
+        "PRILOSEC 20MG": 2.9561,
+        "AFRIN (OXYMETAZOLINE) 0.05% 15ML BOTTLE": 2.4225416,
+        "DULCOLAX (BISACODYL) TABLET 5MG": 2.08401,
+        "ULTRASOUND MACHINE": 1.99872,
+        "LEVAQUIN (LEVOFLOXACIN) 500MG": 1.89072,
+        "VALACYCLOVIR 1 GM TABLET": 1.88652,
+        "TONOMETER": 1.73632,
+        "TONOMETER TIP COVER": 1.73631,
+        "SPACE ANTICIPATION GLASSES": 1.73596,
+        "TROPICAMIDE 1%": 1.73593,
+        "TONGUE DEPRESSOR": 1.32344,
+        "FOAM ELECTRODES": 1.26977,
+        "WATER": 1.12625,
+        "URINE COLOR CHART": 1.01061,
+        "PEPTO-BISMOL 262MG CHEWABLE TABS": 1.00508,
+        "PENLIGHT": 0.99952,
+        "LOPRESSOR (METOPROLOL) 50 MG": 0.89744,
+        "FLUOCINONIDE 0.05%, 30GM TUBE": 0.8412732,
+        "PREDNISONE 20 MG": 0.83948,
+        "EFFEXOR XR (VENLAFAXINE XR) 75 MG CAPSULES": 0.64183,
+        "BLOOD PRESSURE /ECG MONITOR": 0.58844,
+        "EYEWASH WASTE WATER BAG": 0.58491,
+        "BLOOD PRESSURE CUFF - LARGE": 0.56413,
+        "SCISSORS - TRAUMA": 0.55924,
+        "EYE WASH GOGGLES & TUBING": 0.54427,
+        "SPACE STATION EYE WASH": 0.54427,
+        "TORADOL (KETOROLAC) 30MG/ML, 2ML SINGLE DOSE VIAL": 0.49557,
+        "ULTRASOUND GEL": 0.41747,
+        "ZOLOFT (SERTRALINE) 50 MG": 0.39905,
+        "SMOOTH FORCEPS": 0.27712,
+        "EAR WICK": 0.27553,
+        "MOXIFLOXACIN (AVELOX) 0.5%, 3ML BOTTLE": 0.2742573,
+        "HEIMLICH MANEUVER": 0.27229,
+        "ZITHROMAX (AZITHROMYCIN) 250 MG": 0.26654,
+        "IODINE SWAB STICK": 0.26288,
+        "ERTAPENEM 1GM": 0.2543,
+        "CYCLOPENTOLATE 2% 15ML BOTTLE.": 0.250776643,
+        "DIFLUCAN (FLUCONAZOLE) 150 MG": 0.2482,
+        "IV FLUID 1L (1000ML)": 0.22972,
+        "NEEDLE (23G)": 0.22181,
+        "ZOFRAN (ONDANSETRON) 8 MG TABLET": 0.19578,
+        "ACE BANDAGE 4 INCHES": 0.18974,
+        "ESTROGEN 1.25 MG TABLETS": 0.18362,
+        "CMRS": 0.18149,
+        "STERILE GLOVES (LARGE, MEDIUM, AND SMALL) (PAIR)": 0.17037,
+        "COTTON BALLS": 0.16154,
+        "ACE BANDAGE 2 INCHES": 0.16025,
+        "MUPIROCIN (BACTROBAN) 2%, 22 GM TUBE": 0.15572194,
+        "LOTRIMIN AF CREAM (CLOTRIMAZOLE) 1%, 30GM TUBE": 0.15439,
+        "SAM SPLINT - LEG/ARM SPLINT": 0.14228,
+        "PROPARACAINE EYE DROPS 0.5%, 15ML BOTTLE": 0.11932305,
+        "FLAGYL (METRONIDAZOLE) 500MG": 0.11751,
+        "DENTAL MIRROR (H)": 0.11683,
+        "SYRINGE (10CC)": 0.11397,
+        "IV ADMINISTRATION SET": 0.10203,
+        "URINE CATHETER SHORT": 0.10179,
+        "URINE CATHETER STRAIGHT": 0.10179,
+        "TOURNIQUET": 0.10053,
+        "TAMSULOSIN 0.4 MG TABLET": 0.09733,
+        "IV PRESSURE INFUSER": 0.09688,
+        "BACITRACIN 500 UNITS/GM. 28 GM TUBE": 0.09093255,
+        "FINGER SPLINT": 0.09051,
+        "LIDOCAINE JELLY 2% 30ML TUBE": 0.0876017,
+        "DILAUDID (HYDROMORPHONE) 2MG/ML, 1ML SYRINGE": 0.08381,
+        "COTTON PELLET": 0.08176,
+        "IV CAP": 0.07931,
+        "IV CATHETER (18G)": 0.0764,
+        "DENTAL EUGENOL ANESTHETIC 1ML ORAL SYRINGE": 0.07575,
+        "CIPROFLOXACIN AND DEXAMETHASONE (CIPRODEX) 3%,7%, 7.5 ML BOTTLE": 0.0702156,
+        "SKIN STAPLE REMOVER": 0.06858,
+        "SKIN STAPLER": 0.06857,
+        "NEEDLE DRIVER (AA)": 0.06812,
+        "NYLON SUTURE 5.0": 0.06812,
+        "SUTURE SCISSORS (BB)": 0.06812,
+        "TOOTHED FORCEPS (EE)": 0.06812,
+        "ABSORBABLE SUTURE 3.0": 0.06811,
+        "NYLON SUTURE 2.0": 0.06811,
+        "MEDICAL TAPE": 0.0619227,
+        "ATIVAN (LORAZEPAM) 1 MG TABLET": 0.05434,
+        "ASPIRIN 325MG TAB.": 0.04915,
+        "DCS EXAMINATION SCORECARD": 0.04578,
+        "DERMABOND APPLICATOR 0.5ML": 0.04475,
+        "SILVER NITRATE STICK 75%/25%": 0.04331,
+        "LIDOCAINE (XYLOCAINE) PLAIN 1%, 10ML MULTI DOSE VIAL": 0.042875,
+        "NONSTICK BANDAGE (TELFA PADS)": 0.03985,
+        "ZANTAC (RANITIDINE) 150 MG": 0.03939,
+        "DEXAMETHASONE (DECADRON) 10MG INJECTABLE": 0.03679,
+        "IV CATHETER (20G)": 0.02725,
+        "BURN BANDAGE": 0.02626,
+        "EPT": 0.02626,
+        "DENTAL EXPLORER/PROBE (E)": 0.02429,
+        "NITROGLYCERIN TABLET 0.4MG": 0.02082,
+        "VALIUM (DIAZEPAM) 5 MG/ML, 2 ML SYRINGE": 0.01973,
+        "URINARY COLLECTION BAG (LEG BAG)": 0.01527,
+        "PSYCHOTHERAPY": 0.01443,
+        "ALBUTEROL INHALER (PROVENTIL) 90 MCG, 6.7 GM": 0.01406,
+        "VARIABLE OXYGEN SYSTEM": 0.01403,
+        "SURGICAL LUBRICANT": 0.0137,
+        "DENTAL CARVER FILE (G)": 0.0133,
+        "AMBU BAG AND MASK": 0.01299,
+        "TEMPORARY TOOTH FILLING": 0.01287,
+        "ILMA ENDOTRACHEAL TUBE 7.0/7.5 & ENDOTRACHEAL TUBE 7.0/8.0": 0.01255,
+        "ILMA SYRINGE": 0.01205,
+        "SUCTION DEVICE": 0.01205,
+        "SUCTION DEVICE COLLECTION BAG": 0.01205,
+        "SUCTION DEVICE SYRINGE": 0.01205,
+        "VOS INTUBATED PATIENT HARDWARE (VENTILATOR/RESPIRATOR)": 0.01205,
+        "SUCTION TIP - MOUTH (CURETTE)": 0.01154,
+        "NEEDLE [25G]": 0.01087,
+        "INTRAOSSEOUS DEVICE STARTER KIT": 0.00937,
+        "INTRAOSSEOUS INJECTION DEVICE": 0.00937,
+        "ETHINYL ESTRADIOL / NORGESTREL 0.05 MG/ 0.5 MG": 0.00786,
+        "ADRENALINE (EPINEPHRINE 1:10000) 10ML": 0.00586,
+        "MAXIMUM ABSORBENCY GARMENT (MAG)": 0.00554,
+        "DILANTIN (PHENYTOIN) 300MG CAPSULES": 0.00498,
+        "SALINE NOSE SPRAY 22ML BOTTLE": 0.004449,
+        "DENTAL ELEVATOR - 301 (I)": 0.00422,
+        "DENTAL ELEVATOR - 34S (J)": 0.00422,
+        "DENTAL FORCEPS-10S (A)": 0.00422,
+        "DENTAL FORCEPS-151A (B)": 0.00422,
+        "DENTAL FORCEPS-17 (C)": 0.00422,
+        "KETAMINE 50 MG/ML, 10 ML MULTI DOSE VIAL": 0.003615,
+        "ILMA STABILIZING ROD": 0.00322,
+        "ROCEPHIN (CEFTRIAXONE) 1 GM": 0.003146667,
+        "ILMA CUE CARD": 0.00272,
+        "CLEAR BANDAGE": 0.0016,
+        "NASAL PACKING (POSTERIOR NASAL PACKING)": 0.00157,
+        "LIDOCAINE W/ EPINEPHRINE (XYLOCAINE) 2 %, 2-ML UNITS 1:100,000 EPI, 20 ML. MULTI DOSE VIALS.": 0.001535,
+        "ATROPINE 1 MG, 10ML SYRINGE.": 0.00121,
+        "EPIPEN 1:1000": 0.00121,
+        "BENADRYL 50 MG/ML, 1ML INJECTABLE": 0.0012,
+        "HEMOSTATS": 0.00115,
+        "SCALPEL #11 (SCALPEL BLADE & HANDLE)": 0.00115,
+        "IV CATHETER (14G)": 0.001,
+        "ENDOTRACHEAL STYLET": 0.00084,
+        "IV CATHETER (22G)": 0.00083,
+        "ERYTHROMYCIN OINTMENT 0.5%, 3.5 GM TUBE": 0.00082,
+        "BIOHAZARD TRASH BAG": 0.0008,
+        "SUCTION TUBING - ENDOTRACHEAL TUBE": 0.0005,
+        "SYRINGE (35CC)": 0.0005,
+        "DENTAL ADHESIVE TIP": 0.00043,
+        "URINE CATHETER FOLEY": 0.00013,
+        "SUCTION TUBING - GASTRIC TUBE": 0.00012,
+        "DENTAL ADHESIVE (76 GRAMS)": 4.3e-05,
+        "AED": 3e-05,
+        "LIDOCAINE (XYLOCAINE) CARDIAC 2% (20MG/ML) 5ML SYRINGE": 3e-05,
+        "EYE SHIELD": 2e-05,
+        "LARYNGOSCOPE (BLADE)": 1e-05,
+        "LARYNGOSCOPE HANDLE": 1e-05,
+        "ABILIFY (ARIPIPRAZOLE) 5 MG": 0.0,
+        "ABILIFY (ARIPIPRAZOLE) 7.5 MG/ML, 1.3 ML": 0.0,
+        "ANTIVERT (MECLIZINE) 25 MG": 0.0,
+        "BANDAID (2X3)": 0.0,
+        "BANDAID (KNUCKLE)": 0.0,
+        "BANDAID DOT": 0.0,
+        "BLOOD PRESSURE CUFF - SMALL": 0.0,
+        "BOUGIE ET TUBE INTRODUCER": 0.0,
+        "CLARITIN (LORATADINE)10MG TABLET": 0.0,
+        "DEBROX FOR EARWAX (CARBAMIDE PEROXIDE) 6.5% 15ML BOTTLE": 0.0,
+        "DENTAL AMALGAM FILE": 0.0,
+        "DENTAL CROWN REMOVER": 0.0,
+        "DENTAL SYRINGE (TUBEX)": 0.0,
+        "EAR CURETTE": 0.0,
+        "EYE SIMULATOR CORNEA": 0.0,
+        "FLUTICASONE 220MCG, 12GM INHALER": 0.0,
+        "G1 CAMCORDER": 0.0,
+        "ILMA HARDWARE": 0.0,
+        "MELATONIN 3 MG": 0.0,
+        "MIRROR": 0.0,
+        "NASAL AIRWAY 6MM": 0.0,
+        "NASAL AIRWAY 7MM": 0.0,
+        "NEEDLE PLASTIC": 0.0,
+        "ORAL AIRWAY": 0.0,
+        "OXYGEN MASK - RESUSCITATION MASK": 0.0,
+        "OXYGEN TUBING": 0.0,
+        "PROVIGIL (MODAFINIL) 200 MG TABLETS": 0.0,
+        "REFRESH EYE OINTMENT (PETROLATUM WHITE AND MINERAL OIL) 42.5%; 57.3%, 3.5GM": 0.0,
+        "ROBINUL (GLYCOPYRROLATE) 0.2MG/ML": 0.0,
+        "ROLLED GAUZE": 0.0,
+        "STETHOSCOPE EAR PIECES": 0.0,
+        "SUCTION CARTRIDGE": 0.0,
+        "SUDAFED (PSEUDOEPHEDRINE) 30MG": 0.0,
+        "SURGICAL TOOLS KIT": 0.0,
+        "SYRINGE (5CC)": 0.0,
+        "SYRINGE (60ML)": 0.0,
+        "TOBRAMYCIN AND DEXAMETHASONE 0.3%; 0.1%, 10ML BOTTLE": 0.0,
+        "URINE CATHETER COUDE": 0.0,
+        "WOUND PACKING": 0.0,
+        "ZYRTEC (CETIRIZINE) 10 MG TABLET": 0.0
+      },
+      "top_qamtl_sample": {
+        "VIIP_WC": 247.84,
+        "VIIP_BC": 193.17,
+        "SKIN_ABRASION_WC": 59.45,
+        "SKIN_LACERATION_WC": 33.75,
+        "EYE_IRRITATION_BC": 33.24
+      }
+    },
+    "drm2_iss_12mo": {
+      "duration_days": 365,
+      "orbit_regime": "leo",
+      "crew": [
+        {
+          "id": "Crew 1",
+          "sex": "male",
+          "cac": false,
+          "crowns": false,
+          "contacts": false,
+          "prior_abdominal_surgery": false,
+          "num_evas": 0
+        },
+        {
+          "id": "Crew 2",
+          "sex": "female",
+          "cac": false,
+          "crowns": true,
+          "contacts": true,
+          "prior_abdominal_surgery": false,
+          "num_evas": 6
+        },
+        {
+          "id": "Crew 3",
+          "sex": "male",
+          "cac": false,
+          "crowns": false,
+          "contacts": false,
+          "prior_abdominal_surgery": false,
+          "num_evas": 0
+        },
+        {
+          "id": "Crew 4",
+          "sex": "male",
+          "cac": false,
+          "crowns": false,
+          "contacts": false,
+          "prior_abdominal_surgery": false,
+          "num_evas": 0
+        },
+        {
+          "id": "Crew 5",
+          "sex": "male",
+          "cac": false,
+          "crowns": false,
+          "contacts": false,
+          "prior_abdominal_surgery": false,
+          "num_evas": 6
+        }
+      ],
+      "condition_prob_gt_0": {
+        "EYE IRRITATION/ABRASION": {
+          "p_gt_0": 1.0,
+          "p_bc": 0.995,
+          "p_wc": 0.005
+        },
+        "SKIN ABRASION": {
+          "p_gt_0": 1.0,
+          "p_bc": 0.945,
+          "p_wc": 0.055
+        },
+        "SKIN RASH": {
+          "p_gt_0": 1.0,
+          "p_bc": 0.995,
+          "p_wc": 0.005
+        },
+        "SLEEP DISORDER": {
+          "p_gt_0": 1.0,
+          "p_bc": 0.995,
+          "p_wc": 0.005
+        },
+        "HEADACHE (LATE)": {
+          "p_gt_0": 0.9999,
+          "p_bc": 0.9899,
+          "p_wc": 0.01
+        },
+        "SPACE MOTION SICKNESS (SPACE ADAPTATION)": {
+          "p_gt_0": 0.9986,
+          "p_bc": 0.8488,
+          "p_wc": 0.1498
+        },
+        "DIARRHEA": {
+          "p_gt_0": 0.9976,
+          "p_bc": 0.9826,
+          "p_wc": 0.015
+        },
+        "RESPIRATORY INFECTION": {
+          "p_gt_0": 0.9976,
+          "p_bc": 0.9826,
+          "p_wc": 0.015
+        },
+        "BACK SPRAIN/STRAIN": {
+          "p_gt_0": 0.9971,
+          "p_bc": 0.9772,
+          "p_wc": 0.0199
+        },
+        "BAROTRAUMA (EAR/SINUS BLOCK)": {
+          "p_gt_0": 0.9965,
+          "p_bc": 0.9816,
+          "p_wc": 0.0149
+        },
+        "NASAL CONGESTION (SPACE ADAPTATION)": {
+          "p_gt_0": 0.9878,
+          "p_bc": 0.9829,
+          "p_wc": 0.0049
+        },
+        "SHOULDER SPRAIN/STRAIN": {
+          "p_gt_0": 0.9844,
+          "p_bc": 0.9647,
+          "p_wc": 0.0197
+        },
+        "BACK PAIN (SPACE ADAPTATION)": {
+          "p_gt_0": 0.9757,
+          "p_bc": 0.9611,
+          "p_wc": 0.0146
+        },
+        "HEADACHE (CO2 INDUCED)": {
+          "p_gt_0": 0.9741,
+          "p_bc": 0.9498,
+          "p_wc": 0.0244
+        },
+        "INSOMNIA (SPACE ADAPTATION)": {
+          "p_gt_0": 0.9498,
+          "p_bc": 0.9451,
+          "p_wc": 0.0047
+        },
+        "SKIN INFECTION": {
+          "p_gt_0": 0.9071,
+          "p_bc": 0.8753,
+          "p_wc": 0.0317
+        },
+        "ELBOW SPRAIN/STRAIN": {
+          "p_gt_0": 0.8965,
+          "p_bc": 0.8786,
+          "p_wc": 0.0179
+        },
+        "HEADACHE (SPACE ADAPTATION)": {
+          "p_gt_0": 0.8848,
+          "p_bc": 0.8317,
+          "p_wc": 0.0531
+        },
+        "VISUAL IMPAIRMENT AND/OR INCREASED INTRACRANIAL PRESSURE (VIIP)(SPACE ADAPTATION)": {
+          "p_gt_0": 0.8756,
+          "p_bc": 0.8143,
+          "p_wc": 0.0613
+        },
+        "ANKLE SPRAIN/STRAIN": {
+          "p_gt_0": 0.875,
+          "p_bc": 0.8575,
+          "p_wc": 0.0175
+        },
+        "URINARY TRACT INFECTION": {
+          "p_gt_0": 0.8679,
+          "p_bc": 0.8245,
+          "p_wc": 0.0434
+        },
+        "ALLERGIC REACTION (MILD TO MODERATE)": {
+          "p_gt_0": 0.866,
+          "p_bc": 0.8314,
+          "p_wc": 0.0346
+        },
+        "PHARYNGITIS": {
+          "p_gt_0": 0.866,
+          "p_bc": 0.8271,
+          "p_wc": 0.039
+        },
+        "NECK SPRAIN/STRAIN": {
+          "p_gt_0": 0.8176,
+          "p_bc": 0.8012,
+          "p_wc": 0.0164
+        },
+        "MOUTH ULCER": {
+          "p_gt_0": 0.8069,
+          "p_bc": 0.7666,
+          "p_wc": 0.0403
+        },
+        "PARESTHESIAS SECONDARY TO EXTRAVEHICULAR ACTIVITY": {
+          "p_gt_0": 0.7368,
+          "p_bc": 0.7147,
+          "p_wc": 0.0221
+        },
+        "KNEE SPRAIN/STRAIN": {
+          "p_gt_0": 0.7337,
+          "p_bc": 0.7191,
+          "p_wc": 0.0147
+        },
+        "ACUTE SINUSITIS": {
+          "p_gt_0": 0.666,
+          "p_bc": 0.6127,
+          "p_wc": 0.0533
+        },
+        "EYE CHEMICAL BURN": {
+          "p_gt_0": 0.666,
+          "p_bc": 0.616,
+          "p_wc": 0.0499
+        },
+        "INDIGESTION": {
+          "p_gt_0": 0.666,
+          "p_bc": 0.6193,
+          "p_wc": 0.0466
+        },
+        "HEARING LOSS": {
+          "p_gt_0": 0.626,
+          "p_bc": 0.3913,
+          "p_wc": 0.2348
+        },
+        "WRIST SPRAIN/STRAIN": {
+          "p_gt_0": 0.6114,
+          "p_bc": 0.6022,
+          "p_wc": 0.0092
+        },
+        "CONSTIPATION (SPACE ADAPTATION)": {
+          "p_gt_0": 0.6065,
+          "p_bc": 0.6035,
+          "p_wc": 0.003
+        },
+        "EYE INFECTION": {
+          "p_gt_0": 0.599,
+          "p_bc": 0.5511,
+          "p_wc": 0.0479
+        },
+        "FINGERNAIL DELAMINATION SECONDARY TO EXTRAVEHICULAR ACTIVITY": {
+          "p_gt_0": 0.5523,
+          "p_bc": 0.5219,
+          "p_wc": 0.0304
+        },
+        "HIP SPRAIN/STRAIN": {
+          "p_gt_0": 0.5305,
+          "p_bc": 0.5199,
+          "p_wc": 0.0106
+        },
+        "GASTROENTERITIS": {
+          "p_gt_0": 0.5186,
+          "p_bc": 0.4771,
+          "p_wc": 0.0415
+        },
+        "CHOKING/OBSTRUCTED AIRWAY": {
+          "p_gt_0": 0.422,
+          "p_bc": 0.4199,
+          "p_wc": 0.0021
+        },
+        "OTITIS EXTERNA": {
+          "p_gt_0": 0.422,
+          "p_bc": 0.4157,
+          "p_wc": 0.0063
+        },
+        "OTITIS MEDIA": {
+          "p_gt_0": 0.422,
+          "p_bc": 0.3798,
+          "p_wc": 0.0422
+        },
+        "VAGINAL YEAST INFECTION": {
+          "p_gt_0": 0.3204,
+          "p_bc": 0.2723,
+          "p_wc": 0.0481
+        },
+        "HEMORRHOIDS": {
+          "p_gt_0": 0.3061,
+          "p_bc": 0.3046,
+          "p_wc": 0.0015
+        },
+        "MEDICATION OVERDOSE/ADVERSE REACTION": {
+          "p_gt_0": 0.3061,
+          "p_bc": 0.3046,
+          "p_wc": 0.0015
+        },
+        "LOWER EXTREMITY (LE) STRESS FRACTURE": {
+          "p_gt_0": 0.2094,
+          "p_bc": 0.1853,
+          "p_wc": 0.0241
+        },
+        "FINGER DISLOCATION": {
+          "p_gt_0": 0.167,
+          "p_bc": 0.1662,
+          "p_wc": 0.0008
+        },
+        "HERPES ZOSTER REACTIVATION (SHINGLES)": {
+          "p_gt_0": 0.167,
+          "p_bc": 0.1436,
+          "p_wc": 0.0234
+        },
+        "INFLUENZA": {
+          "p_gt_0": 0.167,
+          "p_bc": 0.1253,
+          "p_wc": 0.0418
+        },
+        "SKIN LACERATION": {
+          "p_gt_0": 0.167,
+          "p_bc": 0.0418,
+          "p_wc": 0.1253
+        },
+        "DENTAL EXPOSED PULP": {
+          "p_gt_0": 0.0956,
+          "p_bc": 0.0755,
+          "p_wc": 0.0201
+        },
+        "DECOMPRESSION SICKNESS SECONDARY TO EXTRAVEHICULAR ACTIVITY": {
+          "p_gt_0": 0.0903,
+          "p_bc": 0.0894,
+          "p_wc": 0.0009
+        },
+        "SMOKE INHALATION": {
+          "p_gt_0": 0.0864,
+          "p_bc": 0.0743,
+          "p_wc": 0.0121
+        },
+        "URINARY RETENTION (SPACE ADAPTATION)": {
+          "p_gt_0": 0.0816,
+          "p_bc": 0.0694,
+          "p_wc": 0.0122
+        },
+        "URINARY INCONTINENCE (SPACE ADAPTATION)": {
+          "p_gt_0": 0.0556,
+          "p_bc": 0.0508,
+          "p_wc": 0.0047
+        },
+        "ABNORMAL UTERINE BLEEDING": {
+          "p_gt_0": 0.0507,
+          "p_bc": 0.0497,
+          "p_wc": 0.001
+        },
+        "DENTAL CARIES": {
+          "p_gt_0": 0.046,
+          "p_bc": 0.029,
+          "p_wc": 0.017
+        },
+        "NOSE BLEED (SPACE ADAPTATION)": {
+          "p_gt_0": 0.0444,
+          "p_bc": 0.0428,
+          "p_wc": 0.0016
+        },
+        "DENTAL ABSCESS": {
+          "p_gt_0": 0.04,
+          "p_bc": 0.0316,
+          "p_wc": 0.0084
+        },
+        "HYPERTENSION": {
+          "p_gt_0": 0.0318,
+          "p_bc": 0.0281,
+          "p_wc": 0.0037
+        },
+        "DENTAL FILLING LOSS": {
+          "p_gt_0": 0.0252,
+          "p_bc": 0.023,
+          "p_wc": 0.0023
+        },
+        "BURNS SECONDARY TO FIRE": {
+          "p_gt_0": 0.0249,
+          "p_bc": 0.0248,
+          "p_wc": 0.0001
+        },
+        "NEPHROLITHIASIS": {
+          "p_gt_0": 0.0196,
+          "p_bc": 0.0119,
+          "p_wc": 0.0077
+        },
+        "ACUTE PROSTATITIS": {
+          "p_gt_0": 0.0194,
+          "p_bc": 0.0181,
+          "p_wc": 0.0013
+        },
+        "DEPRESSION": {
+          "p_gt_0": 0.0151,
+          "p_bc": 0.0139,
+          "p_wc": 0.0012
+        },
+        "ANXIETY": {
+          "p_gt_0": 0.0146,
+          "p_bc": 0.0139,
+          "p_wc": 0.0007
+        },
+        "DENTAL AVULSION (TOOTH LOSS)": {
+          "p_gt_0": 0.0145,
+          "p_bc": 0.0112,
+          "p_wc": 0.0033
+        },
+        "ACUTE RADIATION SYNDROME": {
+          "p_gt_0": 0.0127,
+          "p_bc": 0.0127,
+          "p_wc": 0.0001
+        },
+        "SEPSIS": {
+          "p_gt_0": 0.0119,
+          "p_bc": 0.0079,
+          "p_wc": 0.004
+        },
+        "WRIST FRACTURE": {
+          "p_gt_0": 0.0117,
+          "p_bc": 0.0093,
+          "p_wc": 0.0024
+        },
+        "ACUTE ARTHRITIS": {
+          "p_gt_0": 0.0098,
+          "p_bc": 0.0096,
+          "p_wc": 0.0002
+        },
+        "ACUTE DIVERTICULITIS": {
+          "p_gt_0": 0.0071,
+          "p_bc": 0.0053,
+          "p_wc": 0.0018
+        },
+        "DENTAL CROWN LOSS": {
+          "p_gt_0": 0.0052,
+          "p_bc": 0.0043,
+          "p_wc": 0.0008
+        },
+        "APPENDICITIS": {
+          "p_gt_0": 0.0047,
+          "p_bc": 0.0038,
+          "p_wc": 0.0008
+        },
+        "STROKE (CEREBROVASCULAR ACCIDENT)": {
+          "p_gt_0": 0.0046,
+          "p_bc": 0.003,
+          "p_wc": 0.0016
+        },
+        "ACUTE CHOLECYSTITIS/BILIARY COLIC": {
+          "p_gt_0": 0.0043,
+          "p_bc": 0.0039,
+          "p_wc": 0.0004
+        },
+        "TRAUMATIC HYPOVOLEMIC SHOCK": {
+          "p_gt_0": 0.0032,
+          "p_bc": 0.0019,
+          "p_wc": 0.0013
+        },
+        "ATRIAL FIBRILLATION/ ATRIAL FLUTTER": {
+          "p_gt_0": 0.0031,
+          "p_bc": 0.0025,
+          "p_wc": 0.0006
+        },
+        "ANGINA/MYOCARDIAL INFARCTION": {
+          "p_gt_0": 0.003,
+          "p_bc": 0.0025,
+          "p_wc": 0.0004
+        },
+        "ANAPHYLAXIS": {
+          "p_gt_0": 0.0025,
+          "p_bc": 0.0024,
+          "p_wc": 0.0
+        },
+        "ABDOMINAL WALL HERNIA": {
+          "p_gt_0": 0.0023,
+          "p_bc": 0.002,
+          "p_wc": 0.0003
+        },
+        "HEAD INJURY": {
+          "p_gt_0": 0.0021,
+          "p_bc": 0.0009,
+          "p_wc": 0.0012
+        },
+        "EYE CORNEAL ULCER": {
+          "p_gt_0": 0.0018,
+          "p_bc": 0.0018,
+          "p_wc": 0.0
+        },
+        "HIP/PROXIMAL FEMUR FRACTURE": {
+          "p_gt_0": 0.0018,
+          "p_bc": 0.0001,
+          "p_wc": 0.0017
+        },
+        "ACUTE PANCREATITIS": {
+          "p_gt_0": 0.0015,
+          "p_bc": 0.0013,
+          "p_wc": 0.0003
+        },
+        "CHEST INJURY": {
+          "p_gt_0": 0.0013,
+          "p_bc": 0.0004,
+          "p_wc": 0.0008
+        },
+        "SEIZURES": {
+          "p_gt_0": 0.0013,
+          "p_bc": 0.0012,
+          "p_wc": 0.0002
+        },
+        "LUMBAR SPINE FRACTURE": {
+          "p_gt_0": 0.001,
+          "p_bc": 0.0008,
+          "p_wc": 0.0002
+        },
+        "ABDOMINAL INJURY": {
+          "p_gt_0": 0.0008,
+          "p_bc": 0.0006,
+          "p_wc": 0.0002
+        },
+        "TOXIC EXPOSURE (AMMONIA)": {
+          "p_gt_0": 0.0008,
+          "p_bc": 0.0,
+          "p_wc": 0.0008
+        },
+        "RETINAL DETACHMENT": {
+          "p_gt_0": 0.0005,
+          "p_bc": 0.0002,
+          "p_wc": 0.0003
+        },
+        "ACUTE COMPARTMENT SYNDROME": {
+          "p_gt_0": 0.0003,
+          "p_bc": 0.0001,
+          "p_wc": 0.0002
+        },
+        "ALTITUDE SICKNESS": {
+          "p_gt_0": 0.0003,
+          "p_bc": 0.0003,
+          "p_wc": 0.0
+        },
+        "ELBOW DISLOCATION": {
+          "p_gt_0": 0.0003,
+          "p_bc": 0.0002,
+          "p_wc": 0.0
+        },
+        "ACUTE ANGLE-CLOSURE GLAUCOMA": {
+          "p_gt_0": 0.0002,
+          "p_bc": 0.0001,
+          "p_wc": 0.0
+        },
+        "SHOULDER DISLOCATION": {
+          "p_gt_0": 0.0002,
+          "p_bc": 0.0,
+          "p_wc": 0.0002
+        },
+        "BEHAVIORAL EMERGENCY": {
+          "p_gt_0": 0.0001,
+          "p_bc": 0.0001,
+          "p_wc": 0.0
+        },
+        "SUDDEN CARDIAC ARREST": {
+          "p_gt_0": 0.0001,
+          "p_bc": 0.0,
+          "p_wc": 0.0001
+        },
+        "CARDIOGENIC SHOCK SECONDARY TO MYOCARDIAL INFARCTION": {
+          "p_gt_0": 0.0,
+          "p_bc": 0.0,
+          "p_wc": 0.0
+        },
+        "EYE PENETRATION (FOREIGN BODY)": {
+          "p_gt_0": 0.0,
+          "p_bc": 0.0,
+          "p_wc": 0.0
+        },
+        "NEUROGENIC SHOCK": {
+          "p_gt_0": 0.0,
+          "p_bc": 0.0,
+          "p_wc": 0.0
+        }
+      },
+      "resource_mean_qty": {
+        "TYLENOL (ACETAMINOPHEN) 325 MG": 176.00371,
+        "MOTRIN (IBUPROFEN) 400MG": 146.764595,
+        "BENADRYL 25 MG CAPSULE": 70.88563,
+        "BZK WIPES": 43.42111,
+        "NITRILE GLOVES (LARGE, MEDIUM, AND SMALL) (PAIR)": 37.00987,
+        "BACTRIM DS (SULFAMETHOXAZOLE/TRIMETHOPRIM) 800 MG/160 MG TABLET": 36.91026667,
+        "GAUZE PADS (4X4)": 36.67717,
+        "BANDAID STRIP": 32.21611,
+        "COTTON SWABS": 27.98674,
+        "AMBIEN 10MG TABLET": 26.26183,
+        "CAMERA": 20.66542,
+        "PANOPTIC OPHTHALMOSCOPE": 18.9789,
+        "THERMOMETER": 18.79673,
+        "HOT AND COLD PAD": 18.4285,
+        "DISPOSABLE OTOSCOPE SPECULA": 17.55708,
+        "CLEOCIN (CLINDAMYCIN) 300MG": 17.374295,
+        "FLUORESCEIN 1MG STRIPS": 16.93635,
+        "REFRESH ARTIFICIAL TEARS (CARBOXYMETHYLCELLULOSE) 0.5%, 0.4ML BOTTLE": 16.3545441,
+        "VICODIN HP (HYDROCODONE/ ACETAMINOPHEN HP) 10 MG/660 MG": 11.11724,
+        "DIAMOX (ACETAZOLAMIDE) 250 MG TABLETS": 10.28968,
+        "IMODIUM (LOPERAMIDE HCL) 2 MG TABLET": 9.77684,
+        "AMOXICILLIN 500 MG CAPSULE": 9.615115,
+        "STETHOSCOPE": 9.49675,
+        "SUDAFED 12 HOUR (PSEUDOEPHEDRINE) 120 MG": 8.9983005,
+        "BENZOCAINE SWAB STICK ORAL 20%, 0.15 ML SWAB": 8.54085,
+        "OTOSCOPE HANDLE": 7.82021,
+        "OTOSCOPE HEAD": 7.82021,
+        "OTOSCOPE USB CABLE": 7.82021,
+        "URINE CHEMSTRIPS": 7.51834,
+        "LEVAQUIN (LEVOFLOXACIN) 500MG": 6.954983333,
+        "ACE BANDAGE 3 INCHES": 6.89365,
+        "BLOOD OXIMETER": 6.74794,
+        "PRILOSEC 20MG": 6.27175,
+        "SYRINGE (3CC)": 5.64441,
+        "SHARPS CONTAINER": 4.14556,
+        "PHENERGAN (PROMETHAZINE TABLET) 25 MG": 4.10617,
+        "AFRIN (OXYMETAZOLINE) 0.05% 15ML BOTTLE": 4.0920172,
+        "PROMETHAZINE INJECTABLE (PHENERGAN) 50MG/ML SINGLE DOSE VIAL": 3.875215,
+        "VALACYCLOVIR 1 GM TABLET": 3.78774,
+        "TONGUE DEPRESSOR": 2.64333,
+        "FOAM ELECTRODES": 2.5428,
+        "DULCOLAX (BISACODYL) TABLET 5MG": 2.45253,
+        "ULTRASOUND MACHINE": 2.25821,
+        "WATER": 2.24756,
+        "URINE COLOR CHART": 2.02571,
+        "PEPTO-BISMOL 262MG CHEWABLE TABS": 2.01558,
+        "PENLIGHT": 1.99158,
+        "LOPRESSOR (METOPROLOL) 50 MG": 1.81954,
+        "TONOMETER": 1.73542,
+        "TONOMETER TIP COVER": 1.73542,
+        "SPACE ANTICIPATION GLASSES": 1.73471,
+        "TROPICAMIDE 1%": 1.73469,
+        "FLUOCINONIDE 0.05%, 30GM TUBE": 1.68876905,
+        "PREDNISONE 20 MG": 1.68466,
+        "EFFEXOR XR (VENLAFAXINE XR) 75 MG CAPSULES": 1.38989,
+        "BLOOD PRESSURE /ECG MONITOR": 1.18202,
+        "EYEWASH WASTE WATER BAG": 1.16843,
+        "SCISSORS - TRAUMA": 1.12471,
+        "EYE WASH GOGGLES & TUBING": 1.08844,
+        "SPACE STATION EYE WASH": 1.08844,
+        "TORADOL (KETOROLAC) 30MG/ML, 2ML SINGLE DOSE VIAL": 1.058,
+        "BLOOD PRESSURE CUFF - LARGE": 1.01417,
+        "ZOLOFT (SERTRALINE) 50 MG": 0.86569,
+        "ULTRASOUND GEL": 0.83194,
+        "ASPIRIN 325MG TAB.": 0.76239,
+        "MOXIFLOXACIN (AVELOX) 0.5%, 3ML BOTTLE": 0.5471538,
+        "HEIMLICH MANEUVER": 0.54695,
+        "SMOOTH FORCEPS": 0.54691,
+        "EAR WICK": 0.54496,
+        "ZITHROMAX (AZITHROMYCIN) 250 MG": 0.5413,
+        "ERTAPENEM 1GM": 0.52228,
+        "IODINE SWAB STICK": 0.51596,
+        "CYCLOPENTOLATE 2% 15ML BOTTLE.": 0.501109752,
+        "DIFLUCAN (FLUCONAZOLE) 150 MG": 0.49174,
+        "IV FLUID 1L (1000ML)": 0.45777,
+        "NEEDLE (23G)": 0.45148,
+        "ZOFRAN (ONDANSETRON) 8 MG TABLET": 0.38266,
+        "ACE BANDAGE 4 INCHES": 0.37855,
+        "CMRS": 0.36355,
+        "ESTROGEN 1.25 MG TABLETS": 0.36222,
+        "ACE BANDAGE 2 INCHES": 0.31958,
+        "MUPIROCIN (BACTROBAN) 2%, 22 GM TUBE": 0.31294402,
+        "LOTRIMIN AF CREAM (CLOTRIMAZOLE) 1%, 30GM TUBE": 0.3092182,
+        "SAM SPLINT - LEG/ARM SPLINT": 0.28171,
+        "STERILE GLOVES (LARGE, MEDIUM, AND SMALL) (PAIR)": 0.23755,
+        "FLAGYL (METRONIDAZOLE) 500MG": 0.23439,
+        "DENTAL MIRROR (H)": 0.2322,
+        "PROPARACAINE EYE DROPS 0.5%, 15ML BOTTLE": 0.21541556,
+        "IV ADMINISTRATION SET": 0.20246,
+        "TOURNIQUET": 0.19844,
+        "TAMSULOSIN 0.4 MG TABLET": 0.19689,
+        "IV PRESSURE INFUSER": 0.19207,
+        "BACITRACIN 500 UNITS/GM. 28 GM TUBE": 0.18050712,
+        "FINGER SPLINT": 0.17959,
+        "COTTON BALLS": 0.16726,
+        "ZANTAC (RANITIDINE) 150 MG": 0.16541,
+        "COTTON PELLET": 0.16316,
+        "DILAUDID (HYDROMORPHONE) 2MG/ML, 1ML SYRINGE": 0.16203,
+        "IV CAP": 0.15509,
+        "DENTAL EUGENOL ANESTHETIC 1ML ORAL SYRINGE": 0.15126,
+        "IV CATHETER (18G)": 0.1494,
+        "LIDOCAINE JELLY 2% 30ML TUBE": 0.1407478,
+        "CIPROFLOXACIN AND DEXAMETHASONE (CIPRODEX) 3%,7%, 7.5 ML BOTTLE": 0.1404162,
+        "SKIN STAPLE REMOVER": 0.13699,
+        "SKIN STAPLER": 0.13697,
+        "NEEDLE DRIVER (AA)": 0.13594,
+        "NYLON SUTURE 5.0": 0.13594,
+        "SUTURE SCISSORS (BB)": 0.13594,
+        "TOOTHED FORCEPS (EE)": 0.13594,
+        "ABSORBABLE SUTURE 3.0": 0.13592,
+        "NYLON SUTURE 2.0": 0.13592,
+        "SYRINGE (10CC)": 0.12589,
+        "MEDICAL TAPE": 0.1089511,
+        "ATIVAN (LORAZEPAM) 1 MG TABLET": 0.10838,
+        "URINE CATHETER SHORT": 0.10056,
+        "URINE CATHETER STRAIGHT": 0.10056,
+        "DCS EXAMINATION SCORECARD": 0.09244,
+        "DERMABOND APPLICATOR 0.5ML": 0.0908,
+        "LIDOCAINE (XYLOCAINE) PLAIN 1%, 10ML MULTI DOSE VIAL": 0.08671,
+        "SILVER NITRATE STICK 75%/25%": 0.08138,
+        "NONSTICK BANDAGE (TELFA PADS)": 0.07541,
+        "DEXAMETHASONE (DECADRON) 10MG INJECTABLE": 0.07516,
+        "IV CATHETER (20G)": 0.05534,
+        "EPT": 0.05108,
+        "BURN BANDAGE": 0.05024,
+        "DENTAL EXPLORER/PROBE (E)": 0.04819,
+        "NITROGLYCERIN TABLET 0.4MG": 0.03895,
+        "VALIUM (DIAZEPAM) 5 MG/ML, 2 ML SYRINGE": 0.03742,
+        "VARIABLE OXYGEN SYSTEM": 0.02928,
+        "PSYCHOTHERAPY": 0.02915,
+        "ALBUTEROL INHALER (PROVENTIL) 90 MCG, 6.7 GM": 0.02899,
+        "SURGICAL LUBRICANT": 0.02832,
+        "AMBU BAG AND MASK": 0.02702,
+        "DENTAL CARVER FILE (G)": 0.02598,
+        "ILMA ENDOTRACHEAL TUBE 7.0/7.5 & ENDOTRACHEAL TUBE 7.0/8.0": 0.02585,
+        "TEMPORARY TOOTH FILLING": 0.02506,
+        "ILMA SYRINGE": 0.02498,
+        "SUCTION DEVICE": 0.02498,
+        "SUCTION DEVICE COLLECTION BAG": 0.02498,
+        "SUCTION DEVICE SYRINGE": 0.02498,
+        "VOS INTUBATED PATIENT HARDWARE (VENTILATOR/RESPIRATOR)": 0.02498,
+        "SUCTION TIP - MOUTH (CURETTE)": 0.02411,
+        "NEEDLE [25G]": 0.02298,
+        "INTRAOSSEOUS DEVICE STARTER KIT": 0.02049,
+        "INTRAOSSEOUS INJECTION DEVICE": 0.02049,
+        "ROCEPHIN (CEFTRIAXONE) 1 GM": 0.016084167,
+        "ETHINYL ESTRADIOL / NORGESTREL 0.05 MG/ 0.5 MG": 0.01588,
+        "URINARY COLLECTION BAG (LEG BAG)": 0.01486,
+        "ADRENALINE (EPINEPHRINE 1:10000) 10ML": 0.01251,
+        "DENTAL ELEVATOR - 301 (I)": 0.00864,
+        "DENTAL ELEVATOR - 34S (J)": 0.00864,
+        "DENTAL FORCEPS-10S (A)": 0.00864,
+        "DENTAL FORCEPS-151A (B)": 0.00864,
+        "DENTAL FORCEPS-17 (C)": 0.00864,
+        "DILANTIN (PHENYTOIN) 300MG CAPSULES": 0.0082,
+        "KETAMINE 50 MG/ML, 10 ML MULTI DOSE VIAL": 0.007494,
+        "ILMA STABILIZING ROD": 0.00642,
+        "ILMA CUE CARD": 0.00555,
+        "MAXIMUM ABSORBENCY GARMENT (MAG)": 0.00527,
+        "SALINE NOSE SPRAY 22ML BOTTLE": 0.004443,
+        "CLEAR BANDAGE": 0.0032,
+        "LIDOCAINE W/ EPINEPHRINE (XYLOCAINE) 2 %, 2-ML UNITS 1:100,000 EPI, 20 ML. MULTI DOSE VIALS.": 0.002948,
+        "BENADRYL 50 MG/ML, 1ML INJECTABLE": 0.00249,
+        "EPIPEN 1:1000": 0.00249,
+        "HEMOSTATS": 0.00247,
+        "SCALPEL #11 (SCALPEL BLADE & HANDLE)": 0.00247,
+        "ATROPINE 1 MG, 10ML SYRINGE.": 0.00238,
+        "ERYTHROMYCIN OINTMENT 0.5%, 3.5 GM TUBE": 0.00194,
+        "BIOHAZARD TRASH BAG": 0.00187,
+        "NASAL PACKING (POSTERIOR NASAL PACKING)": 0.00177,
+        "ENDOTRACHEAL STYLET": 0.00174,
+        "IV CATHETER (14G)": 0.00174,
+        "IV CATHETER (22G)": 0.00174,
+        "DENTAL ADHESIVE TIP": 0.00092,
+        "SUCTION TUBING - ENDOTRACHEAL TUBE": 0.00087,
+        "SYRINGE (35CC)": 0.00087,
+        "URINE CATHETER FOLEY": 0.00032,
+        "SUCTION TUBING - GASTRIC TUBE": 0.00031,
+        "DENTAL ADHESIVE (76 GRAMS)": 9.2e-05,
+        "AED": 8e-05,
+        "LIDOCAINE (XYLOCAINE) CARDIAC 2% (20MG/ML) 5ML SYRINGE": 8e-05,
+        "ABILIFY (ARIPIPRAZOLE) 7.5 MG/ML, 1.3 ML": 3e-05,
+        "EYE SHIELD": 1e-05,
+        "SUDAFED (PSEUDOEPHEDRINE) 30MG": 2e-06,
+        "ABILIFY (ARIPIPRAZOLE) 5 MG": 0.0,
+        "ANTIVERT (MECLIZINE) 25 MG": 0.0,
+        "BANDAID (2X3)": 0.0,
+        "BANDAID (KNUCKLE)": 0.0,
+        "BANDAID DOT": 0.0,
+        "BLOOD PRESSURE CUFF - SMALL": 0.0,
+        "BOUGIE ET TUBE INTRODUCER": 0.0,
+        "CLARITIN (LORATADINE)10MG TABLET": 0.0,
+        "DEBROX FOR EARWAX (CARBAMIDE PEROXIDE) 6.5% 15ML BOTTLE": 0.0,
+        "DENTAL AMALGAM FILE": 0.0,
+        "DENTAL CROWN REMOVER": 0.0,
+        "DENTAL SYRINGE (TUBEX)": 0.0,
+        "EAR CURETTE": 0.0,
+        "EYE SIMULATOR CORNEA": 0.0,
+        "FLUTICASONE 220MCG, 12GM INHALER": 0.0,
+        "G1 CAMCORDER": 0.0,
+        "ILMA HARDWARE": 0.0,
+        "LARYNGOSCOPE (BLADE)": 0.0,
+        "LARYNGOSCOPE HANDLE": 0.0,
+        "MELATONIN 3 MG": 0.0,
+        "MIRROR": 0.0,
+        "NASAL AIRWAY 6MM": 0.0,
+        "NASAL AIRWAY 7MM": 0.0,
+        "NEEDLE PLASTIC": 0.0,
+        "ORAL AIRWAY": 0.0,
+        "OXYGEN MASK - RESUSCITATION MASK": 0.0,
+        "OXYGEN TUBING": 0.0,
+        "PROVIGIL (MODAFINIL) 200 MG TABLETS": 0.0,
+        "REFRESH EYE OINTMENT (PETROLATUM WHITE AND MINERAL OIL) 42.5%; 57.3%, 3.5GM": 0.0,
+        "ROBINUL (GLYCOPYRROLATE) 0.2MG/ML": 0.0,
+        "ROLLED GAUZE": 0.0,
+        "STETHOSCOPE EAR PIECES": 0.0,
+        "SUCTION CARTRIDGE": 0.0,
+        "SURGICAL TOOLS KIT": 0.0,
+        "SYRINGE (5CC)": 0.0,
+        "SYRINGE (60ML)": 0.0,
+        "TOBRAMYCIN AND DEXAMETHASONE 0.3%; 0.1%, 10ML BOTTLE": 0.0,
+        "URINE CATHETER COUDE": 0.0,
+        "WOUND PACKING": 0.0,
+        "ZYRTEC (CETIRIZINE) 10 MG TABLET": 0.0
+      },
+      "top_qamtl_sample": {
+        "VIIP_WC": 572.52,
+        "VIIP_BC": 437.35,
+        "SKIN_ABRASION_WC": 208.33,
+        "EYE_CHEMICAL_BURN_WC": 126.68,
+        "SKIN_LACERATION_WC": 126.0
+      }
+    },
+    "appendix_b_environmental": [
+      "Acute Radiation Syndrome",
+      "Altitude Sickness",
+      "Barotrauma (ear/sinus block)",
+      "Burns secondary to Fire",
+      "Decompression Sickness Secondary to EVA",
+      "Eye Chemical Burn",
+      "Headache (CO2 induced)",
+      "Smoke Inhalation",
+      "Toxic Exposure: Ammonia"
+    ],
+    "audit": {
+      "table7_count": 99,
+      "table8_count": 99,
+      "table9_resource_count": 224,
+      "table10_resource_count": 224
+    }
+  }
+}

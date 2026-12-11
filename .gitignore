@@ -1,0 +1,23 @@
+# Raw downloaded NASA PDFs, local working spreadsheets, and private manifests (not tracked)
+data/raw/*
+!data/raw/README.md
+
+# Offline raw-workbook ingestion scripts (data/processed/*.json is the committed public dataset)
+scripts/extract_imm100.py
+scripts/extract_impact119.py
+scripts/extract_benchmarks.py
+
+# Build artifacts & caches
+build/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
+.env.*
+*.log
+.DS_Store

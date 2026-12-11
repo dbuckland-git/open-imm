@@ -1,0 +1,5527 @@
+{
+  "stage_a_s403_single_condition": {
+    "drm1_iss_6mo": {
+      "n_trials": 20000,
+      "runtime_sec": 52.97,
+      "conditions_compared": 99,
+      "pearson_r": 0.978903,
+      "spearman_rho": 0.98777,
+      "mae": 0.036097,
+      "rmse": 0.074075,
+      "within_20pct_or_005_count": 82,
+      "within_20pct_or_005_pct": 82.83,
+      "resource_mean_qty_matched": 159,
+      "resource_pearson_r": 0.98535,
+      "top_15_discrepancies": [
+        {
+          "condition_id": "hip_sprain_strain",
+          "nasa_name": "HIP SPRAIN/STRAIN",
+          "nasa_p_gt_0": 0.3148,
+          "sim_p_gt_0": 0.61535,
+          "abs_diff": 0.30055,
+          "rel_diff_pct": 95.47,
+          "within_20pct_or_005": false,
+          "rws_note": ""
+        },
+        {
+          "condition_id": "knee_sprain_strain",
+          "nasa_name": "KNEE SPRAIN/STRAIN",
+          "nasa_p_gt_0": 0.484,
+          "sim_p_gt_0": 0.7822,
+          "abs_diff": 0.2982,
+          "rel_diff_pct": 61.61,
+          "within_20pct_or_005": false,
+          "rws_note": ""
+        },
+        {
+          "condition_id": "skin_laceration",
+          "nasa_name": "SKIN LACERATION",
+          "nasa_p_gt_0": 0.0873,
+          "sim_p_gt_0": 0.29725,
+          "abs_diff": 0.20995,
+          "rel_diff_pct": 240.49,
+          "within_20pct_or_005": false,
+          "rws_note": ""
+        },
+        {
+          "condition_id": "eye_chemical_burn",
+          "nasa_name": "EYE CHEMICAL BURN",
+          "nasa_p_gt_0": 0.422,
+          "sim_p_gt_0": 0.21575,
+          "abs_diff": -0.20625,
+          "rel_diff_pct": -48.87,
+          "within_20pct_or_005": false,
+          "rws_note": "02/2020 anti-fog surfactant hazard removed from ISS exposure rate"
+        },
+        {
+          "condition_id": "visual_impairment_and_or_increased_intracranial_pressure_viipspace_adaptation",
+          "nasa_name": "VISUAL IMPAIRMENT AND/OR INCREASED INTRACRANIAL PRESSURE (VIIP)(SPACE ADAPTATION)",
+          "nasa_p_gt_0": 0.8756,
+          "sim_p_gt_0": 0.70005,
+          "abs_diff": -0.17555,
+          "rel_diff_pct": -20.05,
+          "within_20pct_or_005": false,
+          "rws_note": "2019-2020 SANS/VIIP clinical timeline & WC EVAC revision (Appendix C 03/2020)"
+        },
+        {
+          "condition_id": "ankle_sprain_strain",
+          "nasa_name": "ANKLE SPRAIN/STRAIN",
+          "nasa_p_gt_0": 0.6464,
+          "sim_p_gt_0": 0.4718,
+          "abs_diff": -0.1746,
+          "rel_diff_pct": -27.01,
+          "within_20pct_or_005": false,
+          "rws_note": ""
+        },
+        {
+          "condition_id": "pharyngitis",
+          "nasa_name": "PHARYNGITIS",
+          "nasa_p_gt_0": 0.634,
+          "sim_p_gt_0": 0.46605,
+          "abs_diff": -0.16795,
+          "rel_diff_pct": -26.49,
+          "within_20pct_or_005": false,
+          "rws_note": ""
+        },
+        {
+          "condition_id": "mouth_ulcer",
+          "nasa_name": "MOUTH ULCER",
+          "nasa_p_gt_0": 0.5606,
+          "sim_p_gt_0": 0.3956,
+          "abs_diff": -0.165,
+          "rel_diff_pct": -29.43,
+          "within_20pct_or_005": false,
+          "rws_note": ""
+        },
+        {
+          "condition_id": "headache_co2_induced",
+          "nasa_name": "HEADACHE (CO2 INDUCED)",
+          "nasa_p_gt_0": 0.8392,
+          "sim_p_gt_0": 0.9767,
+          "abs_diff": 0.1375,
+          "rel_diff_pct": 16.38,
+          "within_20pct_or_005": true,
+          "rws_note": ""
+        },
+        {
+          "condition_id": "acute_sinusitis",
+          "nasa_name": "ACUTE SINUSITIS",
+          "nasa_p_gt_0": 0.422,
+          "sim_p_gt_0": 0.29015,
+          "abs_diff": -0.13185,
+          "rel_diff_pct": -31.24,
+          "within_20pct_or_005": false,
+          "rws_note": ""
+        },
+        {
+          "condition_id": "eye_infection",
+          "nasa_name": "EYE INFECTION",
+          "nasa_p_gt_0": 0.3667,
+          "sim_p_gt_0": 0.495,
+          "abs_diff": 0.1283,
+          "rel_diff_pct": 34.99,
+          "within_20pct_or_005": false,
+          "rws_note": ""
+        },
+        {
+          "condition_id": "urinary_tract_infection",
+          "nasa_name": "URINARY TRACT INFECTION",
+          "nasa_p_gt_0": 0.6366,
+          "sim_p_gt_0": 0.5115,
+          "abs_diff": -0.1251,
+          "rel_diff_pct": -19.65,
+          "within_20pct_or_005": true,
+          "rws_note": ""
+        },
+        {
+          "condition_id": "allergic_reaction_mild_to_moderate",
+          "nasa_name": "ALLERGIC REACTION (MILD TO MODERATE)",
+          "nasa_p_gt_0": 0.634,
+          "sim_p_gt_0": 0.75875,
+          "abs_diff": 0.12475,
+          "rel_diff_pct": 19.68,
+          "within_20pct_or_005": true,
+          "rws_note": ""
+        },
+        {
+          "condition_id": "hearing_loss",
+          "nasa_name": "HEARING LOSS",
+          "nasa_p_gt_0": 0.3885,
+          "sim_p_gt_0": 0.27905,
+          "abs_diff": -0.10945,
+          "rel_diff_pct": -28.17,
+          "within_20pct_or_005": false,
+          "rws_note": ""
+        },
+        {
+          "condition_id": "respiratory_infection",
+          "nasa_name": "RESPIRATORY INFECTION",
+          "nasa_p_gt_0": 0.951,
+          "sim_p_gt_0": 0.84835,
+          "abs_diff": -0.10265,
+          "rel_diff_pct": -10.79,
+          "within_20pct_or_005": true,
+          "rws_note": ""
+        }
+      ]
+    },
+    "drm2_iss_12mo": {
+      "n_trials": 20000,
+      "runtime_sec": 94.96,
+      "conditions_compared": 99,
+      "pearson_r": 0.980257,
+      "spearman_rho": 0.987901,
+      "mae": 0.036413,
+      "rmse": 0.078837,
+      "within_20pct_or_005_count": 84,
+      "within_20pct_or_005_pct": 84.85,
+      "resource_mean_qty_matched": 157,
+      "resource_pearson_r": 0.985961,
+      "top_15_discrepancies": [
+        {
+          "condition_id": "skin_laceration",
+          "nasa_name": "SKIN LACERATION",
+          "nasa_p_gt_0": 0.167,
+          "sim_p_gt_0": 0.50505,
+          "abs_diff": 0.33805,
+          "rel_diff_pct": 202.43,
+          "within_20pct_or_005": false,
+          "rws_note": ""
+        },
+        {
+          "condition_id": "hip_sprain_strain",
+          "nasa_name": "HIP SPRAIN/STRAIN",
+          "nasa_p_gt_0": 0.5305,
+          "sim_p_gt_0": 0.8525,
+          "abs_diff": 0.322,
+          "rel_diff_pct": 60.7,
+          "within_20pct_or_005": false,
+          "rws_note": ""
+        },
+        {
+          "condition_id": "eye_chemical_burn",
+          "nasa_name": "EYE CHEMICAL BURN",
+          "nasa_p_gt_0": 0.666,
+          "sim_p_gt_0": 0.39445,
+          "abs_diff": -0.27155,
+          "rel_diff_pct": -40.77,
+          "within_20pct_or_005": false,
+          "rws_note": "02/2020 anti-fog surfactant hazard removed from ISS exposure rate"
+        },
+        {
+          "condition_id": "knee_sprain_strain",
+          "nasa_name": "KNEE SPRAIN/STRAIN",
+          "nasa_p_gt_0": 0.7337,
+          "sim_p_gt_0": 0.95455,
+          "abs_diff": 0.22085,
+          "rel_diff_pct": 30.1,
+          "within_20pct_or_005": false,
+          "rws_note": ""
+        },
+        {
+          "condition_id": "visual_impairment_and_or_increased_intracranial_pressure_viipspace_adaptation",
+          "nasa_name": "VISUAL IMPAIRMENT AND/OR INCREASED INTRACRANIAL PRESSURE (VIIP)(SPACE ADAPTATION)",
+          "nasa_p_gt_0": 0.8756,
+          "sim_p_gt_0": 0.69425,
+          "abs_diff": -0.18135,
+          "rel_diff_pct": -20.71,
+          "within_20pct_or_005": false,
+          "rws_note": "2019-2020 SANS/VIIP clinical timeline & WC EVAC revision (Appendix C 03/2020)"
+        },
+        {
+          "condition_id": "mouth_ulcer",
+          "nasa_name": "MOUTH ULCER",
+          "nasa_p_gt_0": 0.8069,
+          "sim_p_gt_0": 0.64255,
+          "abs_diff": -0.16435,
+          "rel_diff_pct": -20.37,
+          "within_20pct_or_005": false,
+          "rws_note": ""
+        },
+        {
+          "condition_id": "acute_sinusitis",
+          "nasa_name": "ACUTE SINUSITIS",
+          "nasa_p_gt_0": 0.666,
+          "sim_p_gt_0": 0.5037,
+          "abs_diff": -0.1623,
+          "rel_diff_pct": -24.37,
+          "within_20pct_or_005": false,
+          "rws_note": ""
+        },
+        {
+          "condition_id": "ankle_sprain_strain",
+          "nasa_name": "ANKLE SPRAIN/STRAIN",
+          "nasa_p_gt_0": 0.875,
+          "sim_p_gt_0": 0.71775,
+          "abs_diff": -0.15725,
+          "rel_diff_pct": -17.97,
+          "within_20pct_or_005": true,
+          "rws_note": ""
+        },
+        {
+          "condition_id": "pharyngitis",
+          "nasa_name": "PHARYNGITIS",
+          "nasa_p_gt_0": 0.866,
+          "sim_p_gt_0": 0.71405,
+          "abs_diff": -0.15195,
+          "rel_diff_pct": -17.55,
+          "within_20pct_or_005": true,
+          "rws_note": ""
+        },
+        {
+          "condition_id": "hearing_loss",
+          "nasa_name": "HEARING LOSS",
+          "nasa_p_gt_0": 0.626,
+          "sim_p_gt_0": 0.4805,
+          "abs_diff": -0.1455,
+          "rel_diff_pct": -23.24,
+          "within_20pct_or_005": false,
+          "rws_note": ""
+        },
+        {
+          "condition_id": "herpes_zoster_reactivation_shingles",
+          "nasa_name": "HERPES ZOSTER REACTIVATION (SHINGLES)",
+          "nasa_p_gt_0": 0.167,
+          "sim_p_gt_0": 0.31185,
+          "abs_diff": 0.14485,
+          "rel_diff_pct": 86.74,
+          "within_20pct_or_005": false,
+          "rws_note": "Updated terrestrial reactivation cohort rate in 2019-2020 iMED"
+        },
+        {
+          "condition_id": "eye_infection",
+          "nasa_name": "EYE INFECTION",
+          "nasa_p_gt_0": 0.599,
+          "sim_p_gt_0": 0.74135,
+          "abs_diff": 0.14235,
+          "rel_diff_pct": 23.76,
+          "within_20pct_or_005": false,
+          "rws_note": ""
+        },
+        {
+          "condition_id": "otitis_externa",
+          "nasa_name": "OTITIS EXTERNA",
+          "nasa_p_gt_0": 0.422,
+          "sim_p_gt_0": 0.3116,
+          "abs_diff": -0.1104,
+          "rel_diff_pct": -26.16,
+          "within_20pct_or_005": false,
+          "rws_note": ""
+        },
+        {
+          "condition_id": "urinary_tract_infection",
+          "nasa_name": "URINARY TRACT INFECTION",
+          "nasa_p_gt_0": 0.8679,
+          "sim_p_gt_0": 0.7602,
+          "abs_diff": -0.1077,
+          "rel_diff_pct": -12.41,
+          "within_20pct_or_005": true,
+          "rws_note": ""
+        },
+        {
+          "condition_id": "choking_obstructed_airway",
+          "nasa_name": "CHOKING/OBSTRUCTED AIRWAY",
+          "nasa_p_gt_0": 0.422,
+          "sim_p_gt_0": 0.3154,
+          "abs_diff": -0.1066,
+          "rel_diff_pct": -25.26,
+          "within_20pct_or_005": false,
+          "rws_note": ""
+        }
+      ]
+    }
+  },
+  "stage_b_calibration_sweep": {
+    "n_trials_per_benchmark": 20000,
+    "sweep_results": [
+      {
+        "candidate": "baseline_jeffreys_mid_mix",
+        "patch": {},
+        "composite_score": 0.14896,
+        "sub_scores": {
+          "a4_ft": 0.08696,
+          "a4_mc": 0.22134,
+          "iss_ft": 0.06841,
+          "orion_417": 0.04621,
+          "orion_406_inf": 0.3219
+        },
+        "metrics": {
+          "a4_ft": {
+            "tme": 22.74,
+            "chi": 97.43,
+            "pevac": 0.0039,
+            "plocl": 0.00035
+          },
+          "a4_mc": {
+            "tme": 22.74,
+            "chi": 97.42,
+            "pevac": 0.005,
+            "plocl": 0.00045
+          },
+          "iss_ft": {
+            "tme": 97.82,
+            "chi": 95.15,
+            "pevac": 0.03265,
+            "plocl": 0.0057
+          },
+          "orion_417": {
+            "tme": 17.09,
+            "chi": 96.31,
+            "pevac": 0.0415,
+            "plocl": 0.0005
+          },
+          "orion_406_inf": {
+            "tme": 17.14,
+            "chi": 97.13,
+            "pevac": 0.0108,
+            "plocl": 0.00065
+          }
+        },
+        "wall_sec": 47.23
+      },
+      {
+        "candidate": "prior_mle_0_0",
+        "patch": {
+          "gamma_prior_alpha_offset": 0.0,
+          "beta_prior_offset": 0.0
+        },
+        "composite_score": 0.15068,
+        "sub_scores": {
+          "a4_ft": 0.13118,
+          "a4_mc": 0.23066,
+          "iss_ft": 0.05725,
+          "orion_417": 0.04356,
+          "orion_406_inf": 0.29075
+        },
+        "metrics": {
+          "a4_ft": {
+            "tme": 22.54,
+            "chi": 97.48,
+            "pevac": 0.0033,
+            "plocl": 0.0006
+          },
+          "a4_mc": {
+            "tme": 22.53,
+            "chi": 97.47,
+            "pevac": 0.0047,
+            "plocl": 0.0005
+          },
+          "iss_ft": {
+            "tme": 96.44,
+            "chi": 95.34,
+            "pevac": 0.0317,
+            "plocl": 0.0053
+          },
+          "orion_417": {
+            "tme": 17.04,
+            "chi": 96.39,
+            "pevac": 0.0387,
+            "plocl": 0.0006
+          },
+          "orion_406_inf": {
+            "tme": 17.08,
+            "chi": 97.14,
+            "pevac": 0.01005,
+            "plocl": 0.0007
+          }
+        },
+        "wall_sec": 46.0
+      },
+      {
+        "candidate": "prior_uniform_1_0",
+        "patch": {
+          "gamma_prior_alpha_offset": 1.0,
+          "beta_prior_offset": 1.0
+        },
+        "composite_score": 0.1804,
+        "sub_scores": {
+          "a4_ft": 0.10449,
+          "a4_mc": 0.23694,
+          "iss_ft": 0.09102,
+          "orion_417": 0.08087,
+          "orion_406_inf": 0.38867
+        },
+        "metrics": {
+          "a4_ft": {
+            "tme": 22.95,
+            "chi": 97.39,
+            "pevac": 0.00425,
+            "plocl": 0.0004
+          },
+          "a4_mc": {
+            "tme": 22.95,
+            "chi": 97.39,
+            "pevac": 0.00395,
+            "plocl": 0.0006
+          },
+          "iss_ft": {
+            "tme": 99.09,
+            "chi": 95.05,
+            "pevac": 0.0337,
+            "plocl": 0.00555
+          },
+          "orion_417": {
+            "tme": 17.21,
+            "chi": 96.16,
+            "pevac": 0.04515,
+            "plocl": 0.00075
+          },
+          "orion_406_inf": {
+            "tme": 17.26,
+            "chi": 97.05,
+            "pevac": 0.01155,
+            "plocl": 0.0007
+          }
+        },
+        "wall_sec": 47.06
+      },
+      {
+        "candidate": "cp2_dur_ml",
+        "patch": {
+          "cp2_duration_mode": "ml"
+        },
+        "composite_score": 0.14896,
+        "sub_scores": {
+          "a4_ft": 0.08696,
+          "a4_mc": 0.22134,
+          "iss_ft": 0.06841,
+          "orion_417": 0.04621,
+          "orion_406_inf": 0.3219
+        },
+        "metrics": {
+          "a4_ft": {
+            "tme": 22.74,
+            "chi": 97.43,
+            "pevac": 0.0039,
+            "plocl": 0.00035
+          },
+          "a4_mc": {
+            "tme": 22.74,
+            "chi": 97.42,
+            "pevac": 0.005,
+            "plocl": 0.00045
+          },
+          "iss_ft": {
+            "tme": 97.82,
+            "chi": 95.15,
+            "pevac": 0.03265,
+            "plocl": 0.0057
+          },
+          "orion_417": {
+            "tme": 17.09,
+            "chi": 96.31,
+            "pevac": 0.0415,
+            "plocl": 0.0005
+          },
+          "orion_406_inf": {
+            "tme": 17.14,
+            "chi": 97.13,
+            "pevac": 0.0108,
+            "plocl": 0.00065
+          }
+        },
+        "wall_sec": 46.26
+      },
+      {
+        "candidate": "raf_all_or_nothing",
+        "patch": {
+          "raf_mode": "all_or_nothing"
+        },
+        "composite_score": 0.58144,
+        "sub_scores": {
+          "a4_ft": 0.08696,
+          "a4_mc": 0.11292,
+          "iss_ft": 0.06841,
+          "orion_417": 0.6668,
+          "orion_406_inf": 1.97209
+        },
+        "metrics": {
+          "a4_mc": {
+            "tme": 22.73,
+            "chi": 97.4,
+            "pevac": 0.0062,
+            "plocl": 0.00075
+          },
+          "orion_417": {
+            "tme": 17.03,
+            "chi": 94.52,
+            "pevac": 0.0886,
+            "plocl": 0.001
+          },
+          "orion_406_inf": {
+            "tme": 17.13,
+            "chi": 95.65,
+            "pevac": 0.03425,
+            "plocl": 0.0009
+          },
+          "a4_ft": {
+            "tme": 22.74,
+            "chi": 97.43,
+            "pevac": 0.0039,
+            "plocl": 0.00035
+          },
+          "iss_ft": {
+            "tme": 97.82,
+            "chi": 95.15,
+            "pevac": 0.03265,
+            "plocl": 0.0057
+          }
+        },
+        "wall_sec": 21.5
+      },
+      {
+        "candidate": "raf_linear_bounds",
+        "patch": {
+          "raf_mode": "linear_bounds"
+        },
+        "composite_score": 0.16452,
+        "sub_scores": {
+          "a4_ft": 0.08696,
+          "a4_mc": 0.28053,
+          "iss_ft": 0.06841,
+          "orion_417": 0.08212,
+          "orion_406_inf": 0.30457
+        },
+        "metrics": {
+          "a4_mc": {
+            "tme": 22.74,
+            "chi": 97.44,
+            "pevac": 0.0037,
+            "plocl": 0.00045
+          },
+          "orion_417": {
+            "tme": 17.09,
+            "chi": 96.34,
+            "pevac": 0.0388,
+            "plocl": 0.00045
+          },
+          "orion_406_inf": {
+            "tme": 17.14,
+            "chi": 97.12,
+            "pevac": 0.01075,
+            "plocl": 0.0004
+          },
+          "a4_ft": {
+            "tme": 22.74,
+            "chi": 97.43,
+            "pevac": 0.0039,
+            "plocl": 0.00035
+          },
+          "iss_ft": {
+            "tme": 97.82,
+            "chi": 95.15,
+            "pevac": 0.03265,
+            "plocl": 0.0057
+          }
+        },
+        "wall_sec": 21.92
+      },
+      {
+        "candidate": "raf_agg_min_ratio",
+        "patch": {
+          "raf_essential_aggregation": "min_ratio"
+        },
+        "composite_score": 0.58176,
+        "sub_scores": {
+          "a4_ft": 0.08696,
+          "a4_mc": 0.22503,
+          "iss_ft": 0.06841,
+          "orion_417": 0.64934,
+          "orion_406_inf": 1.87905
+        },
+        "metrics": {
+          "a4_mc": {
+            "tme": 22.73,
+            "chi": 97.41,
+            "pevac": 0.00535,
+            "plocl": 0.00035
+          },
+          "orion_417": {
+            "tme": 17.03,
+            "chi": 94.64,
+            "pevac": 0.0863,
+            "plocl": 0.00105
+          },
+          "orion_406_inf": {
+            "tme": 17.13,
+            "chi": 95.76,
+            "pevac": 0.03265,
+            "plocl": 0.00095
+          },
+          "a4_ft": {
+            "tme": 22.74,
+            "chi": 97.43,
+            "pevac": 0.0039,
+            "plocl": 0.00035
+          },
+          "iss_ft": {
+            "tme": 97.82,
+            "chi": 95.15,
+            "pevac": 0.03265,
+            "plocl": 0.0057
+          }
+        },
+        "wall_sec": 22.25
+      },
+      {
+        "candidate": "raf_agg_mean_ratio",
+        "patch": {
+          "raf_essential_aggregation": "mean_ratio"
+        },
+        "composite_score": 0.1632,
+        "sub_scores": {
+          "a4_ft": 0.08696,
+          "a4_mc": 0.29074,
+          "iss_ft": 0.06841,
+          "orion_417": 0.04902,
+          "orion_406_inf": 0.32085
+        },
+        "metrics": {
+          "a4_mc": {
+            "tme": 22.74,
+            "chi": 97.43,
+            "pevac": 0.00415,
+            "plocl": 0.0003
+          },
+          "orion_417": {
+            "tme": 17.09,
+            "chi": 96.38,
+            "pevac": 0.03935,
+            "plocl": 0.00055
+          },
+          "orion_406_inf": {
+            "tme": 17.14,
+            "chi": 97.17,
+            "pevac": 0.0106,
+            "plocl": 0.0007
+          },
+          "a4_ft": {
+            "tme": 22.74,
+            "chi": 97.43,
+            "pevac": 0.0039,
+            "plocl": 0.00035
+          },
+          "iss_ft": {
+            "tme": 97.82,
+            "chi": 95.15,
+            "pevac": 0.03265,
+            "plocl": 0.0057
+          }
+        },
+        "wall_sec": 22.34
+      },
+      {
+        "candidate": "evac_locl_subsets",
+        "patch": {
+          "evac_locl_exclusivity": "locl_subsets_evac"
+        },
+        "composite_score": 0.1658,
+        "sub_scores": {
+          "a4_ft": 0.09132,
+          "a4_mc": 0.23125,
+          "iss_ft": 0.14714,
+          "orion_417": 0.0847,
+          "orion_406_inf": 0.27459
+        },
+        "metrics": {
+          "a4_ft": {
+            "tme": 22.73,
+            "chi": 97.43,
+            "pevac": 0.0041,
+            "plocl": 0.0004
+          },
+          "a4_mc": {
+            "tme": 22.74,
+            "chi": 97.42,
+            "pevac": 0.00455,
+            "plocl": 0.0005
+          },
+          "iss_ft": {
+            "tme": 97.81,
+            "chi": 95.14,
+            "pevac": 0.03445,
+            "plocl": 0.0061
+          },
+          "orion_417": {
+            "tme": 17.1,
+            "chi": 96.35,
+            "pevac": 0.0411,
+            "plocl": 0.00035
+          },
+          "orion_406_inf": {
+            "tme": 17.13,
+            "chi": 97.14,
+            "pevac": 0.00955,
+            "plocl": 0.00075
+          }
+        },
+        "wall_sec": 53.74
+      },
+      {
+        "candidate": "evac_locl_mutex",
+        "patch": {
+          "evac_locl_exclusivity": "mutually_exclusive"
+        },
+        "composite_score": 0.16527,
+        "sub_scores": {
+          "a4_ft": 0.12249,
+          "a4_mc": 0.20997,
+          "iss_ft": 0.14623,
+          "orion_417": 0.06263,
+          "orion_406_inf": 0.28504
+        },
+        "metrics": {
+          "a4_ft": {
+            "tme": 22.74,
+            "chi": 97.43,
+            "pevac": 0.0038,
+            "plocl": 0.0002
+          },
+          "a4_mc": {
+            "tme": 22.74,
+            "chi": 97.41,
+            "pevac": 0.00455,
+            "plocl": 0.0006
+          },
+          "iss_ft": {
+            "tme": 97.81,
+            "chi": 95.17,
+            "pevac": 0.0279,
+            "plocl": 0.00565
+          },
+          "orion_417": {
+            "tme": 17.09,
+            "chi": 96.31,
+            "pevac": 0.04105,
+            "plocl": 0.00045
+          },
+          "orion_406_inf": {
+            "tme": 17.14,
+            "chi": 97.13,
+            "pevac": 0.0102,
+            "plocl": 0.00065
+          }
+        },
+        "wall_sec": 47.3
+      },
+      {
+        "candidate": "onset_end_cp1",
+        "patch": {
+          "evac_onset_timing": "end_cp1"
+        },
+        "composite_score": 0.18247,
+        "sub_scores": {
+          "a4_ft": 0.09436,
+          "a4_mc": 0.27803,
+          "iss_ft": 0.11023,
+          "orion_417": 0.07722,
+          "orion_406_inf": 0.3525
+        },
+        "metrics": {
+          "a4_ft": {
+            "tme": 22.73,
+            "chi": 97.41,
+            "pevac": 0.00415,
+            "plocl": 0.0004
+          },
+          "a4_mc": {
+            "tme": 22.73,
+            "chi": 97.42,
+            "pevac": 0.00395,
+            "plocl": 0.0004
+          },
+          "iss_ft": {
+            "tme": 97.78,
+            "chi": 95.15,
+            "pevac": 0.0338,
+            "plocl": 0.0064
+          },
+          "orion_417": {
+            "tme": 17.06,
+            "chi": 96.22,
+            "pevac": 0.04155,
+            "plocl": 0.0004
+          },
+          "orion_406_inf": {
+            "tme": 17.13,
+            "chi": 97.08,
+            "pevac": 0.0117,
+            "plocl": 0.00055
+          }
+        },
+        "wall_sec": 46.68
+      },
+      {
+        "candidate": "onset_start",
+        "patch": {
+          "evac_onset_timing": "onset"
+        },
+        "composite_score": 0.18112,
+        "sub_scores": {
+          "a4_ft": 0.09436,
+          "a4_mc": 0.27803,
+          "iss_ft": 0.10349,
+          "orion_417": 0.07721,
+          "orion_406_inf": 0.3525
+        },
+        "metrics": {
+          "a4_ft": {
+            "tme": 22.73,
+            "chi": 97.41,
+            "pevac": 0.00415,
+            "plocl": 0.0004
+          },
+          "a4_mc": {
+            "tme": 22.73,
+            "chi": 97.42,
+            "pevac": 0.00395,
+            "plocl": 0.0004
+          },
+          "iss_ft": {
+            "tme": 97.77,
+            "chi": 95.13,
+            "pevac": 0.03375,
+            "plocl": 0.0064
+          },
+          "orion_417": {
+            "tme": 17.06,
+            "chi": 96.22,
+            "pevac": 0.04155,
+            "plocl": 0.0004
+          },
+          "orion_406_inf": {
+            "tme": 17.13,
+            "chi": 97.08,
+            "pevac": 0.0117,
+            "plocl": 0.00055
+          }
+        },
+        "wall_sec": 46.81
+      },
+      {
+        "candidate": "no_dup_suppression",
+        "patch": {
+          "enable_duplicate_suppression": false
+        },
+        "composite_score": 0.16602,
+        "sub_scores": {
+          "a4_ft": 0.10103,
+          "a4_mc": 0.23631,
+          "iss_ft": 0.04514,
+          "orion_417": 0.10184,
+          "orion_406_inf": 0.34576
+        },
+        "metrics": {
+          "a4_ft": {
+            "tme": 22.86,
+            "chi": 97.4,
+            "pevac": 0.004,
+            "plocl": 0.00055
+          },
+          "a4_mc": {
+            "tme": 22.86,
+            "chi": 97.41,
+            "pevac": 0.0042,
+            "plocl": 0.00055
+          },
+          "iss_ft": {
+            "tme": 98.74,
+            "chi": 95.17,
+            "pevac": 0.03325,
+            "plocl": 0.0053
+          },
+          "orion_417": {
+            "tme": 17.16,
+            "chi": 96.33,
+            "pevac": 0.03935,
+            "plocl": 0.00035
+          },
+          "orion_406_inf": {
+            "tme": 17.21,
+            "chi": 97.1,
+            "pevac": 0.01115,
+            "plocl": 0.00065
+          }
+        },
+        "wall_sec": 47.14
+      },
+      {
+        "candidate": "no_alt_resources",
+        "patch": {
+          "enable_alternative_resources": false
+        },
+        "composite_score": 0.19366,
+        "sub_scores": {
+          "a4_ft": 0.08696,
+          "a4_mc": 0.26226,
+          "iss_ft": 0.06841,
+          "orion_417": 0.0836,
+          "orion_406_inf": 0.46708
+        },
+        "metrics": {
+          "a4_mc": {
+            "tme": 22.73,
+            "chi": 97.4,
+            "pevac": 0.0052,
+            "plocl": 0.0002
+          },
+          "orion_417": {
+            "tme": 17.09,
+            "chi": 95.89,
+            "pevac": 0.0419,
+            "plocl": 0.00045
+          },
+          "orion_406_inf": {
+            "tme": 17.14,
+            "chi": 96.96,
+            "pevac": 0.0134,
+            "plocl": 0.00055
+          },
+          "a4_ft": {
+            "tme": 22.74,
+            "chi": 97.43,
+            "pevac": 0.0039,
+            "plocl": 0.00035
+          },
+          "iss_ft": {
+            "tme": 97.82,
+            "chi": 95.15,
+            "pevac": 0.03265,
+            "plocl": 0.0057
+          }
+        },
+        "wall_sec": 21.15
+      }
+    ],
+    "best_candidate": "baseline_jeffreys_mid_mix",
+    "best_patch": {},
+    "winning_config": {
+      "gamma_prior_alpha_offset": 0.5,
+      "beta_prior_offset": 0.5,
+      "cp2_duration_mode": "midpoint",
+      "raf_mode": "mixture",
+      "raf_essential_aggregation": "line_fraction",
+      "ars_spe_mode": "spe_poisson_conditional",
+      "evac_locl_exclusivity": "independent",
+      "evac_onset_timing": "end_cp2",
+      "enable_alternative_resources": true,
+      "enable_concurrent_max_consumables": true,
+      "enable_mission_end_proration": true,
+      "enable_duplicate_suppression": true,
+      "include_dental_filling_loss_reconstructed": true,
+      "use_adaptive_convergence": false,
+      "convergence_batch_size": 1000,
+      "convergence_tol": 0.05,
+      "convergence_min_trials": 5000,
+      "convergence_max_trials": 100000,
+      "bootstrap_resamples": 1000,
+      "random_seed": 42
+    },
+    "medrisk_180d_730d_check": {
+      "baseline": {
+        "180d_fully_treated": {
+          "tme": 98.58,
+          "chi": 95.13,
+          "pevac": 0.0304,
+          "plocl": 0.0043
+        },
+        "180d_medcap": {
+          "tme": 98.5,
+          "chi": 94.96,
+          "pevac": 0.0453,
+          "plocl": 0.0054
+        },
+        "180d_untreated": {
+          "tme": 93.25,
+          "chi": 62.64,
+          "pevac": 0.5635,
+          "plocl": 0.0215
+        },
+        "730d_fully_treated": {
+          "tme": 225.9,
+          "chi": 89.47,
+          "pevac": 0.0822,
+          "plocl": 0.0133
+        },
+        "730d_medcap": {
+          "tme": 223.47,
+          "chi": 85.13,
+          "pevac": 0.2129,
+          "plocl": 0.0136
+        },
+        "730d_untreated": {
+          "tme": 181.39,
+          "chi": 25.57,
+          "pevac": 0.8632,
+          "plocl": 0.0446
+        }
+      },
+      "calibrated_winner": {
+        "180d_fully_treated": {
+          "tme": 98.58,
+          "chi": 95.13,
+          "pevac": 0.0304,
+          "plocl": 0.0043
+        },
+        "180d_medcap": {
+          "tme": 98.5,
+          "chi": 94.96,
+          "pevac": 0.0453,
+          "plocl": 0.0054
+        },
+        "180d_untreated": {
+          "tme": 93.25,
+          "chi": 62.64,
+          "pevac": 0.5635,
+          "plocl": 0.0215
+        },
+        "730d_fully_treated": {
+          "tme": 225.9,
+          "chi": 89.47,
+          "pevac": 0.0822,
+          "plocl": 0.0133
+        },
+        "730d_medcap": {
+          "tme": 223.47,
+          "chi": 85.13,
+          "pevac": 0.2129,
+          "plocl": 0.0136
+        },
+        "730d_untreated": {
+          "tme": 181.39,
+          "chi": 25.57,
+          "pevac": 0.8632,
+          "plocl": 0.0446
+        }
+      }
+    }
+  },
+  "stage_c_validation": {
+    "config_used": {
+      "gamma_prior_alpha_offset": 0.5,
+      "beta_prior_offset": 0.5,
+      "cp2_duration_mode": "midpoint",
+      "raf_mode": "mixture",
+      "raf_essential_aggregation": "line_fraction",
+      "ars_spe_mode": "spe_poisson_conditional",
+      "evac_locl_exclusivity": "independent",
+      "evac_onset_timing": "end_cp2",
+      "enable_alternative_resources": true,
+      "enable_concurrent_max_consumables": true,
+      "enable_mission_end_proration": true,
+      "enable_duplicate_suppression": true,
+      "include_dental_filling_loss_reconstructed": true,
+      "use_adaptive_convergence": false,
+      "convergence_batch_size": 1000,
+      "convergence_tol": 0.05,
+      "convergence_min_trials": 5000,
+      "convergence_max_trials": 100000,
+      "bootstrap_resamples": 1000,
+      "random_seed": 42
+    },
+    "artemis_iv_32day": {
+      "fully_treated": {
+        "n_trials": 50000,
+        "runtime_sec": 25.18,
+        "sim": {
+          "tme": {
+            "mean": 22.73,
+            "ci95": [
+              15.0,
+              31.0
+            ]
+          },
+          "chi": {
+            "mean": 97.43,
+            "ci95": [
+              93.56,
+              98.95
+            ]
+          },
+          "pevac": 0.00406,
+          "evac_ci95": [
+            0.0035,
+            0.00464
+          ],
+          "plocl": 0.00068,
+          "locl_ci95": [
+            0.00046,
+            0.00092
+          ],
+          "environmental_subtotals": {
+            "pevac": 0.00042,
+            "plocl": 0.00012
+          },
+          "non_environmental_subtotals": {
+            "injury_pevac": 0.0005,
+            "injury_plocl": 0.00018,
+            "medical_pevac": 0.00316,
+            "medical_plocl": 0.00038,
+            "combined_pevac": 0.00366,
+            "combined_plocl": 0.00056
+          }
+        },
+        "nasa": {
+          "tme": {
+            "mean": 22.75,
+            "ci95": [
+              15.0,
+              31.0
+            ]
+          },
+          "chi": {
+            "mean": 96.94,
+            "ci95": [
+              92.07,
+              98.94
+            ]
+          },
+          "evac_locl": {
+            "pevac": 0.00369,
+            "evac_ci95": [
+              0.00349,
+              0.00392
+            ],
+            "plocl": 0.00044,
+            "locl_ci95": [
+              0.000374,
+              0.000517
+            ]
+          }
+        }
+      },
+      "medcap": {
+        "n_trials": 50000,
+        "runtime_sec": 44.4,
+        "sim": {
+          "tme": {
+            "mean": 22.73,
+            "ci95": [
+              15.0,
+              31.0
+            ]
+          },
+          "chi": {
+            "mean": 97.42,
+            "ci95": [
+              93.54,
+              98.96
+            ]
+          },
+          "pevac": 0.0046,
+          "evac_ci95": [
+            0.00402,
+            0.00518
+          ],
+          "plocl": 0.00044,
+          "locl_ci95": [
+            0.00028,
+            0.00064
+          ],
+          "environmental_subtotals": {
+            "pevac": 0.00078,
+            "plocl": 6e-05
+          },
+          "non_environmental_subtotals": {
+            "injury_pevac": 0.0006,
+            "injury_plocl": 0.00018,
+            "medical_pevac": 0.00324,
+            "medical_plocl": 0.0002,
+            "combined_pevac": 0.00384,
+            "combined_plocl": 0.00038
+          }
+        },
+        "nasa": {
+          "tme": {
+            "mean": 22.75,
+            "ci95": [
+              15.0,
+              31.0
+            ]
+          },
+          "chi": {
+            "mean": 96.98,
+            "ci95": [
+              92.22,
+              98.91
+            ]
+          },
+          "evac_locl": {
+            "pevac": 0.00785,
+            "evac_ci95": [
+              0.00753,
+              0.00815
+            ],
+            "plocl": 0.00073,
+            "locl_ci95": [
+              0.00064,
+              0.000836
+            ]
+          }
+        },
+        "top_depleting_resources": [
+          [
+            0.02314,
+            "cotton_swabs",
+            "Cotton swabs",
+            6.0,
+            1.95,
+            6.0,
+            8.0
+          ],
+          [
+            0.00498,
+            "toradol_ketorolac_30mg_ml_2ml_single_dose_vial",
+            "Toradol (Ketorolac) 30mg/mL, 2mL single dose vial",
+            3.0,
+            0.025,
+            0.0,
+            0.0
+          ],
+          [
+            0.0034,
+            "lidocaine_xylocaine_plain_1_10ml_multi_dose_vial",
+            "Lidocaine (Xylocaine) plain 1%, 10mL multi dose vial",
+            3.0,
+            0.031,
+            0.0,
+            0.5
+          ],
+          [
+            0.00318,
+            "dextromethorphan_robitussin_15mg_capsule",
+            "Dextromethorphan (Robitussin) 15mg capsule",
+            20.0,
+            2.635,
+            10.0,
+            20.0
+          ],
+          [
+            0.00284,
+            "ertapenem_1gm",
+            "Ertapenem 1gm",
+            6.0,
+            0.026,
+            0.0,
+            0.0
+          ],
+          [
+            0.00258,
+            "bactrim_ds_sulfamethoxazole_trimethoprim_800_mg_160_mg_tablet",
+            "Bactrim DS (Sulfamethoxazole/Trimethoprim) 800 mg/160 mg tablet",
+            40.0,
+            3.969,
+            14.0,
+            28.0
+          ],
+          [
+            0.00232,
+            "vicodin_hp_hydrocodone_acetaminophen_hp_10_mg_660_mg",
+            "Vicodin HP (Hydrocodone/ Acetaminophen HP) 10 mg/660 mg",
+            30.0,
+            1.672,
+            16.0,
+            30.0
+          ],
+          [
+            0.00162,
+            "promethazine_phenergan_25mg_ml_1_ml_injectable",
+            "Promethazine (Phenergan) 25mg/mL 1 mL injectable",
+            24.0,
+            5.305,
+            11.0,
+            18.0
+          ],
+          [
+            0.00112,
+            "tropicamide_1",
+            "Tropicamide 1%",
+            2.0,
+            0.264,
+            1.0,
+            2.0
+          ],
+          [
+            0.00026,
+            "benzonatate_tessalon_perles_100mg",
+            "Benzonatate (Tessalon Perles) 100mg",
+            30.0,
+            2.635,
+            10.0,
+            20.0
+          ],
+          [
+            0.00024,
+            "bacitracin_500_units_gm_28_gm_tube",
+            "Bacitracin 500 units/gm. 28 gm tube",
+            1.0,
+            0.018,
+            0.15,
+            0.15
+          ],
+          [
+            6e-05,
+            "prilosec_20mg",
+            "Prilosec 20mg",
+            90.0,
+            0.887,
+            0.0,
+            33.947972664207
+          ]
+        ]
+      },
+      "untreated": {
+        "n_trials": 50000,
+        "runtime_sec": 23.19,
+        "sim": {
+          "tme": {
+            "mean": 22.38,
+            "ci95": [
+              15.0,
+              31.0
+            ]
+          },
+          "chi": {
+            "mean": 87.42,
+            "ci95": [
+              67.01,
+              95.55
+            ]
+          },
+          "pevac": 0.16684,
+          "evac_ci95": [
+            0.16336,
+            0.17006
+          ],
+          "plocl": 0.0027,
+          "locl_ci95": [
+            0.00224,
+            0.00318
+          ],
+          "environmental_subtotals": {
+            "pevac": 0.05232,
+            "plocl": 0.00112
+          },
+          "non_environmental_subtotals": {
+            "injury_pevac": 0.00962,
+            "injury_plocl": 0.0003,
+            "medical_pevac": 0.11046,
+            "medical_plocl": 0.00128,
+            "combined_pevac": 0.11904,
+            "combined_plocl": 0.00158
+          }
+        }
+      }
+    },
+    "iss_imm_pra_2021": {
+      "n_trials": 50000,
+      "nasa_S426_outcomes": {
+        "All Conditions": {
+          "pevac": 0.0324,
+          "evac_ci95": [
+            0.0313,
+            0.0335
+          ],
+          "plocl": 0.0049,
+          "locl_ci95": [
+            0.0045,
+            0.0053
+          ]
+        },
+        "Environmental": {
+          "pevac": 0.0036,
+          "evac_ci95": [
+            0.0032,
+            0.0039
+          ],
+          "plocl": 0.0007,
+          "locl_ci95": [
+            0.0006,
+            0.0009
+          ]
+        },
+        "Injury/Trauma": {
+          "pevac": 0.0047,
+          "evac_ci95": [
+            0.0043,
+            0.0051
+          ],
+          "plocl": 0.0012,
+          "locl_ci95": [
+            0.001,
+            0.0014
+          ]
+        },
+        "Medical": {
+          "pevac": 0.0243,
+          "evac_ci95": [
+            0.0233,
+            0.0253
+          ],
+          "plocl": 0.003,
+          "locl_ci95": [
+            0.0027,
+            0.0034
+          ]
+        }
+      },
+      "nasa_emergent_drivers_75pct": [
+        {
+          "condition": "NEPHROLITHIASIS",
+          "category": "MEDICAL",
+          "total_evac_100k": 507.0,
+          "pct_contribution": 0.2742
+        },
+        {
+          "condition": "SEPSIS",
+          "category": "MEDICAL",
+          "total_evac_100k": 229.0,
+          "pct_contribution": 0.1239
+        },
+        {
+          "condition": "SMOKE INHALATION",
+          "category": "ENVIRONMENTAL",
+          "total_evac_100k": 217.0,
+          "pct_contribution": 0.1174
+        },
+        {
+          "condition": "STROKE (CEREBROVASCULAR ACCIDENT)",
+          "category": "MEDICAL",
+          "total_evac_100k": 201.0,
+          "pct_contribution": 0.1087
+        },
+        {
+          "condition": "HEAD INJURY",
+          "category": "INJURY/TRAUMA",
+          "total_evac_100k": 73.0,
+          "pct_contribution": 0.0395
+        },
+        {
+          "condition": "TRAUMATIC HYPOVOLEMIC SHOCK",
+          "category": "INJURY/TRAUMA",
+          "total_evac_100k": 62.0,
+          "pct_contribution": 0.0335
+        },
+        {
+          "condition": "APPENDICITIS",
+          "category": "MEDICAL",
+          "total_evac_100k": 60.0,
+          "pct_contribution": 0.0324
+        },
+        {
+          "condition": "ACUTE DIVERTICULITIS",
+          "category": "MEDICAL",
+          "total_evac_100k": 52.0,
+          "pct_contribution": 0.0281
+        }
+      ],
+      "fully_treated": {
+        "runtime_sec": 156.07,
+        "tme_mean": 97.75,
+        "chi_mean": 95.16,
+        "pevac": 0.03252,
+        "evac_ci95": [
+          0.03098,
+          0.034
+        ],
+        "plocl": 0.00454,
+        "locl_ci95": [
+          0.004,
+          0.00514
+        ],
+        "environmental_subtotals": {
+          "pevac": 0.00308,
+          "plocl": 0.0006
+        },
+        "non_environmental_subtotals": {
+          "injury_pevac": 0.0052,
+          "injury_plocl": 0.00118,
+          "medical_pevac": 0.02442,
+          "medical_plocl": 0.00276,
+          "combined_pevac": 0.02954,
+          "combined_plocl": 0.00394
+        },
+        "top_evac_drivers": [
+          [
+            0.00458,
+            "nephrolithiasis",
+            "Nephrolithiasis Cliff",
+            0.1408
+          ],
+          [
+            0.00272,
+            "sepsis",
+            "Sepsis Cliff",
+            0.0836
+          ],
+          [
+            0.00264,
+            "dental_abscess",
+            "Dental Abscess Cliff",
+            0.0812
+          ],
+          [
+            0.00226,
+            "stroke_cerebrovascular_accident",
+            "Stroke (cerebrovascular accident) Cliff",
+            0.0695
+          ],
+          [
+            0.0018,
+            "herpes_zoster_reactivation_shingles",
+            "Herpes Zoster Reactivation (shingles) Cliff",
+            0.0554
+          ],
+          [
+            0.00172,
+            "smoke_inhalation",
+            "Smoke Inhalation Cliff",
+            0.0529
+          ],
+          [
+            0.00138,
+            "small_bowel_obstruction",
+            "Small Bowel Obstruction Cliff",
+            0.0424
+          ],
+          [
+            0.0013,
+            "wrist_fracture",
+            "Wrist Fracture Cliff",
+            0.04
+          ],
+          [
+            0.0013,
+            "traumatic_hypovolemic_shock",
+            "Traumatic Hypovolemic Shock Cliff",
+            0.04
+          ],
+          [
+            0.00122,
+            "atrial_fibrillation_atrial_flutter",
+            "Atrial Fibrillation/ Atrial Flutter Cliff",
+            0.0375
+          ],
+          [
+            0.00102,
+            "seizures",
+            "Seizures Cliff",
+            0.0314
+          ],
+          [
+            0.00094,
+            "angina_myocardial_infarction",
+            "Angina/Myocardial Infarction Cliff",
+            0.0289
+          ]
+        ],
+        "top_locl_drivers": [
+          [
+            0.00112,
+            "sepsis",
+            "Sepsis Cliff"
+          ],
+          [
+            0.00086,
+            "stroke_cerebrovascular_accident",
+            "Stroke (cerebrovascular accident) Cliff"
+          ],
+          [
+            0.00058,
+            "traumatic_hypovolemic_shock",
+            "Traumatic Hypovolemic Shock Cliff"
+          ],
+          [
+            0.00038,
+            "medication_overdose_adverse_reaction",
+            "Medication Overdose/Adverse Reaction Cliff"
+          ],
+          [
+            0.00038,
+            "head_injury",
+            "Head Injury Cliff"
+          ],
+          [
+            0.00032,
+            "smoke_inhalation",
+            "Smoke Inhalation Cliff"
+          ],
+          [
+            0.00024,
+            "toxic_exposure_ammonia",
+            "Toxic Exposure (Ammonia) Cliff"
+          ],
+          [
+            0.00022,
+            "appendicitis",
+            "Appendicitis Cliff"
+          ],
+          [
+            0.00018,
+            "chest_injury",
+            "Chest Injury Cliff"
+          ],
+          [
+            6e-05,
+            "sudden_cardiac_arrest",
+            "Sudden Cardiac Arrest Cliff"
+          ]
+        ]
+      },
+      "medcap": {
+        "runtime_sec": 156.12,
+        "tme_mean": 97.68,
+        "chi_mean": 94.97,
+        "pevac": 0.04884,
+        "plocl": 0.00498
+      }
+    },
+    "orion_medkit_benchmarks": {
+      "kit_mapping_audits": {
+        "S406_20lb_inf_vol": {
+          "total_kit_entries": 226,
+          "matched_entries": 188,
+          "unmapped_nonzero_count": 4,
+          "unmapped_nonzero_items": [
+            [
+              "DILANTIN (PHENYTOIN) 300MG CAPSULES",
+              6.0
+            ],
+            [
+              "ESTROGEN 1.25 MG TABLETS",
+              7.0
+            ],
+            [
+              "ILMA STABILIZING ROD",
+              1.0
+            ],
+            [
+              "PANOPTIC OPHTHALMOSCOPE",
+              1.0
+            ]
+          ],
+          "unmapped_zero_count": 34,
+          "imm100_essential_resource_total": 161
+        },
+        "S406_20lb_13721cc": {
+          "total_kit_entries": 226,
+          "matched_entries": 188,
+          "unmapped_nonzero_count": 4,
+          "unmapped_nonzero_items": [
+            [
+              "DILANTIN (PHENYTOIN) 300MG CAPSULES",
+              6.0
+            ],
+            [
+              "ESTROGEN 1.25 MG TABLETS",
+              7.0
+            ],
+            [
+              "ILMA STABILIZING ROD",
+              1.0
+            ],
+            [
+              "PANOPTIC OPHTHALMOSCOPE",
+              1.0
+            ]
+          ],
+          "unmapped_zero_count": 34,
+          "imm100_essential_resource_total": 161
+        },
+        "S417_46_63lb_29755cc": {
+          "total_kit_entries": 225,
+          "matched_entries": 186,
+          "unmapped_nonzero_count": 5,
+          "unmapped_nonzero_items": [
+            [
+              "ANTIVERT (MECLIZINE) 25 MG",
+              20.0
+            ],
+            [
+              "EAR CURETTE",
+              1.0
+            ],
+            [
+              "OXYGEN TUBING",
+              1.0
+            ],
+            [
+              "PANOPTIC OPHTHALMOSCOPE",
+              1.0
+            ],
+            [
+              "PROVIGIL (MODAFINIL) 200 MG TABLETS",
+              10.0
+            ]
+          ],
+          "unmapped_zero_count": 34,
+          "imm100_essential_resource_total": 161
+        },
+        "S411_10_5d_20lb": {
+          "total_kit_entries": 226,
+          "matched_entries": 188,
+          "unmapped_nonzero_count": 4,
+          "unmapped_nonzero_items": [
+            [
+              "DILANTIN (PHENYTOIN) 300MG CAPSULES",
+              6.0
+            ],
+            [
+              "ESTROGEN 1.25 MG TABLETS",
+              7.0
+            ],
+            [
+              "ILMA STABILIZING ROD",
+              1.0
+            ],
+            [
+              "PANOPTIC OPHTHALMOSCOPE",
+              1.0
+            ]
+          ],
+          "unmapped_zero_count": 34,
+          "imm100_essential_resource_total": 161
+        }
+      },
+      "runs": {
+        "S406_20lb_inf_vol": {
+          "n_trials": 50000,
+          "runtime_sec": 33.22,
+          "sim": {
+            "tme": 17.16,
+            "chi": 97.1,
+            "pevac": 0.01148,
+            "evac_ci95": [
+              0.0106,
+              0.01246
+            ],
+            "plocl": 0.00074,
+            "locl_ci95": [
+              0.00052,
+              0.00098
+            ],
+            "top_evac_drivers": [
+              [
+                0.00226,
+                "herpes_zoster_reactivation_shingles",
+                "Herpes Zoster Reactivation (shingles) Cliff"
+              ],
+              [
+                0.0008,
+                "skin_infection",
+                "Skin Infection Cliff"
+              ],
+              [
+                0.00068,
+                "headache_co2_induced",
+                "Headache (CO2 induced) Cliff"
+              ],
+              [
+                0.00066,
+                "respiratory_infection",
+                "Respiratory Infection Cliff"
+              ],
+              [
+                0.00058,
+                "diarrhea",
+                "Diarrhea Cliff"
+              ],
+              [
+                0.00056,
+                "nephrolithiasis",
+                "Nephrolithiasis Cliff"
+              ],
+              [
+                0.00056,
+                "eye_corneal_ulcer",
+                "Eye Corneal Ulcer Cliff"
+              ],
+              [
+                0.00052,
+                "headache_space_adaptation",
+                "Headache (space adaptation) Cliff"
+              ],
+              [
+                0.00052,
+                "eye_infection",
+                "Eye Infection Cliff"
+              ],
+              [
+                0.00046,
+                "gastroenteritis",
+                "Gastroenteritis Cliff"
+              ]
+            ]
+          },
+          "nasa": {
+            "tme": {
+              "mean": 17.69,
+              "ci95": [
+                11.0,
+                25.0
+              ]
+            },
+            "chi": {
+              "mean": 97.2,
+              "ci95": [
+                93.66,
+                98.88
+              ]
+            },
+            "pevac": 0.0065,
+            "evac_ci95": [
+              0.0059,
+              0.007
+            ],
+            "plocl": 0.0005,
+            "locl_ci95": [
+              0.0003,
+              0.0006
+            ]
+          }
+        },
+        "S406_20lb_13721cc": {
+          "n_trials": 50000,
+          "runtime_sec": 33.29,
+          "sim": {
+            "tme": 17.16,
+            "chi": 97.12,
+            "pevac": 0.01038,
+            "evac_ci95": [
+              0.00948,
+              0.01128
+            ],
+            "plocl": 0.00066,
+            "locl_ci95": [
+              0.00044,
+              0.0009
+            ],
+            "top_evac_drivers": [
+              [
+                0.00218,
+                "herpes_zoster_reactivation_shingles",
+                "Herpes Zoster Reactivation (shingles) Cliff"
+              ],
+              [
+                0.00088,
+                "skin_infection",
+                "Skin Infection Cliff"
+              ],
+              [
+                0.00076,
+                "headache_co2_induced",
+                "Headache (CO2 induced) Cliff"
+              ],
+              [
+                0.00064,
+                "eye_corneal_ulcer",
+                "Eye Corneal Ulcer Cliff"
+              ],
+              [
+                0.00062,
+                "nephrolithiasis",
+                "Nephrolithiasis Cliff"
+              ],
+              [
+                0.0005,
+                "diarrhea",
+                "Diarrhea Cliff"
+              ],
+              [
+                0.00048,
+                "respiratory_infection",
+                "Respiratory Infection Cliff"
+              ],
+              [
+                0.00042,
+                "eye_infection",
+                "Eye Infection Cliff"
+              ],
+              [
+                0.00038,
+                "headache_space_adaptation",
+                "Headache (space adaptation) Cliff"
+              ],
+              [
+                0.00034,
+                "skin_laceration",
+                "Skin Laceration Cliff"
+              ]
+            ]
+          },
+          "nasa": {
+            "tme": {
+              "mean": 17.7,
+              "ci95": [
+                11.0,
+                25.0
+              ]
+            },
+            "chi": {
+              "mean": 97.2,
+              "ci95": [
+                93.66,
+                98.87
+              ]
+            },
+            "pevac": 0.0074,
+            "evac_ci95": [
+              0.0068,
+              0.0079
+            ],
+            "plocl": 0.0005,
+            "locl_ci95": [
+              0.0004,
+              0.0007
+            ]
+          }
+        },
+        "S417_46_63lb_29755cc": {
+          "n_trials": 50000,
+          "runtime_sec": 32.62,
+          "sim": {
+            "tme": 17.11,
+            "chi": 96.29,
+            "pevac": 0.04116,
+            "evac_ci95": [
+              0.03934,
+              0.0428
+            ],
+            "plocl": 0.00058,
+            "locl_ci95": [
+              0.00038,
+              0.00082
+            ],
+            "top_evac_drivers": [
+              [
+                0.01512,
+                "urinary_retention_space_adaptation",
+                "Urinary Retention (space adaptation) Cliff"
+              ],
+              [
+                0.01058,
+                "eye_chemical_burn",
+                "Eye Chemical Burn Cliff"
+              ],
+              [
+                0.00282,
+                "herpes_zoster_reactivation_shingles",
+                "Herpes Zoster Reactivation (shingles) Cliff"
+              ],
+              [
+                0.00188,
+                "eye_corneal_ulcer",
+                "Eye Corneal Ulcer Cliff"
+              ],
+              [
+                0.00148,
+                "urinary_tract_infection",
+                "Urinary Tract Infection Cliff"
+              ],
+              [
+                0.00136,
+                "eye_infection",
+                "Eye Infection Cliff"
+              ],
+              [
+                0.001,
+                "skin_laceration",
+                "Skin Laceration Cliff"
+              ],
+              [
+                0.00066,
+                "nephrolithiasis",
+                "Nephrolithiasis Cliff"
+              ],
+              [
+                0.00062,
+                "eye_irritation_abrasion",
+                "Eye Irritation/Abrasion Cliff"
+              ],
+              [
+                0.0006,
+                "gastroenteritis",
+                "Gastroenteritis Cliff"
+              ]
+            ]
+          },
+          "nasa": {
+            "tme": {
+              "mean": 17.61,
+              "ci95": [
+                11.0,
+                25.0
+              ]
+            },
+            "chi": {
+              "mean": 96.38,
+              "ci95": [
+                85.59,
+                98.75
+              ]
+            },
+            "pevac": 0.0426,
+            "evac_ci95": [
+              0.0415,
+              0.0439
+            ],
+            "plocl": 0.0006,
+            "locl_ci95": [
+              0.0005,
+              0.0008
+            ]
+          }
+        },
+        "S411_10_5d_20lb": {
+          "n_trials": 50000,
+          "runtime_sec": 27.59,
+          "sim": {
+            "tme": 14.35,
+            "chi": 95.89,
+            "pevac": 0.00634,
+            "evac_ci95": [
+              0.00564,
+              0.00698
+            ],
+            "plocl": 0.00062,
+            "locl_ci95": [
+              0.0004,
+              0.00086
+            ],
+            "top_evac_drivers": [
+              [
+                0.00126,
+                "herpes_zoster_reactivation_shingles",
+                "Herpes Zoster Reactivation (shingles) Cliff"
+              ],
+              [
+                0.0005,
+                "headache_co2_induced",
+                "Headache (CO2 induced) Cliff"
+              ],
+              [
+                0.00046,
+                "eye_infection",
+                "Eye Infection Cliff"
+              ],
+              [
+                0.00036,
+                "eye_corneal_ulcer",
+                "Eye Corneal Ulcer Cliff"
+              ],
+              [
+                0.00034,
+                "skin_infection",
+                "Skin Infection Cliff"
+              ],
+              [
+                0.00032,
+                "respiratory_infection",
+                "Respiratory Infection Cliff"
+              ],
+              [
+                0.00028,
+                "headache_space_adaptation",
+                "Headache (space adaptation) Cliff"
+              ],
+              [
+                0.00026,
+                "smoke_inhalation",
+                "Smoke Inhalation Cliff"
+              ],
+              [
+                0.00026,
+                "diarrhea",
+                "Diarrhea Cliff"
+              ],
+              [
+                0.00024,
+                "nephrolithiasis",
+                "Nephrolithiasis Cliff"
+              ]
+            ]
+          },
+          "nasa": {
+            "tme": {
+              "mean": 14.55,
+              "ci95": [
+                9.0,
+                20.0
+              ]
+            },
+            "chi": {
+              "mean": 95.81,
+              "ci95": [
+                91.53,
+                98.31
+              ]
+            },
+            "pevac": 0.004,
+            "evac_ci95": [
+              0.0036,
+              0.0044
+            ],
+            "plocl": 0.00015,
+            "locl_ci95": [
+              8e-05,
+              0.00023
+            ]
+          }
+        }
+      }
+    },
+    "medical_risk_mission_duration": {
+      "14 day 7 crew DRM": {
+        "duration_days": 14,
+        "orbit_regime": "leo",
+        "n_trials": 50000,
+        "scenarios": {
+          "Treated": {
+            "sim": {
+              "tme": 28.34,
+              "chi": 96.82,
+              "pevac": 0.00292,
+              "plocl": 0.00052
+            },
+            "nasa": {
+              "tme": 28.97,
+              "chi": 96.03,
+              "pevac": 0.0031,
+              "plocl": 0.0005
+            },
+            "runtime_sec": 32.46
+          },
+          "MedCap": {
+            "sim": {
+              "tme": 28.34,
+              "chi": 96.83,
+              "pevac": 0.00294,
+              "plocl": 0.00046
+            },
+            "nasa": {
+              "tme": 28.97,
+              "chi": 96.04,
+              "pevac": 0.0032,
+              "plocl": 0.0005
+            },
+            "runtime_sec": 48.39
+          },
+          "Untreated": {
+            "sim": {
+              "tme": 28.1,
+              "chi": 90.14,
+              "pevac": 0.17826,
+              "plocl": 0.00192
+            },
+            "nasa": {
+              "tme": 28.66,
+              "chi": 90.58,
+              "pevac": 0.2044,
+              "plocl": 0.0022
+            },
+            "runtime_sec": 28.78
+          }
+        }
+      },
+      "21 day 4 crew DRM": {
+        "duration_days": 21,
+        "orbit_regime": "cislunar",
+        "n_trials": 50000,
+        "scenarios": {
+          "Treated": {
+            "sim": {
+              "tme": 17.61,
+              "chi": 97.54,
+              "pevac": 0.00252,
+              "plocl": 0.00038
+            },
+            "nasa": {
+              "tme": 18.18,
+              "chi": 96.99,
+              "pevac": 0.0026,
+              "plocl": 0.0003
+            },
+            "runtime_sec": 18.32
+          },
+          "MedCap": {
+            "sim": {
+              "tme": 17.61,
+              "chi": 97.54,
+              "pevac": 0.00288,
+              "plocl": 0.00036
+            },
+            "nasa": {
+              "tme": 18.18,
+              "chi": 96.99,
+              "pevac": 0.0027,
+              "plocl": 0.0003
+            },
+            "runtime_sec": 28.29
+          },
+          "Untreated": {
+            "sim": {
+              "tme": 17.43,
+              "chi": 90.23,
+              "pevac": 0.11656,
+              "plocl": 0.00168
+            },
+            "nasa": {
+              "tme": 17.95,
+              "chi": 90.23,
+              "pevac": 0.14,
+              "plocl": 0.0015
+            },
+            "runtime_sec": 17.45
+          }
+        }
+      },
+      "42 day 4 crew DRM": {
+        "duration_days": 42,
+        "orbit_regime": "cislunar",
+        "n_trials": 50000,
+        "scenarios": {
+          "Treated": {
+            "sim": {
+              "tme": 24.37,
+              "chi": 97.52,
+              "pevac": 0.00556,
+              "plocl": 0.00086
+            },
+            "nasa": {
+              "tme": 25.47,
+              "chi": 97.36,
+              "pevac": 0.0106,
+              "plocl": 0.0007
+            },
+            "runtime_sec": 24.46
+          },
+          "MedCap": {
+            "sim": {
+              "tme": 24.37,
+              "chi": 97.53,
+              "pevac": 0.00598,
+              "plocl": 0.00064
+            },
+            "nasa": {
+              "tme": 25.47,
+              "chi": 97.36,
+              "pevac": 0.0109,
+              "plocl": 0.0007
+            },
+            "runtime_sec": 39.57
+          },
+          "Untreated": {
+            "sim": {
+              "tme": 23.98,
+              "chi": 86.36,
+              "pevac": 0.1662,
+              "plocl": 0.00266
+            },
+            "nasa": {
+              "tme": 24.94,
+              "chi": 86.13,
+              "pevac": 0.2035,
+              "plocl": 0.0033
+            },
+            "runtime_sec": 23.86
+          }
+        }
+      },
+      "180 day 6 crew DRM": {
+        "duration_days": 180,
+        "orbit_regime": "leo",
+        "n_trials": 50000,
+        "scenarios": {
+          "Treated": {
+            "sim": {
+              "tme": 98.5,
+              "chi": 95.11,
+              "pevac": 0.03234,
+              "plocl": 0.00464
+            },
+            "nasa": {
+              "tme": 104.21,
+              "chi": 95.05,
+              "pevac": 0.0468,
+              "plocl": 0.0048
+            },
+            "runtime_sec": 92.52
+          },
+          "MedCap": {
+            "sim": {
+              "tme": 98.43,
+              "chi": 94.93,
+              "pevac": 0.04766,
+              "plocl": 0.00508
+            },
+            "nasa": {
+              "tme": 104.18,
+              "chi": 95.01,
+              "pevac": 0.0547,
+              "plocl": 0.0049
+            },
+            "runtime_sec": 156.46
+          },
+          "Untreated": {
+            "sim": {
+              "tme": 93.27,
+              "chi": 62.69,
+              "pevac": 0.56254,
+              "plocl": 0.01924
+            },
+            "nasa": {
+              "tme": 97.14,
+              "chi": 60.72,
+              "pevac": 0.6469,
+              "plocl": 0.0194
+            },
+            "runtime_sec": 91.02
+          }
+        }
+      },
+      "365 day 4 crew DRM": {
+        "duration_days": 365,
+        "orbit_regime": "mars",
+        "n_trials": 15000,
+        "scenarios": {
+          "Treated": {
+            "sim": {
+              "tme": 119.61,
+              "chi": 93.1,
+              "pevac": 0.04307,
+              "plocl": 0.00707
+            },
+            "nasa": {
+              "tme": 126.98,
+              "chi": 93.36,
+              "pevac": 0.0521,
+              "plocl": 0.0059
+            },
+            "runtime_sec": 34.35
+          },
+          "MedCap": {
+            "sim": {
+              "tme": 119.34,
+              "chi": 92.43,
+              "pevac": 0.0736,
+              "plocl": 0.0066
+            },
+            "nasa": {
+              "tme": 126.79,
+              "chi": 93.02,
+              "pevac": 0.0755,
+              "plocl": 0.0059
+            },
+            "runtime_sec": 56.7
+          },
+          "Untreated": {
+            "sim": {
+              "tme": 107.1,
+              "chi": 43.81,
+              "pevac": 0.6402,
+              "plocl": 0.02433
+            },
+            "nasa": {
+              "tme": 109.78,
+              "chi": 41.44,
+              "pevac": 0.7393,
+              "plocl": 0.0239
+            },
+            "runtime_sec": 33.44
+          }
+        }
+      },
+      "730 day 4 crew DRM": {
+        "duration_days": 730,
+        "orbit_regime": "mars",
+        "n_trials": 15000,
+        "scenarios": {
+          "Treated": {
+            "sim": {
+              "tme": 225.87,
+              "chi": 89.42,
+              "pevac": 0.0808,
+              "plocl": 0.01253
+            },
+            "nasa": {
+              "tme": 239.62,
+              "chi": 90.39,
+              "pevac": 0.0951,
+              "plocl": 0.0124
+            },
+            "runtime_sec": 61.7
+          },
+          "MedCap": {
+            "sim": {
+              "tme": 223.5,
+              "chi": 85.18,
+              "pevac": 0.2056,
+              "plocl": 0.01313
+            },
+            "nasa": {
+              "tme": 237.43,
+              "chi": 86.0,
+              "pevac": 0.2121,
+              "plocl": 0.0126
+            },
+            "runtime_sec": 103.0
+          },
+          "Untreated": {
+            "sim": {
+              "tme": 181.92,
+              "chi": 25.57,
+              "pevac": 0.86133,
+              "plocl": 0.04233
+            },
+            "nasa": {
+              "tme": 180.36,
+              "chi": 23.78,
+              "pevac": 0.9243,
+              "plocl": 0.0425
+            },
+            "runtime_sec": 54.43
+          }
+        }
+      },
+      "1195 day 4 crew DRM": {
+        "duration_days": 1195,
+        "orbit_regime": "mars",
+        "n_trials": 15000,
+        "scenarios": {
+          "Treated": {
+            "sim": {
+              "tme": 359.26,
+              "chi": 85.19,
+              "pevac": 0.1298,
+              "plocl": 0.02133
+            },
+            "nasa": {
+              "tme": 381.22,
+              "chi": 86.87,
+              "pevac": 0.1436,
+              "plocl": 0.0209
+            },
+            "runtime_sec": 96.0
+          },
+          "MedCap": {
+            "sim": {
+              "tme": 347.01,
+              "chi": 71.02,
+              "pevac": 0.46273,
+              "plocl": 0.02193
+            },
+            "nasa": {
+              "tme": 369.95,
+              "chi": 72.35,
+              "pevac": 0.433,
+              "plocl": 0.0214
+            },
+            "runtime_sec": 161.64
+          },
+          "Untreated": {
+            "sim": {
+              "tme": 254.55,
+              "chi": 16.03,
+              "pevac": 0.9594,
+              "plocl": 0.061
+            },
+            "nasa": {
+              "tme": 244.04,
+              "chi": 14.82,
+              "pevac": 0.984,
+              "plocl": 0.0571
+            },
+            "runtime_sec": 75.31
+          }
+        }
+      }
+    },
+    "impact119_dual_mode": {
+      "artemis_iv_32d_ft": {
+        "n_trials": 50000,
+        "runtime_sec": 23.65,
+        "tme_mean": 26.9,
+        "tme_ci95": [
+          18.0,
+          36.0
+        ],
+        "chi_mean": 92.34,
+        "chi_ci95": [
+          84.95,
+          96.68
+        ],
+        "prtdc": 0.02134,
+        "prtdc_ci95": [
+          0.0201,
+          0.02262
+        ],
+        "plocl": 0.00072,
+        "locl_ci95": [
+          0.0005,
+          0.00096
+        ],
+        "hstc_domain_impairment_pct": {
+          "cognitive_simple": 0.02519,
+          "cognitive_complex": 2.70542,
+          "communications": 0.02586,
+          "interpersonal": 0.10761,
+          "vision": 0.26456,
+          "hearing": 0.01138,
+          "cardiopulmonary": 0.25341,
+          "dentition": 0.00031,
+          "gi": 0.01744,
+          "gu": 0.00061,
+          "hand_dom": 0.95116,
+          "hand_any": 0.08923,
+          "upper_extremity": 1.28682,
+          "lower_extremity": 0.07642,
+          "ambul_standing": 0.5587,
+          "translation_stab": 0.00429,
+          "don_doff_eq": 0.2071,
+          "pressure_ops": 3.77717
+        },
+        "top_rtdc_drivers": [
+          [
+            0.00802,
+            "eye_foreign_body",
+            "ICL48_Eye Foreign Body"
+          ],
+          [
+            0.0016,
+            "eva_related_decompression_sickness",
+            "ICL39_Eva Related Decompression Sickness"
+          ],
+          [
+            0.0015,
+            "pregnancy_risk",
+            "ICL76_Pregnancy, Risk For"
+          ],
+          [
+            0.0013,
+            "burn_chemical_eye",
+            "ICL19_Burn - Chemical Eye"
+          ],
+          [
+            0.00126,
+            "eye_irritation_corneal_abrasion_ulceration",
+            "ICL49_Eye Irritation/Corneal Abrasion/Ulceration"
+          ],
+          [
+            0.00114,
+            "pregnancy",
+            "ICL123_Pregnancy"
+          ],
+          [
+            0.0011,
+            "barotrauma_ear_sinus_block",
+            "ICL11_Barotrauma (Ear/Sinus Block)"
+          ],
+          [
+            0.0008,
+            "skin_infection_bacterial",
+            "ICL87_Skin Infection - Bacterial"
+          ],
+          [
+            0.00052,
+            "acute_coronary_syndrome",
+            "ICL3_Acute Coronary Syndrome"
+          ],
+          [
+            0.00044,
+            "abnormal_uterine_bleeding",
+            "ICL2_Abnormal Uterine Bleeding"
+          ]
+        ]
+      },
+      "artemis_iv_32d_ut": {
+        "n_trials": 50000,
+        "runtime_sec": 22.55,
+        "tme_mean": 26.03,
+        "tme_ci95": [
+          18.0,
+          35.0
+        ],
+        "chi_mean": 72.87,
+        "chi_ci95": [
+          50.31,
+          88.66
+        ],
+        "prtdc": 0.34586,
+        "prtdc_ci95": [
+          0.34174,
+          0.34962
+        ],
+        "plocl": 0.0111,
+        "locl_ci95": [
+          0.01016,
+          0.01204
+        ],
+        "hstc_domain_impairment_pct": {
+          "cognitive_simple": 0.28492,
+          "cognitive_complex": 14.1244,
+          "communications": 0.66513,
+          "interpersonal": 1.05829,
+          "vision": 1.13687,
+          "hearing": 0.01747,
+          "cardiopulmonary": 0.55355,
+          "dentition": 0.0015,
+          "gi": 0.02473,
+          "gu": 0.00665,
+          "hand_dom": 3.32648,
+          "hand_any": 0.58192,
+          "upper_extremity": 1.97599,
+          "lower_extremity": 0.12158,
+          "ambul_standing": 1.05301,
+          "translation_stab": 0.01369,
+          "don_doff_eq": 0.30483,
+          "pressure_ops": 6.45367
+        },
+        "top_rtdc_drivers": [
+          [
+            0.26782,
+            "eye_foreign_body",
+            "ICL48_Eye Foreign Body"
+          ],
+          [
+            0.07032,
+            "space_adaptation_urinary_retention",
+            "ICL98_Space Adaptation - Urinary Retention"
+          ],
+          [
+            0.01892,
+            "gastroenteritis_acute_diarrhea",
+            "ICL59_Gastroenteritis/Acute Diarrhea"
+          ],
+          [
+            0.00828,
+            "barotrauma_ear_sinus_block",
+            "ICL11_Barotrauma (Ear/Sinus Block)"
+          ],
+          [
+            0.00708,
+            "eye_irritation_corneal_abrasion_ulceration",
+            "ICL49_Eye Irritation/Corneal Abrasion/Ulceration"
+          ],
+          [
+            0.00554,
+            "toxic_inhalation_exposure",
+            "ICL110_Toxic Inhalation Exposure"
+          ],
+          [
+            0.00462,
+            "rash_spaceflight_associated",
+            "ICL78_Rash, Spaceflight Associated"
+          ],
+          [
+            0.00438,
+            "eva_related_decompression_sickness",
+            "ICL39_Eva Related Decompression Sickness"
+          ],
+          [
+            0.00414,
+            "eyelid_and_anterior_eye_infection",
+            "ICL50_Eyelid And Anterior Eye Infection"
+          ],
+          [
+            0.00232,
+            "burn_chemical_eye",
+            "ICL19_Burn - Chemical Eye"
+          ]
+        ]
+      },
+      "iss_180d_ft": {
+        "n_trials": 50000,
+        "runtime_sec": 76.44,
+        "tme_mean": 104.72,
+        "tme_ci95": [
+          85.0,
+          125.0
+        ],
+        "chi_mean": 92.51,
+        "chi_ci95": [
+          81.12,
+          96.41
+        ],
+        "prtdc": 0.13178,
+        "prtdc_ci95": [
+          0.1291,
+          0.1349
+        ],
+        "plocl": 0.00396,
+        "locl_ci95": [
+          0.0034,
+          0.00452
+        ],
+        "hstc_domain_impairment_pct": {
+          "cognitive_simple": 0.05482,
+          "cognitive_complex": 1.87198,
+          "communications": 0.09056,
+          "interpersonal": 0.11516,
+          "vision": 0.23656,
+          "hearing": 0.01216,
+          "cardiopulmonary": 0.09178,
+          "dentition": 0.00037,
+          "gi": 0.00548,
+          "gu": 0.00052,
+          "hand_dom": 0.74429,
+          "hand_any": 0.07949,
+          "upper_extremity": 1.42516,
+          "lower_extremity": 0.06416,
+          "ambul_standing": 0.41882,
+          "translation_stab": 0.00456,
+          "don_doff_eq": 0.19323,
+          "pressure_ops": 3.38649
+        },
+        "top_rtdc_drivers": [
+          [
+            0.0613,
+            "eye_foreign_body",
+            "ICL48_Eye Foreign Body"
+          ],
+          [
+            0.01406,
+            "eye_irritation_corneal_abrasion_ulceration",
+            "ICL49_Eye Irritation/Corneal Abrasion/Ulceration"
+          ],
+          [
+            0.0122,
+            "burn_chemical_eye",
+            "ICL19_Burn - Chemical Eye"
+          ],
+          [
+            0.0072,
+            "skin_infection_bacterial",
+            "ICL87_Skin Infection - Bacterial"
+          ],
+          [
+            0.00438,
+            "toxic_inhalation_exposure_combustion_products",
+            "ICL111_Toxic Inhalation Exposure - Combustion Products"
+          ],
+          [
+            0.00434,
+            "acute_coronary_syndrome",
+            "ICL3_Acute Coronary Syndrome"
+          ],
+          [
+            0.00412,
+            "gastroenteritis_acute_diarrhea",
+            "ICL59_Gastroenteritis/Acute Diarrhea"
+          ],
+          [
+            0.00364,
+            "rash_spaceflight_associated",
+            "ICL78_Rash, Spaceflight Associated"
+          ],
+          [
+            0.0035,
+            "pregnancy_risk",
+            "ICL76_Pregnancy, Risk For"
+          ],
+          [
+            0.00316,
+            "pregnancy",
+            "ICL123_Pregnancy"
+          ]
+        ]
+      },
+      "iss_180d_ut": {
+        "n_trials": 50000,
+        "runtime_sec": 67.32,
+        "tme_mean": 86.5,
+        "tme_ci95": [
+          60.0,
+          112.0
+        ],
+        "chi_mean": 44.16,
+        "chi_ci95": [
+          27.35,
+          60.4
+        ],
+        "prtdc": 0.94736,
+        "prtdc_ci95": [
+          0.94546,
+          0.94936
+        ],
+        "plocl": 0.05094,
+        "locl_ci95": [
+          0.04906,
+          0.0529
+        ],
+        "hstc_domain_impairment_pct": {
+          "cognitive_simple": 0.40088,
+          "cognitive_complex": 29.19266,
+          "communications": 2.15223,
+          "interpersonal": 3.22144,
+          "vision": 5.38248,
+          "hearing": 0.04395,
+          "cardiopulmonary": 0.41168,
+          "dentition": 0.00571,
+          "gi": 0.02264,
+          "gu": 0.00797,
+          "hand_dom": 6.85924,
+          "hand_any": 0.72254,
+          "upper_extremity": 2.95843,
+          "lower_extremity": 0.12475,
+          "ambul_standing": 1.07106,
+          "translation_stab": 0.02462,
+          "don_doff_eq": 0.39027,
+          "pressure_ops": 11.53206
+        },
+        "top_rtdc_drivers": [
+          [
+            1.90236,
+            "eye_foreign_body",
+            "ICL48_Eye Foreign Body"
+          ],
+          [
+            0.1353,
+            "gastroenteritis_acute_diarrhea",
+            "ICL59_Gastroenteritis/Acute Diarrhea"
+          ],
+          [
+            0.05172,
+            "space_adaptation_urinary_retention",
+            "ICL98_Space Adaptation - Urinary Retention"
+          ],
+          [
+            0.04982,
+            "eye_irritation_corneal_abrasion_ulceration",
+            "ICL49_Eye Irritation/Corneal Abrasion/Ulceration"
+          ],
+          [
+            0.03596,
+            "toxic_inhalation_exposure",
+            "ICL110_Toxic Inhalation Exposure"
+          ],
+          [
+            0.0313,
+            "rash_spaceflight_associated",
+            "ICL78_Rash, Spaceflight Associated"
+          ],
+          [
+            0.02398,
+            "eyelid_and_anterior_eye_infection",
+            "ICL50_Eyelid And Anterior Eye Infection"
+          ],
+          [
+            0.02062,
+            "burn_chemical_eye",
+            "ICL19_Burn - Chemical Eye"
+          ],
+          [
+            0.0136,
+            "skin_infection_bacterial",
+            "ICL87_Skin Infection - Bacterial"
+          ],
+          [
+            0.00818,
+            "epistaxis",
+            "ICL38_Epistaxis"
+          ]
+        ]
+      }
+    },
+    "commercial_comorbidity_analysis": {
+      "mission_spec": {
+        "duration_days": 14,
+        "crew_size": 4,
+        "sex_mix": "2M/2F",
+        "num_evas": 0,
+        "orbit_regime": "leo",
+        "treatment_mode": "medcap"
+      },
+      "imm100_full_18": {
+        "mission_name": "Commercial-LEO-14d",
+        "dataset_mode": "imm100",
+        "n_trials": 20000,
+        "baseline": {
+          "tme_mean": 15.44315,
+          "tme_ci95": [
+            10.0,
+            22.0
+          ],
+          "chi_mean": 97.0621228771533,
+          "chi_ci95": [
+            94.0324141847142,
+            98.66925281722496
+          ],
+          "pevac": 0.0018,
+          "pevac_ci95": [
+            0.00129875,
+            0.00245
+          ],
+          "plocl": 0.00015,
+          "plocl_ci95": [
+            0.0,
+            0.00030125000000000025
+          ]
+        },
+        "isolated_comorbidity_deltas": [
+          {
+            "comorbidity_id": "afib_history",
+            "name": "History of Paroxysmal Atrial Fibrillation",
+            "category": "Cardiovascular",
+            "tme_mean": 15.4861,
+            "chi_mean": 96.9196985952398,
+            "pevac": 0.01615,
+            "plocl": 0.00035,
+            "delta_tme": 0.042950000000001154,
+            "delta_chi": -0.14242428191350598,
+            "delta_pevac": 0.014350000000000002,
+            "delta_plocl": 0.0002,
+            "evac_multiplier": 8.972222222222223,
+            "locl_multiplier": 2.3333333333333335,
+            "top_affected_conditions": [
+              {
+                "condition_id": "atrial_fibrillation_atrial_flutter",
+                "title": "Atrial Fibrillation/ Atrial Flutter Cliff",
+                "delta_occurrences": 0.024,
+                "delta_evac_prob": 0.01425,
+                "delta_qamtl_hrs": 0.27493847580365066
+              },
+              {
+                "condition_id": "nephrolithiasis",
+                "title": "Nephrolithiasis Cliff",
+                "delta_occurrences": 0.0006500000000000001,
+                "delta_evac_prob": 0.00025,
+                "delta_qamtl_hrs": 0.020401810336215048
+              },
+              {
+                "condition_id": "sepsis",
+                "title": "Sepsis Cliff",
+                "delta_occurrences": 0.0,
+                "delta_evac_prob": 0.0002,
+                "delta_qamtl_hrs": 0.009474843788300047
+              },
+              {
+                "condition_id": "stroke_cerebrovascular_accident",
+                "title": "Stroke (cerebrovascular accident) Cliff",
+                "delta_occurrences": 0.00025,
+                "delta_evac_prob": 0.00015,
+                "delta_qamtl_hrs": 0.013038035324852627
+              },
+              {
+                "condition_id": "hip_proximal_femur_fracture",
+                "title": "Hip/Proximal Femur Fracture Cliff",
+                "delta_occurrences": -0.00015,
+                "delta_evac_prob": -0.0001,
+                "delta_qamtl_hrs": -0.007356490455375232
+              },
+              {
+                "condition_id": "urinary_retention_space_adaptation",
+                "title": "Urinary Retention (space adaptation) Cliff",
+                "delta_occurrences": 0.0010499999999999954,
+                "delta_evac_prob": -0.0001,
+                "delta_qamtl_hrs": -0.007031506491043671
+              }
+            ],
+            "top_increased_resources": [
+              {
+                "resource_id": "tylenol_acetaminophen_325_mg",
+                "canonical_name": "Tylenol (Acetaminophen) 325 mg",
+                "baseline_mean_qty": 5.22214088971296,
+                "new_mean_qty": 5.098474563890291,
+                "delta_mean_qty": -0.12366632582266845
+              },
+              {
+                "resource_id": "prilosec_20mg",
+                "canonical_name": "Prilosec 20mg",
+                "baseline_mean_qty": 0.3475799492765854,
+                "new_mean_qty": 0.2527463683137048,
+                "delta_mean_qty": -0.09483358096288064
+              },
+              {
+                "resource_id": "vicodin_hp_hydrocodone_acetaminophen_hp_10_mg_660_mg",
+                "canonical_name": "Vicodin HP (Hydrocodone/ Acetaminophen HP) 10 mg/660 mg",
+                "baseline_mean_qty": 0.5869152019380838,
+                "new_mean_qty": 0.5344599232272018,
+                "delta_mean_qty": -0.05245527871088196
+              },
+              {
+                "resource_id": "lopressor_metoprolol_50_mg",
+                "canonical_name": "Lopressor (Metoprolol) 50 mg",
+                "baseline_mean_qty": 0.0107990646426861,
+                "new_mean_qty": 0.060749275239664224,
+                "delta_mean_qty": 0.04995021059697813
+              },
+              {
+                "resource_id": "benzonatate_tessalon_perles_100mg",
+                "canonical_name": "Benzonatate (Tessalon Perles) 100mg",
+                "baseline_mean_qty": 0.9873436907465535,
+                "new_mean_qty": 1.0147288147384024,
+                "delta_mean_qty": 0.027385123991848892
+              },
+              {
+                "resource_id": "dextromethorphan_robitussin_15mg_capsule",
+                "canonical_name": "Dextromethorphan (Robitussin) 15mg capsule",
+                "baseline_mean_qty": 0.9873436907465535,
+                "new_mean_qty": 1.0147288147384024,
+                "delta_mean_qty": 0.027385123991848892
+              }
+            ]
+          },
+          {
+            "comorbidity_id": "history_nephrolithiasis",
+            "name": "Prior History of Nephrolithiasis (Kidney Stones)",
+            "category": "Renal/Urologic",
+            "tme_mean": 15.4883,
+            "chi_mean": 97.02733656990034,
+            "pevac": 0.00355,
+            "plocl": 0.00015,
+            "delta_tme": 0.045150000000001356,
+            "delta_chi": -0.03478630725295773,
+            "delta_pevac": 0.0017500000000000003,
+            "delta_plocl": 0.0,
+            "evac_multiplier": 1.9722222222222223,
+            "locl_multiplier": 1.0,
+            "top_affected_conditions": [
+              {
+                "condition_id": "nephrolithiasis",
+                "title": "Nephrolithiasis Cliff",
+                "delta_occurrences": 0.0045000000000000005,
+                "delta_evac_prob": 0.0015,
+                "delta_qamtl_hrs": 0.09454402107369449
+              },
+              {
+                "condition_id": "dental_abscess",
+                "title": "Dental Abscess Cliff",
+                "delta_occurrences": 0.0,
+                "delta_evac_prob": 0.00015000000000000001,
+                "delta_qamtl_hrs": 0.016134808054934148
+              },
+              {
+                "condition_id": "urinary_retention_space_adaptation",
+                "title": "Urinary Retention (space adaptation) Cliff",
+                "delta_occurrences": 0.0005500000000000088,
+                "delta_evac_prob": -0.00015000000000000001,
+                "delta_qamtl_hrs": -0.009129579835104984
+              },
+              {
+                "condition_id": "smoke_inhalation",
+                "title": "Smoke Inhalation Cliff",
+                "delta_occurrences": 0.0,
+                "delta_evac_prob": 0.00010000000000000002,
+                "delta_qamtl_hrs": 0.01387395682002605
+              },
+              {
+                "condition_id": "eye_infection",
+                "title": "Eye Infection Cliff",
+                "delta_occurrences": 5.000000000000143e-05,
+                "delta_evac_prob": 0.0001,
+                "delta_qamtl_hrs": 0.030669904859016273
+              },
+              {
+                "condition_id": "wrist_fracture",
+                "title": "Wrist Fracture Cliff",
+                "delta_occurrences": -4.9999999999999996e-05,
+                "delta_evac_prob": -0.0001,
+                "delta_qamtl_hrs": -0.008101657403104387
+              }
+            ],
+            "top_increased_resources": [
+              {
+                "resource_id": "bactrim_ds_sulfamethoxazole_trimethoprim_800_mg_160_mg_tablet",
+                "canonical_name": "Bactrim DS (Sulfamethoxazole/Trimethoprim) 800 mg/160 mg tablet",
+                "baseline_mean_qty": 1.537458619336801,
+                "new_mean_qty": 1.9297361721899666,
+                "delta_mean_qty": 0.3922775528531657
+              },
+              {
+                "resource_id": "tamsulosin_flomax_0_4mg_tablet",
+                "canonical_name": "Tamsulosin (Flomax) 0.4mg tablet",
+                "baseline_mean_qty": 0.01205,
+                "new_mean_qty": 0.1402161007663634,
+                "delta_mean_qty": 0.1281661007663634
+              },
+              {
+                "resource_id": "urine_chemstrips",
+                "canonical_name": "Urine chemstrips",
+                "baseline_mean_qty": 0.2978250893186857,
+                "new_mean_qty": 0.3777209313187528,
+                "delta_mean_qty": 0.07989584200006711
+              },
+              {
+                "resource_id": "cotton_swabs",
+                "canonical_name": "Cotton swabs",
+                "baseline_mean_qty": 0.8962389380977316,
+                "new_mean_qty": 0.950521377363164,
+                "delta_mean_qty": 0.054282439265432414
+              },
+              {
+                "resource_id": "tylenol_acetaminophen_325_mg",
+                "canonical_name": "Tylenol (Acetaminophen) 325 mg",
+                "baseline_mean_qty": 5.22214088971296,
+                "new_mean_qty": 5.181173700095063,
+                "delta_mean_qty": -0.04096718961789669
+              },
+              {
+                "resource_id": "prilosec_20mg",
+                "canonical_name": "Prilosec 20mg",
+                "baseline_mean_qty": 0.3475799492765854,
+                "new_mean_qty": 0.38840739072862324,
+                "delta_mean_qty": 0.040827441452037816
+              }
+            ]
+          },
+          {
+            "comorbidity_id": "bph_prostatitis_history",
+            "name": "Benign Prostatic Hyperplasia (BPH) / Prostatitis History (Male)",
+            "category": "Renal/Urologic",
+            "tme_mean": 15.87925,
+            "chi_mean": 96.92807562156133,
+            "pevac": 0.0023,
+            "plocl": 0.00035,
+            "delta_tme": 0.4361000000000015,
+            "delta_chi": -0.13404725559196606,
+            "delta_pevac": 0.0005,
+            "delta_plocl": 0.0002,
+            "evac_multiplier": 1.277777777777778,
+            "locl_multiplier": 2.3333333333333335,
+            "top_affected_conditions": [
+              {
+                "condition_id": "urinary_tract_infection",
+                "title": "Urinary Tract Infection Cliff",
+                "delta_occurrences": 0.07715,
+                "delta_evac_prob": 0.0002,
+                "delta_qamtl_hrs": 0.4692317351138756
+              },
+              {
+                "condition_id": "herpes_zoster_reactivation_shingles",
+                "title": "Herpes Zoster Reactivation (shingles) Cliff",
+                "delta_occurrences": 0.0005999999999999998,
+                "delta_evac_prob": 0.00019999999999999998,
+                "delta_qamtl_hrs": 0.032301110852549164
+              },
+              {
+                "condition_id": "nephrolithiasis",
+                "title": "Nephrolithiasis Cliff",
+                "delta_occurrences": 5.000000000000002e-05,
+                "delta_evac_prob": 0.0001,
+                "delta_qamtl_hrs": 0.012782533902350535
+              },
+              {
+                "condition_id": "hip_proximal_femur_fracture",
+                "title": "Hip/Proximal Femur Fracture Cliff",
+                "delta_occurrences": -0.00015,
+                "delta_evac_prob": -0.0001,
+                "delta_qamtl_hrs": -0.007356490455375232
+              },
+              {
+                "condition_id": "nose_bleed_space_adaptation",
+                "title": "Nose bleed (space adaptation) Cliff",
+                "delta_occurrences": 0.0,
+                "delta_evac_prob": 0.0001,
+                "delta_qamtl_hrs": 0.004797322850924005
+              },
+              {
+                "condition_id": "acute_diverticulitis",
+                "title": "Acute Diverticulitis Cliff",
+                "delta_occurrences": 0.0,
+                "delta_evac_prob": -0.0001,
+                "delta_qamtl_hrs": -0.0007092480657962985
+              }
+            ],
+            "top_increased_resources": [
+              {
+                "resource_id": "bactrim_ds_sulfamethoxazole_trimethoprim_800_mg_160_mg_tablet",
+                "canonical_name": "Bactrim DS (Sulfamethoxazole/Trimethoprim) 800 mg/160 mg tablet",
+                "baseline_mean_qty": 1.537458619336801,
+                "new_mean_qty": 2.322400885141197,
+                "delta_mean_qty": 0.7849422658043959
+              },
+              {
+                "resource_id": "bzk_wipes",
+                "canonical_name": "BZK wipes",
+                "baseline_mean_qty": 4.909484114102038,
+                "new_mean_qty": 5.664285078619085,
+                "delta_mean_qty": 0.754800964517047
+              },
+              {
+                "resource_id": "urine_chemstrips",
+                "canonical_name": "Urine chemstrips",
+                "baseline_mean_qty": 0.2978250893186857,
+                "new_mean_qty": 0.7833428640672249,
+                "delta_mean_qty": 0.4855177747485392
+              },
+              {
+                "resource_id": "cotton_swabs",
+                "canonical_name": "Cotton swabs",
+                "baseline_mean_qty": 0.8962389380977316,
+                "new_mean_qty": 1.3222856452131306,
+                "delta_mean_qty": 0.42604670711539905
+              },
+              {
+                "resource_id": "syringe_10cc",
+                "canonical_name": "Syringe (10cc)",
+                "baseline_mean_qty": 0.12495,
+                "new_mean_qty": 0.4822,
+                "delta_mean_qty": 0.35725
+              },
+              {
+                "resource_id": "urine_catheter_short",
+                "canonical_name": "Urine Catheter Short",
+                "baseline_mean_qty": 0.1243,
+                "new_mean_qty": 0.4813,
+                "delta_mean_qty": 0.357
+              }
+            ]
+          },
+          {
+            "comorbidity_id": "asymptomatic_gallstones",
+            "name": "Known Asymptomatic Cholelithiasis (Gallstones)",
+            "category": "Gastrointestinal",
+            "tme_mean": 15.4794,
+            "chi_mean": 97.0487011551749,
+            "pevac": 0.00225,
+            "plocl": 0.00015,
+            "delta_tme": 0.03625000000000078,
+            "delta_chi": -0.013421721978403411,
+            "delta_pevac": 0.0004499999999999999,
+            "delta_plocl": 0.0,
+            "evac_multiplier": 1.25,
+            "locl_multiplier": 1.0,
+            "top_affected_conditions": [
+              {
+                "condition_id": "nephrolithiasis",
+                "title": "Nephrolithiasis Cliff",
+                "delta_occurrences": 0.0006500000000000001,
+                "delta_evac_prob": 0.00030000000000000003,
+                "delta_qamtl_hrs": 0.021153647926341692
+              },
+              {
+                "condition_id": "herpes_zoster_reactivation_shingles",
+                "title": "Herpes Zoster Reactivation (shingles) Cliff",
+                "delta_occurrences": 9.99999999999994e-05,
+                "delta_evac_prob": 0.00025,
+                "delta_qamtl_hrs": 0.0021468410447431363
+              },
+              {
+                "condition_id": "urinary_retention_space_adaptation",
+                "title": "Urinary Retention (space adaptation) Cliff",
+                "delta_occurrences": 0.0019500000000000073,
+                "delta_evac_prob": -0.0002,
+                "delta_qamtl_hrs": -0.010431263170126104
+              },
+              {
+                "condition_id": "hip_proximal_femur_fracture",
+                "title": "Hip/Proximal Femur Fracture Cliff",
+                "delta_occurrences": -0.00015,
+                "delta_evac_prob": -0.0001,
+                "delta_qamtl_hrs": -0.007356490455375232
+              },
+              {
+                "condition_id": "acute_diverticulitis",
+                "title": "Acute Diverticulitis Cliff",
+                "delta_occurrences": 9.999999999999996e-05,
+                "delta_evac_prob": -0.0001,
+                "delta_qamtl_hrs": 0.0063793349701480265
+              },
+              {
+                "condition_id": "urinary_tract_infection",
+                "title": "Urinary Tract Infection Cliff",
+                "delta_occurrences": 0.0038499999999999923,
+                "delta_evac_prob": 9.999999999999999e-05,
+                "delta_qamtl_hrs": 0.04296219928129463
+              }
+            ],
+            "top_increased_resources": [
+              {
+                "resource_id": "promethazine_phenergan_25mg_ml_1_ml_injectable",
+                "canonical_name": "Promethazine (Phenergan) 25mg/mL 1 mL injectable",
+                "baseline_mean_qty": 5.265577346434536,
+                "new_mean_qty": 5.315279578275619,
+                "delta_mean_qty": 0.04970223184108313
+              },
+              {
+                "resource_id": "tylenol_acetaminophen_325_mg",
+                "canonical_name": "Tylenol (Acetaminophen) 325 mg",
+                "baseline_mean_qty": 5.22214088971296,
+                "new_mean_qty": 5.179058032405088,
+                "delta_mean_qty": -0.04308285730787187
+              },
+              {
+                "resource_id": "benzonatate_tessalon_perles_100mg",
+                "canonical_name": "Benzonatate (Tessalon Perles) 100mg",
+                "baseline_mean_qty": 0.9873436907465535,
+                "new_mean_qty": 1.025192109605359,
+                "delta_mean_qty": 0.03784841885880541
+              },
+              {
+                "resource_id": "dextromethorphan_robitussin_15mg_capsule",
+                "canonical_name": "Dextromethorphan (Robitussin) 15mg capsule",
+                "baseline_mean_qty": 0.9873436907465535,
+                "new_mean_qty": 1.025192109605359,
+                "delta_mean_qty": 0.03784841885880541
+              },
+              {
+                "resource_id": "bactrim_ds_sulfamethoxazole_trimethoprim_800_mg_160_mg_tablet",
+                "canonical_name": "Bactrim DS (Sulfamethoxazole/Trimethoprim) 800 mg/160 mg tablet",
+                "baseline_mean_qty": 1.537458619336801,
+                "new_mean_qty": 1.5725746772844378,
+                "delta_mean_qty": 0.035116057947636836
+              },
+              {
+                "resource_id": "prilosec_20mg",
+                "canonical_name": "Prilosec 20mg",
+                "baseline_mean_qty": 0.3475799492765854,
+                "new_mean_qty": 0.3163008528882485,
+                "delta_mean_qty": -0.031279096388336924
+              }
+            ]
+          },
+          {
+            "comorbidity_id": "prior_abdominal_surgery",
+            "name": "Prior Abdominal Surgery (Adhesions Risk)",
+            "category": "Gastrointestinal",
+            "tme_mean": 15.4525,
+            "chi_mean": 97.05483487488397,
+            "pevac": 0.0022,
+            "plocl": 0.0004,
+            "delta_tme": 0.009350000000001302,
+            "delta_chi": -0.007288002269334015,
+            "delta_pevac": 0.0004000000000000002,
+            "delta_plocl": 0.00025,
+            "evac_multiplier": 1.2222222222222223,
+            "locl_multiplier": 2.666666666666667,
+            "top_affected_conditions": [
+              {
+                "condition_id": "small_bowel_obstruction",
+                "title": "Small Bowel Obstruction Cliff",
+                "delta_occurrences": 0.0006,
+                "delta_evac_prob": 0.00035,
+                "delta_qamtl_hrs": 0.012817366359203579
+              },
+              {
+                "condition_id": "sepsis",
+                "title": "Sepsis Cliff",
+                "delta_occurrences": 0.0,
+                "delta_evac_prob": 0.0002,
+                "delta_qamtl_hrs": 0.010898466012663872
+              },
+              {
+                "condition_id": "urinary_retention_space_adaptation",
+                "title": "Urinary Retention (space adaptation) Cliff",
+                "delta_occurrences": 0.0012500000000000011,
+                "delta_evac_prob": -0.0002,
+                "delta_qamtl_hrs": 0.0024123289087866207
+              },
+              {
+                "condition_id": "dental_abscess",
+                "title": "Dental Abscess Cliff",
+                "delta_occurrences": 9.999999999999983e-05,
+                "delta_evac_prob": 0.00015000000000000001,
+                "delta_qamtl_hrs": 0.007045451671344884
+              },
+              {
+                "condition_id": "nephrolithiasis",
+                "title": "Nephrolithiasis Cliff",
+                "delta_occurrences": 5.000000000000002e-05,
+                "delta_evac_prob": 0.0001,
+                "delta_qamtl_hrs": 0.007242561184067761
+              },
+              {
+                "condition_id": "wrist_fracture",
+                "title": "Wrist Fracture Cliff",
+                "delta_occurrences": 0.00025,
+                "delta_evac_prob": -0.0001,
+                "delta_qamtl_hrs": 0.005725989675471705
+              }
+            ],
+            "top_increased_resources": [
+              {
+                "resource_id": "bactrim_ds_sulfamethoxazole_trimethoprim_800_mg_160_mg_tablet",
+                "canonical_name": "Bactrim DS (Sulfamethoxazole/Trimethoprim) 800 mg/160 mg tablet",
+                "baseline_mean_qty": 1.537458619336801,
+                "new_mean_qty": 1.6211182010185308,
+                "delta_mean_qty": 0.08365958168172982
+              },
+              {
+                "resource_id": "tylenol_acetaminophen_325_mg",
+                "canonical_name": "Tylenol (Acetaminophen) 325 mg",
+                "baseline_mean_qty": 5.22214088971296,
+                "new_mean_qty": 5.167090475938582,
+                "delta_mean_qty": -0.055050413774377915
+              },
+              {
+                "resource_id": "vicodin_hp_hydrocodone_acetaminophen_hp_10_mg_660_mg",
+                "canonical_name": "Vicodin HP (Hydrocodone/ Acetaminophen HP) 10 mg/660 mg",
+                "baseline_mean_qty": 0.5869152019380838,
+                "new_mean_qty": 0.5495396412591325,
+                "delta_mean_qty": -0.037375560678951314
+              },
+              {
+                "resource_id": "prilosec_20mg",
+                "canonical_name": "Prilosec 20mg",
+                "baseline_mean_qty": 0.3475799492765854,
+                "new_mean_qty": 0.3166205313543287,
+                "delta_mean_qty": -0.030959417922256705
+              },
+              {
+                "resource_id": "promethazine_phenergan_25mg_ml_1_ml_injectable",
+                "canonical_name": "Promethazine (Phenergan) 25mg/mL 1 mL injectable",
+                "baseline_mean_qty": 5.265577346434536,
+                "new_mean_qty": 5.293802022585967,
+                "delta_mean_qty": 0.028224676151431538
+              },
+              {
+                "resource_id": "amoxicillin_500_mg_capsule",
+                "canonical_name": "Amoxicillin 500 mg capsule",
+                "baseline_mean_qty": 0.22828835338271283,
+                "new_mean_qty": 0.20665905427757153,
+                "delta_mean_qty": -0.021629299105141303
+              }
+            ]
+          },
+          {
+            "comorbidity_id": "osteopenia_low_bmd",
+            "name": "Osteopenia / Low Bone Mineral Density",
+            "category": "Musculoskeletal",
+            "tme_mean": 15.45585,
+            "chi_mean": 97.04067642810399,
+            "pevac": 0.00215,
+            "plocl": 0.00035,
+            "delta_tme": 0.0127000000000006,
+            "delta_chi": -0.021446449049307148,
+            "delta_pevac": 0.00035000000000000005,
+            "delta_plocl": 0.0002,
+            "evac_multiplier": 1.1944444444444444,
+            "locl_multiplier": 2.3333333333333335,
+            "top_affected_conditions": [
+              {
+                "condition_id": "sepsis",
+                "title": "Sepsis Cliff",
+                "delta_occurrences": 0.0,
+                "delta_evac_prob": 0.0002,
+                "delta_qamtl_hrs": 0.006819430970032166
+              },
+              {
+                "condition_id": "dental_abscess",
+                "title": "Dental Abscess Cliff",
+                "delta_occurrences": 0.0,
+                "delta_evac_prob": 0.00015000000000000001,
+                "delta_qamtl_hrs": 0.0027499832558834474
+              },
+              {
+                "condition_id": "nephrolithiasis",
+                "title": "Nephrolithiasis Cliff",
+                "delta_occurrences": 0.0,
+                "delta_evac_prob": 0.0001,
+                "delta_qamtl_hrs": 0.00883283186490764
+              },
+              {
+                "condition_id": "urinary_retention_space_adaptation",
+                "title": "Urinary Retention (space adaptation) Cliff",
+                "delta_occurrences": 0.0003500000000000031,
+                "delta_evac_prob": -0.0001,
+                "delta_qamtl_hrs": -0.002501604575787242
+              },
+              {
+                "condition_id": "acute_diverticulitis",
+                "title": "Acute Diverticulitis Cliff",
+                "delta_occurrences": 0.0,
+                "delta_evac_prob": -0.0001,
+                "delta_qamtl_hrs": -0.00038916187983983105
+              },
+              {
+                "condition_id": "skin_infection",
+                "title": "Skin Infection Cliff",
+                "delta_occurrences": -0.0006999999999999992,
+                "delta_evac_prob": 5.000000000000002e-05,
+                "delta_qamtl_hrs": -0.013434889876025147
+              }
+            ],
+            "top_increased_resources": [
+              {
+                "resource_id": "promethazine_phenergan_25mg_ml_1_ml_injectable",
+                "canonical_name": "Promethazine (Phenergan) 25mg/mL 1 mL injectable",
+                "baseline_mean_qty": 5.265577346434536,
+                "new_mean_qty": 5.312518354831902,
+                "delta_mean_qty": 0.0469410083973667
+              },
+              {
+                "resource_id": "prilosec_20mg",
+                "canonical_name": "Prilosec 20mg",
+                "baseline_mean_qty": 0.3475799492765854,
+                "new_mean_qty": 0.30767321156010735,
+                "delta_mean_qty": -0.03990673771647807
+              },
+              {
+                "resource_id": "bactrim_ds_sulfamethoxazole_trimethoprim_800_mg_160_mg_tablet",
+                "canonical_name": "Bactrim DS (Sulfamethoxazole/Trimethoprim) 800 mg/160 mg tablet",
+                "baseline_mean_qty": 1.537458619336801,
+                "new_mean_qty": 1.5762332320072754,
+                "delta_mean_qty": 0.03877461267047444
+              },
+              {
+                "resource_id": "bzk_wipes",
+                "canonical_name": "BZK wipes",
+                "baseline_mean_qty": 4.909484114102038,
+                "new_mean_qty": 4.9387695934571605,
+                "delta_mean_qty": 0.02928547935512249
+              },
+              {
+                "resource_id": "tylenol_acetaminophen_325_mg",
+                "canonical_name": "Tylenol (Acetaminophen) 325 mg",
+                "baseline_mean_qty": 5.22214088971296,
+                "new_mean_qty": 5.192990224372276,
+                "delta_mean_qty": -0.029150665340683446
+              },
+              {
+                "resource_id": "syringe_3cc",
+                "canonical_name": "Syringe (3cc)",
+                "baseline_mean_qty": 3.88865,
+                "new_mean_qty": 3.911141512214798,
+                "delta_mean_qty": 0.022491512214797726
+              }
+            ]
+          },
+          {
+            "comorbidity_id": "age_60_69",
+            "name": "Age 60\u201369 Years (Mature Commercial Passenger)",
+            "category": "Demographic/Age",
+            "tme_mean": 15.4557,
+            "chi_mean": 97.06150097793241,
+            "pevac": 0.00215,
+            "plocl": 0.00045,
+            "delta_tme": 0.01255000000000095,
+            "delta_chi": -0.000621899220888622,
+            "delta_pevac": 0.00035000000000000005,
+            "delta_plocl": 0.00030000000000000003,
+            "evac_multiplier": 1.1944444444444444,
+            "locl_multiplier": 3.0,
+            "top_affected_conditions": [
+              {
+                "condition_id": "stroke_cerebrovascular_accident",
+                "title": "Stroke (cerebrovascular accident) Cliff",
+                "delta_occurrences": 0.00030000000000000003,
+                "delta_evac_prob": 0.00030000000000000003,
+                "delta_qamtl_hrs": 0.040859589380705816
+              },
+              {
+                "condition_id": "herpes_zoster_reactivation_shingles",
+                "title": "Herpes Zoster Reactivation (shingles) Cliff",
+                "delta_occurrences": -0.00045000000000000075,
+                "delta_evac_prob": -0.0001,
+                "delta_qamtl_hrs": -0.01513628156449462
+              },
+              {
+                "condition_id": "urinary_retention_space_adaptation",
+                "title": "Urinary Retention (space adaptation) Cliff",
+                "delta_occurrences": 0.0012500000000000011,
+                "delta_evac_prob": -0.0001,
+                "delta_qamtl_hrs": 0.003231863606900698
+              },
+              {
+                "condition_id": "atrial_fibrillation_atrial_flutter",
+                "title": "Atrial Fibrillation/ Atrial Flutter Cliff",
+                "delta_occurrences": 0.0002,
+                "delta_evac_prob": 0.0001,
+                "delta_qamtl_hrs": 0.0010329163592225638
+              },
+              {
+                "condition_id": "chest_injury",
+                "title": "Chest Injury Cliff",
+                "delta_occurrences": 0.0,
+                "delta_evac_prob": 9.999999999999999e-05,
+                "delta_qamtl_hrs": 0.009485874285645355
+              },
+              {
+                "condition_id": "smoke_inhalation",
+                "title": "Smoke Inhalation Cliff",
+                "delta_occurrences": 0.0,
+                "delta_evac_prob": -9.999999999999999e-05,
+                "delta_qamtl_hrs": -0.007178436073264186
+              }
+            ],
+            "top_increased_resources": [
+              {
+                "resource_id": "bactrim_ds_sulfamethoxazole_trimethoprim_800_mg_160_mg_tablet",
+                "canonical_name": "Bactrim DS (Sulfamethoxazole/Trimethoprim) 800 mg/160 mg tablet",
+                "baseline_mean_qty": 1.537458619336801,
+                "new_mean_qty": 1.6055374631192711,
+                "delta_mean_qty": 0.0680788437824702
+              },
+              {
+                "resource_id": "prilosec_20mg",
+                "canonical_name": "Prilosec 20mg",
+                "baseline_mean_qty": 0.3475799492765854,
+                "new_mean_qty": 0.2817597334723787,
+                "delta_mean_qty": -0.06582021580420672
+              },
+              {
+                "resource_id": "motrin_ibuprofen_400mg",
+                "canonical_name": "Motrin (Ibuprofen) 400mg",
+                "baseline_mean_qty": 10.215581681051898,
+                "new_mean_qty": 10.171112719221743,
+                "delta_mean_qty": -0.04446896183015525
+              },
+              {
+                "resource_id": "amoxicillin_500_mg_capsule",
+                "canonical_name": "Amoxicillin 500 mg capsule",
+                "baseline_mean_qty": 0.22828835338271283,
+                "new_mean_qty": 0.19972755708536966,
+                "delta_mean_qty": -0.028560796297343177
+              },
+              {
+                "resource_id": "vicodin_hp_hydrocodone_acetaminophen_hp_10_mg_660_mg",
+                "canonical_name": "Vicodin HP (Hydrocodone/ Acetaminophen HP) 10 mg/660 mg",
+                "baseline_mean_qty": 0.5869152019380838,
+                "new_mean_qty": 0.558793099554814,
+                "delta_mean_qty": -0.02812210238326973
+              },
+              {
+                "resource_id": "sudafed_12_hour_pseudoephedrine_120_mg",
+                "canonical_name": "Sudafed 12 Hour (Pseudoephedrine) 120 mg",
+                "baseline_mean_qty": 0.27335532008086266,
+                "new_mean_qty": 0.25698181728935754,
+                "delta_mean_qty": -0.016373502791505123
+              }
+            ]
+          },
+          {
+            "comorbidity_id": "migraine_history",
+            "name": "History of Migraine / Chronic Headaches",
+            "category": "Neurologic/Behavioral",
+            "tme_mean": 16.8967,
+            "chi_mean": 96.97807092962464,
+            "pevac": 0.00205,
+            "plocl": 0.00045,
+            "delta_tme": 1.45355,
+            "delta_chi": -0.08405194752866407,
+            "delta_pevac": 0.0002500000000000002,
+            "delta_plocl": 0.00030000000000000003,
+            "evac_multiplier": 1.138888888888889,
+            "locl_multiplier": 3.0,
+            "top_affected_conditions": [
+              {
+                "condition_id": "sepsis",
+                "title": "Sepsis Cliff",
+                "delta_occurrences": -5.000000000000002e-05,
+                "delta_evac_prob": 0.0002,
+                "delta_qamtl_hrs": 0.00927235696134563
+              },
+              {
+                "condition_id": "headache_co2_induced",
+                "title": "Headache (CO2 induced) Cliff",
+                "delta_occurrences": 0.1856,
+                "delta_evac_prob": 0.0001,
+                "delta_qamtl_hrs": 0.1353689389073447
+              },
+              {
+                "condition_id": "hip_proximal_femur_fracture",
+                "title": "Hip/Proximal Femur Fracture Cliff",
+                "delta_occurrences": -0.00015,
+                "delta_evac_prob": -0.0001,
+                "delta_qamtl_hrs": -0.007356490455375232
+              },
+              {
+                "condition_id": "urinary_tract_infection",
+                "title": "Urinary Tract Infection Cliff",
+                "delta_occurrences": 0.004150000000000001,
+                "delta_evac_prob": -5e-05,
+                "delta_qamtl_hrs": 0.040718376612375984
+              },
+              {
+                "condition_id": "lower_extremity_le_stress_fracture",
+                "title": "Lower Extremity (LE) Stress Fracture Cliff",
+                "delta_occurrences": -0.0009000000000000015,
+                "delta_evac_prob": -5e-05,
+                "delta_qamtl_hrs": -0.0210170999780864
+              },
+              {
+                "condition_id": "indigestion",
+                "title": "Indigestion Cliff",
+                "delta_occurrences": 0.0020999999999999977,
+                "delta_evac_prob": -5e-05,
+                "delta_qamtl_hrs": -0.0206801384972852
+              }
+            ],
+            "top_increased_resources": [
+              {
+                "resource_id": "motrin_ibuprofen_400mg",
+                "canonical_name": "Motrin (Ibuprofen) 400mg",
+                "baseline_mean_qty": 10.215581681051898,
+                "new_mean_qty": 11.314526745407472,
+                "delta_mean_qty": 1.0989450643555738
+              },
+              {
+                "resource_id": "tylenol_acetaminophen_325_mg",
+                "canonical_name": "Tylenol (Acetaminophen) 325 mg",
+                "baseline_mean_qty": 5.22214088971296,
+                "new_mean_qty": 6.049608830604183,
+                "delta_mean_qty": 0.8274679408912231
+              },
+              {
+                "resource_id": "prilosec_20mg",
+                "canonical_name": "Prilosec 20mg",
+                "baseline_mean_qty": 0.3475799492765854,
+                "new_mean_qty": 0.2827875088600392,
+                "delta_mean_qty": -0.0647924404165462
+              },
+              {
+                "resource_id": "blood_pressure_cuff_regular_large",
+                "canonical_name": "Blood Pressure Cuff (regular, large)",
+                "baseline_mean_qty": 0.1277,
+                "new_mean_qty": 0.1735,
+                "delta_mean_qty": 0.04579999999999998
+              },
+              {
+                "resource_id": "blood_pressure_monitor",
+                "canonical_name": "Blood Pressure Monitor",
+                "baseline_mean_qty": 0.1277,
+                "new_mean_qty": 0.1735,
+                "delta_mean_qty": 0.04579999999999998
+              },
+              {
+                "resource_id": "bactrim_ds_sulfamethoxazole_trimethoprim_800_mg_160_mg_tablet",
+                "canonical_name": "Bactrim DS (Sulfamethoxazole/Trimethoprim) 800 mg/160 mg tablet",
+                "baseline_mean_qty": 1.537458619336801,
+                "new_mean_qty": 1.5777490470373206,
+                "delta_mean_qty": 0.040290427700519604
+              }
+            ]
+          },
+          {
+            "comorbidity_id": "elevated_cac_100_plus",
+            "name": "Moderate-High Coronary Artery Calcium (CAC >= 100)",
+            "category": "Cardiovascular",
+            "tme_mean": 15.44445,
+            "chi_mean": 97.05858069988287,
+            "pevac": 0.00195,
+            "plocl": 0.00045,
+            "delta_tme": 0.001300000000000523,
+            "delta_chi": -0.0035421772704324894,
+            "delta_pevac": 0.00014999999999999996,
+            "delta_plocl": 0.00030000000000000003,
+            "evac_multiplier": 1.0833333333333333,
+            "locl_multiplier": 3.0,
+            "top_affected_conditions": [
+              {
+                "condition_id": "angina_myocardial_infarction",
+                "title": "Angina/Myocardial Infarction Cliff",
+                "delta_occurrences": 0.0004,
+                "delta_evac_prob": 0.00025,
+                "delta_qamtl_hrs": -0.001191933824607291
+              },
+              {
+                "condition_id": "skin_infection",
+                "title": "Skin Infection Cliff",
+                "delta_occurrences": 0.0,
+                "delta_evac_prob": -0.00015,
+                "delta_qamtl_hrs": -0.003692129385227505
+              },
+              {
+                "condition_id": "wrist_fracture",
+                "title": "Wrist Fracture Cliff",
+                "delta_occurrences": -0.00010000000000000002,
+                "delta_evac_prob": -0.0001,
+                "delta_qamtl_hrs": -0.008515493335385756
+              },
+              {
+                "condition_id": "urinary_retention_space_adaptation",
+                "title": "Urinary Retention (space adaptation) Cliff",
+                "delta_occurrences": 0.0003500000000000031,
+                "delta_evac_prob": -0.0001,
+                "delta_qamtl_hrs": -0.006297623353433035
+              },
+              {
+                "condition_id": "sepsis",
+                "title": "Sepsis Cliff",
+                "delta_occurrences": 0.0,
+                "delta_evac_prob": 9.999999999999999e-05,
+                "delta_qamtl_hrs": 0.00759696972593001
+              },
+              {
+                "condition_id": "smoke_inhalation",
+                "title": "Smoke Inhalation Cliff",
+                "delta_occurrences": 0.0,
+                "delta_evac_prob": -9.999999999999999e-05,
+                "delta_qamtl_hrs": -0.006718542367678784
+              }
+            ],
+            "top_increased_resources": [
+              {
+                "resource_id": "prilosec_20mg",
+                "canonical_name": "Prilosec 20mg",
+                "baseline_mean_qty": 0.3475799492765854,
+                "new_mean_qty": 0.29267643163365664,
+                "delta_mean_qty": -0.05490351764292878
+              },
+              {
+                "resource_id": "vicodin_hp_hydrocodone_acetaminophen_hp_10_mg_660_mg",
+                "canonical_name": "Vicodin HP (Hydrocodone/ Acetaminophen HP) 10 mg/660 mg",
+                "baseline_mean_qty": 0.5869152019380838,
+                "new_mean_qty": 0.5324667334237967,
+                "delta_mean_qty": -0.054448468514287085
+              },
+              {
+                "resource_id": "motrin_ibuprofen_400mg",
+                "canonical_name": "Motrin (Ibuprofen) 400mg",
+                "baseline_mean_qty": 10.215581681051898,
+                "new_mean_qty": 10.180390222029594,
+                "delta_mean_qty": -0.03519145902230392
+              },
+              {
+                "resource_id": "tylenol_acetaminophen_325_mg",
+                "canonical_name": "Tylenol (Acetaminophen) 325 mg",
+                "baseline_mean_qty": 5.22214088971296,
+                "new_mean_qty": 5.198487021978457,
+                "delta_mean_qty": -0.0236538677345024
+              },
+              {
+                "resource_id": "gauze_pads_4x4",
+                "canonical_name": "Gauze pads (4x4)",
+                "baseline_mean_qty": 1.0144131013326934,
+                "new_mean_qty": 1.0301829014151016,
+                "delta_mean_qty": 0.015769800082408247
+              },
+              {
+                "resource_id": "sudafed_12_hour_pseudoephedrine_120_mg",
+                "canonical_name": "Sudafed 12 Hour (Pseudoephedrine) 120 mg",
+                "baseline_mean_qty": 0.27335532008086266,
+                "new_mean_qty": 0.25862757037552336,
+                "delta_mean_qty": -0.0147277497053393
+              }
+            ]
+          },
+          {
+            "comorbidity_id": "dental_crowns_restorations",
+            "name": "Dental Crowns & Extensive Restorations",
+            "category": "Dental/Ophthalmic",
+            "tme_mean": 15.43955,
+            "chi_mean": 97.04196035299492,
+            "pevac": 0.00195,
+            "plocl": 0.0002,
+            "delta_tme": -0.0035999999999987153,
+            "delta_chi": -0.020162524158379824,
+            "delta_pevac": 0.00014999999999999996,
+            "delta_plocl": 5.000000000000002e-05,
+            "evac_multiplier": 1.0833333333333333,
+            "locl_multiplier": 1.3333333333333335,
+            "top_affected_conditions": [
+              {
+                "condition_id": "dental_abscess",
+                "title": "Dental Abscess Cliff",
+                "delta_occurrences": 0.0011,
+                "delta_evac_prob": 0.00039999999999999996,
+                "delta_qamtl_hrs": 0.04462066983515796
+              },
+              {
+                "condition_id": "urinary_retention_space_adaptation",
+                "title": "Urinary Retention (space adaptation) Cliff",
+                "delta_occurrences": 0.0008500000000000174,
+                "delta_evac_prob": -0.00015000000000000001,
+                "delta_qamtl_hrs": 0.010599558829317235
+              },
+              {
+                "condition_id": "stroke_cerebrovascular_accident",
+                "title": "Stroke (cerebrovascular accident) Cliff",
+                "delta_occurrences": 4.9999999999999996e-05,
+                "delta_evac_prob": 0.00010000000000000002,
+                "delta_qamtl_hrs": 0.0015384975365009632
+              },
+              {
+                "condition_id": "toxic_exposure_ammonia",
+                "title": "Toxic Exposure (Ammonia) Cliff",
+                "delta_occurrences": 0.0001,
+                "delta_evac_prob": 0.0001,
+                "delta_qamtl_hrs": 0.008149314538187355
+              },
+              {
+                "condition_id": "hip_proximal_femur_fracture",
+                "title": "Hip/Proximal Femur Fracture Cliff",
+                "delta_occurrences": -0.00015,
+                "delta_evac_prob": -0.0001,
+                "delta_qamtl_hrs": -0.007356490455375232
+              },
+              {
+                "condition_id": "herpes_zoster_reactivation_shingles",
+                "title": "Herpes Zoster Reactivation (shingles) Cliff",
+                "delta_occurrences": 0.0005999999999999998,
+                "delta_evac_prob": -0.0001,
+                "delta_qamtl_hrs": -0.00463722554867832
+              }
+            ],
+            "top_increased_resources": [
+              {
+                "resource_id": "promethazine_phenergan_25mg_ml_1_ml_injectable",
+                "canonical_name": "Promethazine (Phenergan) 25mg/mL 1 mL injectable",
+                "baseline_mean_qty": 5.265577346434536,
+                "new_mean_qty": 5.346403953247287,
+                "delta_mean_qty": 0.08082660681275122
+              },
+              {
+                "resource_id": "motrin_ibuprofen_400mg",
+                "canonical_name": "Motrin (Ibuprofen) 400mg",
+                "baseline_mean_qty": 10.215581681051898,
+                "new_mean_qty": 10.15344716231429,
+                "delta_mean_qty": -0.06213451873760789
+              },
+              {
+                "resource_id": "bactrim_ds_sulfamethoxazole_trimethoprim_800_mg_160_mg_tablet",
+                "canonical_name": "Bactrim DS (Sulfamethoxazole/Trimethoprim) 800 mg/160 mg tablet",
+                "baseline_mean_qty": 1.537458619336801,
+                "new_mean_qty": 1.5964676723989377,
+                "delta_mean_qty": 0.059009053062136774
+              },
+              {
+                "resource_id": "syringe_3cc",
+                "canonical_name": "Syringe (3cc)",
+                "baseline_mean_qty": 3.88865,
+                "new_mean_qty": 3.92603756661261,
+                "delta_mean_qty": 0.03738756661261
+              },
+              {
+                "resource_id": "bzk_wipes",
+                "canonical_name": "BZK wipes",
+                "baseline_mean_qty": 4.909484114102038,
+                "new_mean_qty": 4.945220788048501,
+                "delta_mean_qty": 0.03573667394646307
+              },
+              {
+                "resource_id": "prilosec_20mg",
+                "canonical_name": "Prilosec 20mg",
+                "baseline_mean_qty": 0.3475799492765854,
+                "new_mean_qty": 0.3797952934909764,
+                "delta_mean_qty": 0.032215344214390984
+              }
+            ]
+          },
+          {
+            "comorbidity_id": "age_50_59",
+            "name": "Age 50\u201359 Years (vs. NASA ~44 yr Baseline)",
+            "category": "Demographic/Age",
+            "tme_mean": 15.52435,
+            "chi_mean": 97.04008547352844,
+            "pevac": 0.0019,
+            "plocl": 0.00025,
+            "delta_tme": 0.08120000000000083,
+            "delta_chi": -0.022037403624864282,
+            "delta_pevac": 0.00010000000000000005,
+            "delta_plocl": 0.00010000000000000002,
+            "evac_multiplier": 1.0555555555555556,
+            "locl_multiplier": 1.6666666666666667,
+            "top_affected_conditions": [
+              {
+                "condition_id": "nephrolithiasis",
+                "title": "Nephrolithiasis Cliff",
+                "delta_occurrences": 0.00035000000000000005,
+                "delta_evac_prob": 0.00035,
+                "delta_qamtl_hrs": 0.019649861728164204
+              },
+              {
+                "condition_id": "urinary_retention_space_adaptation",
+                "title": "Urinary Retention (space adaptation) Cliff",
+                "delta_occurrences": 0.0744,
+                "delta_evac_prob": -0.00015000000000000001,
+                "delta_qamtl_hrs": 0.2712358260551584
+              },
+              {
+                "condition_id": "sepsis",
+                "title": "Sepsis Cliff",
+                "delta_occurrences": 0.0,
+                "delta_evac_prob": 0.00015000000000000001,
+                "delta_qamtl_hrs": 0.015182544381792722
+              },
+              {
+                "condition_id": "stroke_cerebrovascular_accident",
+                "title": "Stroke (cerebrovascular accident) Cliff",
+                "delta_occurrences": 9.999999999999996e-05,
+                "delta_evac_prob": 0.00010000000000000002,
+                "delta_qamtl_hrs": 0.006512937810390296
+              },
+              {
+                "condition_id": "acute_diverticulitis",
+                "title": "Acute Diverticulitis Cliff",
+                "delta_occurrences": 0.0002,
+                "delta_evac_prob": -0.0001,
+                "delta_qamtl_hrs": 0.008354375960607776
+              },
+              {
+                "condition_id": "angina_myocardial_infarction",
+                "title": "Angina/Myocardial Infarction Cliff",
+                "delta_occurrences": 0.0001,
+                "delta_evac_prob": 0.0001,
+                "delta_qamtl_hrs": -0.0029930618656828206
+              }
+            ],
+            "top_increased_resources": [
+              {
+                "resource_id": "bzk_wipes",
+                "canonical_name": "BZK wipes",
+                "baseline_mean_qty": 4.909484114102038,
+                "new_mean_qty": 5.087443284205107,
+                "delta_mean_qty": 0.17795917010306894
+              },
+              {
+                "resource_id": "urine_chemstrips",
+                "canonical_name": "Urine chemstrips",
+                "baseline_mean_qty": 0.2978250893186857,
+                "new_mean_qty": 0.37813419219411326,
+                "delta_mean_qty": 0.08030910287542758
+              },
+              {
+                "resource_id": "cotton_swabs",
+                "canonical_name": "Cotton swabs",
+                "baseline_mean_qty": 0.8962389380977316,
+                "new_mean_qty": 0.9743175831810237,
+                "delta_mean_qty": 0.0780786450832921
+              },
+              {
+                "resource_id": "syringe_10cc",
+                "canonical_name": "Syringe (10cc)",
+                "baseline_mean_qty": 0.12495,
+                "new_mean_qty": 0.1997,
+                "delta_mean_qty": 0.07474999999999998
+              },
+              {
+                "resource_id": "urine_catheter_short",
+                "canonical_name": "Urine Catheter Short",
+                "baseline_mean_qty": 0.1243,
+                "new_mean_qty": 0.1987,
+                "delta_mean_qty": 0.0744
+              },
+              {
+                "resource_id": "urine_catheter_straight",
+                "canonical_name": "Urine Catheter Straight",
+                "baseline_mean_qty": 0.1243,
+                "new_mean_qty": 0.1987,
+                "delta_mean_qty": 0.0744
+              }
+            ]
+          },
+          {
+            "comorbidity_id": "contact_lens_wearer",
+            "name": "In-Flight Soft Contact Lens Wearer",
+            "category": "Dental/Ophthalmic",
+            "tme_mean": 15.49315,
+            "chi_mean": 97.0147321756329,
+            "pevac": 0.0019,
+            "plocl": 0.0002,
+            "delta_tme": 0.05000000000000071,
+            "delta_chi": -0.04739070152039915,
+            "delta_pevac": 0.00010000000000000005,
+            "delta_plocl": 5.000000000000002e-05,
+            "evac_multiplier": 1.0555555555555556,
+            "locl_multiplier": 1.3333333333333335,
+            "top_affected_conditions": [
+              {
+                "condition_id": "skin_infection",
+                "title": "Skin Infection Cliff",
+                "delta_occurrences": 0.0004000000000000045,
+                "delta_evac_prob": 0.0002,
+                "delta_qamtl_hrs": -0.00844370840391595
+              },
+              {
+                "condition_id": "smoke_inhalation",
+                "title": "Smoke Inhalation Cliff",
+                "delta_occurrences": -0.0002500000000000002,
+                "delta_evac_prob": -0.00015,
+                "delta_qamtl_hrs": -0.014548080549237064
+              },
+              {
+                "condition_id": "urinary_retention_space_adaptation",
+                "title": "Urinary Retention (space adaptation) Cliff",
+                "delta_occurrences": -0.0006999999999999923,
+                "delta_evac_prob": -0.0001,
+                "delta_qamtl_hrs": 0.02682402359556918
+              },
+              {
+                "condition_id": "wrist_fracture",
+                "title": "Wrist Fracture Cliff",
+                "delta_occurrences": 0.00030000000000000003,
+                "delta_evac_prob": 0.0001,
+                "delta_qamtl_hrs": 0.017639055912982808
+              },
+              {
+                "condition_id": "angina_myocardial_infarction",
+                "title": "Angina/Myocardial Infarction Cliff",
+                "delta_occurrences": 4.999999999999998e-05,
+                "delta_evac_prob": -0.0001,
+                "delta_qamtl_hrs": -0.003028741218807205
+              },
+              {
+                "condition_id": "nephrolithiasis",
+                "title": "Nephrolithiasis Cliff",
+                "delta_occurrences": 0.0,
+                "delta_evac_prob": 0.0001,
+                "delta_qamtl_hrs": 0.0028808570848513006
+              }
+            ],
+            "top_increased_resources": [
+              {
+                "resource_id": "gauze_pads_4x4",
+                "canonical_name": "Gauze pads (4x4)",
+                "baseline_mean_qty": 1.0144131013326934,
+                "new_mean_qty": 1.0571839154563816,
+                "delta_mean_qty": 0.04277081412368822
+              },
+              {
+                "resource_id": "refresh_artificial_tears_carboxymethylcellulose_0_5_0_4ml_bottle",
+                "canonical_name": "Refresh artificial tears (Carboxymethylcellulose) 0.5%, 0.4mL bottle",
+                "baseline_mean_qty": 0.4158,
+                "new_mean_qty": 0.4533,
+                "delta_mean_qty": 0.03749999999999998
+              },
+              {
+                "resource_id": "fluorescein_1mg_strips_2_strips",
+                "canonical_name": "Fluorescein 1mg strips (2 strips)",
+                "baseline_mean_qty": 0.3971,
+                "new_mean_qty": 0.4324,
+                "delta_mean_qty": 0.0353
+              },
+              {
+                "resource_id": "motrin_ibuprofen_400mg",
+                "canonical_name": "Motrin (Ibuprofen) 400mg",
+                "baseline_mean_qty": 10.215581681051898,
+                "new_mean_qty": 10.245264578387546,
+                "delta_mean_qty": 0.02968289733564866
+              },
+              {
+                "resource_id": "prilosec_20mg",
+                "canonical_name": "Prilosec 20mg",
+                "baseline_mean_qty": 0.3475799492765854,
+                "new_mean_qty": 0.3770497624881683,
+                "delta_mean_qty": 0.029469813211582874
+              },
+              {
+                "resource_id": "penlight_blue_filter",
+                "canonical_name": "Penlight Blue Filter",
+                "baseline_mean_qty": 0.32965,
+                "new_mean_qty": 0.3557,
+                "delta_mean_qty": 0.026050000000000018
+              }
+            ]
+          },
+          {
+            "comorbidity_id": "gerd_pud_history",
+            "name": "GERD / Peptic Ulcer Disease History",
+            "category": "Gastrointestinal",
+            "tme_mean": 15.5727,
+            "chi_mean": 97.01131620023817,
+            "pevac": 0.00175,
+            "plocl": 0.0002,
+            "delta_tme": 0.12955000000000005,
+            "delta_chi": -0.050806676915129856,
+            "delta_pevac": -4.9999999999999914e-05,
+            "delta_plocl": 5.000000000000002e-05,
+            "evac_multiplier": 0.9722222222222223,
+            "locl_multiplier": 1.3333333333333335,
+            "top_affected_conditions": [
+              {
+                "condition_id": "dental_abscess",
+                "title": "Dental Abscess Cliff",
+                "delta_occurrences": 0.0,
+                "delta_evac_prob": 0.0002,
+                "delta_qamtl_hrs": 0.011205111406993817
+              },
+              {
+                "condition_id": "urinary_retention_space_adaptation",
+                "title": "Urinary Retention (space adaptation) Cliff",
+                "delta_occurrences": -0.0017499999999999877,
+                "delta_evac_prob": -0.00015000000000000001,
+                "delta_qamtl_hrs": -0.011506909294316303
+              },
+              {
+                "condition_id": "skin_infection",
+                "title": "Skin Infection Cliff",
+                "delta_occurrences": 0.0003500000000000031,
+                "delta_evac_prob": -0.00015,
+                "delta_qamtl_hrs": -0.008706225501393827
+              },
+              {
+                "condition_id": "acute_diverticulitis",
+                "title": "Acute Diverticulitis Cliff",
+                "delta_occurrences": 0.0,
+                "delta_evac_prob": -0.0001,
+                "delta_qamtl_hrs": 0.00014673654511383706
+              },
+              {
+                "condition_id": "stroke_cerebrovascular_accident",
+                "title": "Stroke (cerebrovascular accident) Cliff",
+                "delta_occurrences": 0.0,
+                "delta_evac_prob": 5.000000000000002e-05,
+                "delta_qamtl_hrs": 0.011064339146251524
+              },
+              {
+                "condition_id": "indigestion",
+                "title": "Indigestion Cliff",
+                "delta_occurrences": 0.09664999999999999,
+                "delta_evac_prob": 5e-05,
+                "delta_qamtl_hrs": 0.5218871488851619
+              }
+            ],
+            "top_increased_resources": [
+              {
+                "resource_id": "prilosec_20mg",
+                "canonical_name": "Prilosec 20mg",
+                "baseline_mean_qty": 0.3475799492765854,
+                "new_mean_qty": 1.2963223928250764,
+                "delta_mean_qty": 0.948742443548491
+              },
+              {
+                "resource_id": "pepto_bismol_262mg_chewable_tabs",
+                "canonical_name": "Pepto-Bismol 262mg chewable tabs",
+                "baseline_mean_qty": 0.06110603249462679,
+                "new_mean_qty": 0.22568157938816022,
+                "delta_mean_qty": 0.16457554689353343
+              },
+              {
+                "resource_id": "phenergan_promethazine_tablet_25_mg",
+                "canonical_name": "Phenergan (Promethazine tablet) 25 mg",
+                "baseline_mean_qty": 2.5306533245739447,
+                "new_mean_qty": 2.5960527048950817,
+                "delta_mean_qty": 0.06539938032113701
+              },
+              {
+                "resource_id": "tylenol_acetaminophen_325_mg",
+                "canonical_name": "Tylenol (Acetaminophen) 325 mg",
+                "baseline_mean_qty": 5.22214088971296,
+                "new_mean_qty": 5.174163640466639,
+                "delta_mean_qty": -0.04797724924632085
+              },
+              {
+                "resource_id": "motrin_ibuprofen_400mg",
+                "canonical_name": "Motrin (Ibuprofen) 400mg",
+                "baseline_mean_qty": 10.215581681051898,
+                "new_mean_qty": 10.17046560984842,
+                "delta_mean_qty": -0.04511607120347705
+              },
+              {
+                "resource_id": "bactrim_ds_sulfamethoxazole_trimethoprim_800_mg_160_mg_tablet",
+                "canonical_name": "Bactrim DS (Sulfamethoxazole/Trimethoprim) 800 mg/160 mg tablet",
+                "baseline_mean_qty": 1.537458619336801,
+                "new_mean_qty": 1.5811920065950158,
+                "delta_mean_qty": 0.04373338725821485
+              }
+            ]
+          },
+          {
+            "comorbidity_id": "hypertension_controlled",
+            "name": "Controlled Essential Hypertension",
+            "category": "Cardiovascular",
+            "tme_mean": 15.462,
+            "chi_mean": 97.05638499405049,
+            "pevac": 0.00175,
+            "plocl": 0.0002,
+            "delta_tme": 0.018850000000000477,
+            "delta_chi": -0.005737883102810315,
+            "delta_pevac": -4.9999999999999914e-05,
+            "delta_plocl": 5.000000000000002e-05,
+            "evac_multiplier": 0.9722222222222223,
+            "locl_multiplier": 1.3333333333333335,
+            "top_affected_conditions": [
+              {
+                "condition_id": "sepsis",
+                "title": "Sepsis Cliff",
+                "delta_occurrences": 0.0,
+                "delta_evac_prob": 0.00015000000000000001,
+                "delta_qamtl_hrs": 0.006362618824541931
+              },
+              {
+                "condition_id": "stroke_cerebrovascular_accident",
+                "title": "Stroke (cerebrovascular accident) Cliff",
+                "delta_occurrences": 9.999999999999996e-05,
+                "delta_evac_prob": 0.00010000000000000002,
+                "delta_qamtl_hrs": 0.007951360943594575
+              },
+              {
+                "condition_id": "urinary_retention_space_adaptation",
+                "title": "Urinary Retention (space adaptation) Cliff",
+                "delta_occurrences": -9.999999999998899e-05,
+                "delta_evac_prob": -0.0001,
+                "delta_qamtl_hrs": -0.02280395944875857
+              },
+              {
+                "condition_id": "nephrolithiasis",
+                "title": "Nephrolithiasis Cliff",
+                "delta_occurrences": 5.000000000000002e-05,
+                "delta_evac_prob": 0.0001,
+                "delta_qamtl_hrs": 0.014895221544851683
+              },
+              {
+                "condition_id": "acute_diverticulitis",
+                "title": "Acute Diverticulitis Cliff",
+                "delta_occurrences": 0.0,
+                "delta_evac_prob": -0.0001,
+                "delta_qamtl_hrs": -2.0954604675134728e-05
+              },
+              {
+                "condition_id": "skin_infection",
+                "title": "Skin Infection Cliff",
+                "delta_occurrences": -0.0006999999999999992,
+                "delta_evac_prob": -9.999999999999999e-05,
+                "delta_qamtl_hrs": -0.020965405376338675
+              }
+            ],
+            "top_increased_resources": [
+              {
+                "resource_id": "disposable_otoscope_specula_regular_small",
+                "canonical_name": "Disposable Otoscope Specula (regular, small)",
+                "baseline_mean_qty": 0.4892884977725267,
+                "new_mean_qty": 0.5526500309093085,
+                "delta_mean_qty": 0.06336153313678183
+              },
+              {
+                "resource_id": "cotton_balls",
+                "canonical_name": "Cotton balls",
+                "baseline_mean_qty": 0.09605,
+                "new_mean_qty": 0.15505,
+                "delta_mean_qty": 0.059
+              },
+              {
+                "resource_id": "lopressor_metoprolol_50_mg",
+                "canonical_name": "Lopressor (Metoprolol) 50 mg",
+                "baseline_mean_qty": 0.0107990646426861,
+                "new_mean_qty": 0.056916743696664614,
+                "delta_mean_qty": 0.04611767905397851
+              },
+              {
+                "resource_id": "tylenol_acetaminophen_325_mg",
+                "canonical_name": "Tylenol (Acetaminophen) 325 mg",
+                "baseline_mean_qty": 5.22214088971296,
+                "new_mean_qty": 5.180402258231943,
+                "delta_mean_qty": -0.04173863148101642
+              },
+              {
+                "resource_id": "prilosec_20mg",
+                "canonical_name": "Prilosec 20mg",
+                "baseline_mean_qty": 0.3475799492765854,
+                "new_mean_qty": 0.30971617335899326,
+                "delta_mean_qty": -0.03786377591759216
+              },
+              {
+                "resource_id": "vicodin_hp_hydrocodone_acetaminophen_hp_10_mg_660_mg",
+                "canonical_name": "Vicodin HP (Hydrocodone/ Acetaminophen HP) 10 mg/660 mg",
+                "baseline_mean_qty": 0.5869152019380838,
+                "new_mean_qty": 0.55350191868567,
+                "delta_mean_qty": -0.03341328325241377
+              }
+            ]
+          },
+          {
+            "comorbidity_id": "elevated_cac_1_99",
+            "name": "Elevated Coronary Artery Calcium (CAC 1\u201399)",
+            "category": "Cardiovascular",
+            "tme_mean": 15.44345,
+            "chi_mean": 97.05513852409415,
+            "pevac": 0.0017,
+            "plocl": 0.00025,
+            "delta_tme": 0.0003000000000010772,
+            "delta_chi": -0.0069843530591526815,
+            "delta_pevac": -0.00010000000000000005,
+            "delta_plocl": 0.00010000000000000002,
+            "evac_multiplier": 0.9444444444444444,
+            "locl_multiplier": 1.6666666666666667,
+            "top_affected_conditions": [
+              {
+                "condition_id": "herpes_zoster_reactivation_shingles",
+                "title": "Herpes Zoster Reactivation (shingles) Cliff",
+                "delta_occurrences": 0.0005999999999999998,
+                "delta_evac_prob": -0.0001,
+                "delta_qamtl_hrs": 0.00949836455514158
+              },
+              {
+                "condition_id": "hip_proximal_femur_fracture",
+                "title": "Hip/Proximal Femur Fracture Cliff",
+                "delta_occurrences": -0.00015,
+                "delta_evac_prob": -0.0001,
+                "delta_qamtl_hrs": -0.007356490455375232
+              },
+              {
+                "condition_id": "appendicitis",
+                "title": "Appendicitis Cliff",
+                "delta_occurrences": 0.0,
+                "delta_evac_prob": 0.0001,
+                "delta_qamtl_hrs": 0.0064730911752411005
+              },
+              {
+                "condition_id": "wrist_fracture",
+                "title": "Wrist Fracture Cliff",
+                "delta_occurrences": 0.0,
+                "delta_evac_prob": -0.0001,
+                "delta_qamtl_hrs": -0.00437851828754265
+              },
+              {
+                "condition_id": "gastroenteritis",
+                "title": "Gastroenteritis Cliff",
+                "delta_occurrences": -0.00020000000000000226,
+                "delta_evac_prob": -5e-05,
+                "delta_qamtl_hrs": -0.011668179595465164
+              },
+              {
+                "condition_id": "indigestion",
+                "title": "Indigestion Cliff",
+                "delta_occurrences": 0.0017499999999999946,
+                "delta_evac_prob": -5e-05,
+                "delta_qamtl_hrs": -0.010556480151503789
+              }
+            ],
+            "top_increased_resources": [
+              {
+                "resource_id": "promethazine_phenergan_25mg_ml_1_ml_injectable",
+                "canonical_name": "Promethazine (Phenergan) 25mg/mL 1 mL injectable",
+                "baseline_mean_qty": 5.265577346434536,
+                "new_mean_qty": 5.301036595889376,
+                "delta_mean_qty": 0.03545924945484025
+              },
+              {
+                "resource_id": "prilosec_20mg",
+                "canonical_name": "Prilosec 20mg",
+                "baseline_mean_qty": 0.3475799492765854,
+                "new_mean_qty": 0.322522109618037,
+                "delta_mean_qty": -0.02505783965854841
+              },
+              {
+                "resource_id": "vicodin_hp_hydrocodone_acetaminophen_hp_10_mg_660_mg",
+                "canonical_name": "Vicodin HP (Hydrocodone/ Acetaminophen HP) 10 mg/660 mg",
+                "baseline_mean_qty": 0.5869152019380838,
+                "new_mean_qty": 0.5624823815615929,
+                "delta_mean_qty": -0.02443282037649086
+              },
+              {
+                "resource_id": "amoxicillin_500_mg_capsule",
+                "canonical_name": "Amoxicillin 500 mg capsule",
+                "baseline_mean_qty": 0.22828835338271283,
+                "new_mean_qty": 0.20647017203026566,
+                "delta_mean_qty": -0.021818181352447175
+              },
+              {
+                "resource_id": "valacyclovir_1_gm_tablet",
+                "canonical_name": "Valacyclovir 1 gm tablet",
+                "baseline_mean_qty": 0.13428095342342958,
+                "new_mean_qty": 0.15609880175424232,
+                "delta_mean_qty": 0.02181784833081274
+              },
+              {
+                "resource_id": "bzk_wipes",
+                "canonical_name": "BZK wipes",
+                "baseline_mean_qty": 4.909484114102038,
+                "new_mean_qty": 4.930924889941884,
+                "delta_mean_qty": 0.021440775839845827
+              }
+            ]
+          },
+          {
+            "comorbidity_id": "anxiety_mood_history",
+            "name": "History of Anxiety / Mood Disorder (Stable on Therapy)",
+            "category": "Neurologic/Behavioral",
+            "tme_mean": 15.81355,
+            "chi_mean": 97.0072505397433,
+            "pevac": 0.00165,
+            "plocl": 0.00025,
+            "delta_tme": 0.37040000000000006,
+            "delta_chi": -0.054872337410003524,
+            "delta_pevac": -0.00014999999999999996,
+            "delta_plocl": 0.00010000000000000002,
+            "evac_multiplier": 0.9166666666666667,
+            "locl_multiplier": 1.6666666666666667,
+            "top_affected_conditions": [
+              {
+                "condition_id": "urinary_retention_space_adaptation",
+                "title": "Urinary Retention (space adaptation) Cliff",
+                "delta_occurrences": 0.0012000000000000066,
+                "delta_evac_prob": -0.00015000000000000001,
+                "delta_qamtl_hrs": 0.027776373718764513
+              },
+              {
+                "condition_id": "traumatic_hypovolemic_shock",
+                "title": "Traumatic Hypovolemic Shock Cliff",
+                "delta_occurrences": 5.000000000000002e-05,
+                "delta_evac_prob": 0.00015000000000000001,
+                "delta_qamtl_hrs": 0.004150378745916928
+              },
+              {
+                "condition_id": "skin_infection",
+                "title": "Skin Infection Cliff",
+                "delta_occurrences": 0.00030000000000000165,
+                "delta_evac_prob": -0.00015,
+                "delta_qamtl_hrs": -0.008528869238886988
+              },
+              {
+                "condition_id": "wrist_fracture",
+                "title": "Wrist Fracture Cliff",
+                "delta_occurrences": 0.00019999999999999998,
+                "delta_evac_prob": 0.0001,
+                "delta_qamtl_hrs": 0.010732429250621895
+              },
+              {
+                "condition_id": "lumbar_spine_fracture",
+                "title": "Lumbar Spine Fracture Cliff",
+                "delta_occurrences": 5e-05,
+                "delta_evac_prob": 0.0001,
+                "delta_qamtl_hrs": 0.005046344526097408
+              },
+              {
+                "condition_id": "otitis_media",
+                "title": "Otitis Media Cliff",
+                "delta_occurrences": -0.0010000000000000009,
+                "delta_evac_prob": 0.0001,
+                "delta_qamtl_hrs": 0.004884489690199917
+              }
+            ],
+            "top_increased_resources": [
+              {
+                "resource_id": "zolpidem_ambien_5mg_tablet",
+                "canonical_name": "Zolpidem (Ambien) 5mg tablet",
+                "baseline_mean_qty": 2.6387971579223017,
+                "new_mean_qty": 2.962894267843856,
+                "delta_mean_qty": 0.32409710992155416
+              },
+              {
+                "resource_id": "tylenol_acetaminophen_325_mg",
+                "canonical_name": "Tylenol (Acetaminophen) 325 mg",
+                "baseline_mean_qty": 5.22214088971296,
+                "new_mean_qty": 5.158540527707552,
+                "delta_mean_qty": -0.06360036200540797
+              },
+              {
+                "resource_id": "vicodin_hp_hydrocodone_acetaminophen_hp_10_mg_660_mg",
+                "canonical_name": "Vicodin HP (Hydrocodone/ Acetaminophen HP) 10 mg/660 mg",
+                "baseline_mean_qty": 0.5869152019380838,
+                "new_mean_qty": 0.5434578841193736,
+                "delta_mean_qty": -0.043457317818710206
+              },
+              {
+                "resource_id": "prilosec_20mg",
+                "canonical_name": "Prilosec 20mg",
+                "baseline_mean_qty": 0.3475799492765854,
+                "new_mean_qty": 0.3165762895764356,
+                "delta_mean_qty": -0.031003659700149844
+              },
+              {
+                "resource_id": "amoxicillin_500_mg_capsule",
+                "canonical_name": "Amoxicillin 500 mg capsule",
+                "baseline_mean_qty": 0.22828835338271283,
+                "new_mean_qty": 0.20506091730794215,
+                "delta_mean_qty": -0.02322743607477068
+              },
+              {
+                "resource_id": "benzonatate_tessalon_perles_100mg",
+                "canonical_name": "Benzonatate (Tessalon Perles) 100mg",
+                "baseline_mean_qty": 0.9873436907465535,
+                "new_mean_qty": 1.008506797691053,
+                "delta_mean_qty": 0.02116310694449941
+              }
+            ]
+          },
+          {
+            "comorbidity_id": "asthma_reactive_airway",
+            "name": "Mild Controlled Asthma / Reactive Airway",
+            "category": "Respiratory",
+            "tme_mean": 15.6341,
+            "chi_mean": 96.99725564818387,
+            "pevac": 0.00165,
+            "plocl": 0.00045,
+            "delta_tme": 0.19095000000000084,
+            "delta_chi": -0.0648672289694332,
+            "delta_pevac": -0.00014999999999999996,
+            "delta_plocl": 0.00030000000000000003,
+            "evac_multiplier": 0.9166666666666667,
+            "locl_multiplier": 3.0,
+            "top_affected_conditions": [
+              {
+                "condition_id": "urinary_retention_space_adaptation",
+                "title": "Urinary Retention (space adaptation) Cliff",
+                "delta_occurrences": 0.0008500000000000174,
+                "delta_evac_prob": -0.00015000000000000001,
+                "delta_qamtl_hrs": -0.019841812674994908
+              },
+              {
+                "condition_id": "respiratory_infection",
+                "title": "Respiratory Infection Cliff",
+                "delta_occurrences": 0.09625,
+                "delta_evac_prob": 0.0001,
+                "delta_qamtl_hrs": 0.5125230287485087
+              },
+              {
+                "condition_id": "headache_co2_induced",
+                "title": "Headache (CO2 induced) Cliff",
+                "delta_occurrences": 0.0006999999999999784,
+                "delta_evac_prob": 0.0001,
+                "delta_qamtl_hrs": -0.004074152182794888
+              },
+              {
+                "condition_id": "herpes_zoster_reactivation_shingles",
+                "title": "Herpes Zoster Reactivation (shingles) Cliff",
+                "delta_occurrences": -0.00045000000000000075,
+                "delta_evac_prob": -0.0001,
+                "delta_qamtl_hrs": 0.002406121608297229
+              },
+              {
+                "condition_id": "eye_chemical_burn",
+                "title": "Eye Chemical Burn Cliff",
+                "delta_occurrences": -0.0002999999999999999,
+                "delta_evac_prob": 5e-05,
+                "delta_qamtl_hrs": 0.038169209062720116
+              },
+              {
+                "condition_id": "urinary_tract_infection",
+                "title": "Urinary Tract Infection Cliff",
+                "delta_occurrences": 0.0016999999999999932,
+                "delta_evac_prob": -5e-05,
+                "delta_qamtl_hrs": 0.03169735393605477
+              }
+            ],
+            "top_increased_resources": [
+              {
+                "resource_id": "benzonatate_tessalon_perles_100mg",
+                "canonical_name": "Benzonatate (Tessalon Perles) 100mg",
+                "baseline_mean_qty": 0.9873436907465535,
+                "new_mean_qty": 1.7806094007680509,
+                "delta_mean_qty": 0.7932657100214974
+              },
+              {
+                "resource_id": "dextromethorphan_robitussin_15mg_capsule",
+                "canonical_name": "Dextromethorphan (Robitussin) 15mg capsule",
+                "baseline_mean_qty": 0.9873436907465535,
+                "new_mean_qty": 1.7806094007680509,
+                "delta_mean_qty": 0.7932657100214974
+              },
+              {
+                "resource_id": "benadryl_25_mg_capsule",
+                "canonical_name": "Benadryl 25 mg capsule",
+                "baseline_mean_qty": 1.6369184321263606,
+                "new_mean_qty": 1.8194404523514254,
+                "delta_mean_qty": 0.1825220202250648
+              },
+              {
+                "resource_id": "stethoscope",
+                "canonical_name": "Stethoscope",
+                "baseline_mean_qty": 0.22735,
+                "new_mean_qty": 0.35805,
+                "delta_mean_qty": 0.13069999999999998
+              },
+              {
+                "resource_id": "blood_oximeter",
+                "canonical_name": "Blood Oximeter",
+                "baseline_mean_qty": 0.1263,
+                "new_mean_qty": 0.2084,
+                "delta_mean_qty": 0.0821
+              },
+              {
+                "resource_id": "promethazine_phenergan_25mg_ml_1_ml_injectable",
+                "canonical_name": "Promethazine (Phenergan) 25mg/mL 1 mL injectable",
+                "baseline_mean_qty": 5.265577346434536,
+                "new_mean_qty": 5.330993177011678,
+                "delta_mean_qty": 0.06541583057714195
+              }
+            ]
+          },
+          {
+            "comorbidity_id": "obesity_vte_risk",
+            "name": "Obesity (BMI >= 30) / Elevated VTE Risk",
+            "category": "Cardiovascular",
+            "tme_mean": 15.50095,
+            "chi_mean": 97.04293958218626,
+            "pevac": 0.0014,
+            "plocl": 0.00025,
+            "delta_tme": 0.057800000000000296,
+            "delta_chi": -0.019183294967035636,
+            "delta_pevac": -0.00039999999999999996,
+            "delta_plocl": 0.00010000000000000002,
+            "evac_multiplier": 0.7777777777777778,
+            "locl_multiplier": 1.6666666666666667,
+            "top_affected_conditions": [
+              {
+                "condition_id": "urinary_retention_space_adaptation",
+                "title": "Urinary Retention (space adaptation) Cliff",
+                "delta_occurrences": 0.0016500000000000126,
+                "delta_evac_prob": -0.00015000000000000001,
+                "delta_qamtl_hrs": 0.014962105298274131
+              },
+              {
+                "condition_id": "sepsis",
+                "title": "Sepsis Cliff",
+                "delta_occurrences": 0.0,
+                "delta_evac_prob": 0.00015000000000000001,
+                "delta_qamtl_hrs": 0.0033847598204056082
+              },
+              {
+                "condition_id": "wrist_fracture",
+                "title": "Wrist Fracture Cliff",
+                "delta_occurrences": 0.0,
+                "delta_evac_prob": -0.0001,
+                "delta_qamtl_hrs": -0.007092705303389095
+              },
+              {
+                "condition_id": "hip_proximal_femur_fracture",
+                "title": "Hip/Proximal Femur Fracture Cliff",
+                "delta_occurrences": -9.999999999999999e-05,
+                "delta_evac_prob": -0.0001,
+                "delta_qamtl_hrs": -0.005111524731746184
+              },
+              {
+                "condition_id": "acute_diverticulitis",
+                "title": "Acute Diverticulitis Cliff",
+                "delta_occurrences": 0.0,
+                "delta_evac_prob": -0.0001,
+                "delta_qamtl_hrs": 0.0019096856634153053
+              },
+              {
+                "condition_id": "appendicitis",
+                "title": "Appendicitis Cliff",
+                "delta_occurrences": 0.0,
+                "delta_evac_prob": 0.0001,
+                "delta_qamtl_hrs": 0.001066735949070489
+              }
+            ],
+            "top_increased_resources": [
+              {
+                "resource_id": "prilosec_20mg",
+                "canonical_name": "Prilosec 20mg",
+                "baseline_mean_qty": 0.3475799492765854,
+                "new_mean_qty": 0.638333837438876,
+                "delta_mean_qty": 0.29075388816229053
+              },
+              {
+                "resource_id": "motrin_ibuprofen_400mg",
+                "canonical_name": "Motrin (Ibuprofen) 400mg",
+                "baseline_mean_qty": 10.215581681051898,
+                "new_mean_qty": 10.287093645669728,
+                "delta_mean_qty": 0.07151196461783016
+              },
+              {
+                "resource_id": "pepto_bismol_262mg_chewable_tabs",
+                "canonical_name": "Pepto-Bismol 262mg chewable tabs",
+                "baseline_mean_qty": 0.06110603249462679,
+                "new_mean_qty": 0.12313446688135404,
+                "delta_mean_qty": 0.062028434386727255
+              },
+              {
+                "resource_id": "tylenol_acetaminophen_325_mg",
+                "canonical_name": "Tylenol (Acetaminophen) 325 mg",
+                "baseline_mean_qty": 5.22214088971296,
+                "new_mean_qty": 5.2642071374147275,
+                "delta_mean_qty": 0.0420662477017677
+              },
+              {
+                "resource_id": "sudafed_12_hour_pseudoephedrine_120_mg",
+                "canonical_name": "Sudafed 12 Hour (Pseudoephedrine) 120 mg",
+                "baseline_mean_qty": 0.27335532008086266,
+                "new_mean_qty": 0.23569762717213844,
+                "delta_mean_qty": -0.03765769290872423
+              },
+              {
+                "resource_id": "promethazine_phenergan_25mg_ml_1_ml_injectable",
+                "canonical_name": "Promethazine (Phenergan) 25mg/mL 1 mL injectable",
+                "baseline_mean_qty": 5.265577346434536,
+                "new_mean_qty": 5.2957398351776295,
+                "delta_mean_qty": 0.030162488743093796
+              }
+            ]
+          }
+        ],
+        "combined_commercial_profile": {
+          "comorbidity_id": "combined",
+          "name": "Combined Commercial Profile (16 active factors)",
+          "category": "Combined",
+          "tme_mean": 18.33175,
+          "chi_mean": 96.3823033528274,
+          "pevac": 0.02175,
+          "plocl": 0.0018,
+          "delta_tme": 2.8886000000000003,
+          "delta_chi": -0.6798195243258931,
+          "delta_pevac": 0.01995,
+          "delta_plocl": 0.00165,
+          "evac_multiplier": 12.083333333333332,
+          "locl_multiplier": 12.0,
+          "top_affected_conditions": [
+            {
+              "condition_id": "atrial_fibrillation_atrial_flutter",
+              "title": "Atrial Fibrillation/ Atrial Flutter Cliff",
+              "delta_occurrences": 0.0227,
+              "delta_evac_prob": 0.0129,
+              "delta_qamtl_hrs": 0.2555961904014233
+            },
+            {
+              "condition_id": "stroke_cerebrovascular_accident",
+              "title": "Stroke (cerebrovascular accident) Cliff",
+              "delta_occurrences": 0.00335,
+              "delta_evac_prob": 0.00285,
+              "delta_qamtl_hrs": 0.21886424427747125
+            },
+            {
+              "condition_id": "nephrolithiasis",
+              "title": "Nephrolithiasis Cliff",
+              "delta_occurrences": 0.00475,
+              "delta_evac_prob": 0.0019500000000000001,
+              "delta_qamtl_hrs": 0.14767423769367477
+            },
+            {
+              "condition_id": "angina_myocardial_infarction",
+              "title": "Angina/Myocardial Infarction Cliff",
+              "delta_occurrences": 0.0015999999999999999,
+              "delta_evac_prob": 0.00085,
+              "delta_qamtl_hrs": 0.013825136702583871
+            },
+            {
+              "condition_id": "hip_proximal_femur_fracture",
+              "title": "Hip/Proximal Femur Fracture Cliff",
+              "delta_occurrences": 0.00025,
+              "delta_evac_prob": 0.00025,
+              "delta_qamtl_hrs": 0.02266560200994647
+            },
+            {
+              "condition_id": "urinary_retention_space_adaptation",
+              "title": "Urinary Retention (space adaptation) Cliff",
+              "delta_occurrences": 0.36,
+              "delta_evac_prob": 0.0002,
+              "delta_qamtl_hrs": 1.3052581983354976
+            }
+          ],
+          "top_increased_resources": [
+            {
+              "resource_id": "prilosec_20mg",
+              "canonical_name": "Prilosec 20mg",
+              "baseline_mean_qty": 0.3475799492765854,
+              "new_mean_qty": 2.170494613843504,
+              "delta_mean_qty": 1.8229146645669188
+            },
+            {
+              "resource_id": "bactrim_ds_sulfamethoxazole_trimethoprim_800_mg_160_mg_tablet",
+              "canonical_name": "Bactrim DS (Sulfamethoxazole/Trimethoprim) 800 mg/160 mg tablet",
+              "baseline_mean_qty": 1.537458619336801,
+              "new_mean_qty": 3.162077775602658,
+              "delta_mean_qty": 1.6246191562658572
+            },
+            {
+              "resource_id": "motrin_ibuprofen_400mg",
+              "canonical_name": "Motrin (Ibuprofen) 400mg",
+              "baseline_mean_qty": 10.215581681051898,
+              "new_mean_qty": 11.543512682051285,
+              "delta_mean_qty": 1.3279310009993868
+            },
+            {
+              "resource_id": "tylenol_acetaminophen_325_mg",
+              "canonical_name": "Tylenol (Acetaminophen) 325 mg",
+              "baseline_mean_qty": 5.22214088971296,
+              "new_mean_qty": 6.219382409708185,
+              "delta_mean_qty": 0.9972415199952254
+            },
+            {
+              "resource_id": "bzk_wipes",
+              "canonical_name": "BZK wipes",
+              "baseline_mean_qty": 4.909484114102038,
+              "new_mean_qty": 5.7168494984652085,
+              "delta_mean_qty": 0.8073653843631705
+            },
+            {
+              "resource_id": "dextromethorphan_robitussin_15mg_capsule",
+              "canonical_name": "Dextromethorphan (Robitussin) 15mg capsule",
+              "baseline_mean_qty": 0.9873436907465535,
+              "new_mean_qty": 1.7259123125486748,
+              "delta_mean_qty": 0.7385686218021214
+            }
+          ]
+        }
+      },
+      "impact119_selected_5_and_combined": {
+        "mission_name": "Commercial-LEO-14d-IMPACT119",
+        "dataset_mode": "impact119",
+        "n_trials": 20000,
+        "baseline": {
+          "tme_mean": 16.58915,
+          "tme_ci95": [
+            10.0,
+            23.0
+          ],
+          "chi_mean": 93.52440031248364,
+          "chi_ci95": [
+            86.29443720309733,
+            97.6948496979868
+          ],
+          "pevac": 0.00815,
+          "pevac_ci95": [
+            0.006948749999999999,
+            0.00925
+          ],
+          "plocl": 0.0004,
+          "plocl_ci95": [
+            0.0001,
+            0.0007
+          ]
+        },
+        "isolated_comorbidity_deltas": [
+          {
+            "comorbidity_id": "afib_history",
+            "name": "History of Paroxysmal Atrial Fibrillation",
+            "category": "Cardiovascular",
+            "tme_mean": 16.67205,
+            "chi_mean": 93.42057165513165,
+            "pevac": 0.01115,
+            "plocl": 0.0005,
+            "delta_tme": 0.08289999999999864,
+            "delta_chi": -0.10382865735198266,
+            "delta_pevac": 0.003000000000000001,
+            "delta_plocl": 9.999999999999999e-05,
+            "evac_multiplier": 1.3680981595092025,
+            "locl_multiplier": 1.25,
+            "top_affected_conditions": [
+              {
+                "condition_id": "atrial_fibrillation_atrial_flutter",
+                "title": "ICL10_Atrial Fibrillation/Atrial Flutter",
+                "delta_occurrences": 0.021849999999999998,
+                "delta_evac_prob": 0.0029500000000000004,
+                "delta_qamtl_hrs": 0.2327673449388639
+              },
+              {
+                "condition_id": "pregnancy_risk",
+                "title": "ICL76_Pregnancy, Risk For",
+                "delta_occurrences": -0.0003499999999999996,
+                "delta_evac_prob": -0.0004000000000000001,
+                "delta_qamtl_hrs": -0.00020223170242112884
+              },
+              {
+                "condition_id": "eye_foreign_body",
+                "title": "ICL48_Eye Foreign Body",
+                "delta_occurrences": 0.0066000000000000225,
+                "delta_evac_prob": 0.00039999999999999975,
+                "delta_qamtl_hrs": 0.0630479726783073
+              },
+              {
+                "condition_id": "rash_spaceflight_associated",
+                "title": "ICL78_Rash, Spaceflight Associated",
+                "delta_occurrences": -0.0017499999999999738,
+                "delta_evac_prob": -0.00024999999999999995,
+                "delta_qamtl_hrs": -0.0793274096138985
+              },
+              {
+                "condition_id": "abnormal_uterine_bleeding",
+                "title": "ICL2_Abnormal Uterine Bleeding",
+                "delta_occurrences": -0.0004499999999999999,
+                "delta_evac_prob": -0.00024999999999999995,
+                "delta_qamtl_hrs": -0.024459930647972302
+              },
+              {
+                "condition_id": "skin_infection_bacterial",
+                "title": "ICL87_Skin Infection - Bacterial",
+                "delta_occurrences": 0.0035499999999999976,
+                "delta_evac_prob": 0.00015000000000000001,
+                "delta_qamtl_hrs": 0.03490176400782044
+              }
+            ],
+            "top_increased_resources": []
+          },
+          {
+            "comorbidity_id": "age_60_69",
+            "name": "Age 60\u201369 Years (Mature Commercial Passenger)",
+            "category": "Demographic/Age",
+            "tme_mean": 16.6079,
+            "chi_mean": 93.50732121926198,
+            "pevac": 0.01005,
+            "plocl": 0.0005,
+            "delta_tme": 0.01875000000000071,
+            "delta_chi": -0.017079093221653352,
+            "delta_pevac": 0.0019000000000000006,
+            "delta_plocl": 9.999999999999999e-05,
+            "evac_multiplier": 1.2331288343558284,
+            "locl_multiplier": 1.25,
+            "top_affected_conditions": [
+              {
+                "condition_id": "eye_foreign_body",
+                "title": "ICL48_Eye Foreign Body",
+                "delta_occurrences": -0.0017500000000000016,
+                "delta_evac_prob": 0.0007999999999999999,
+                "delta_qamtl_hrs": 0.03757592657719466
+              },
+              {
+                "condition_id": "acute_coronary_syndrome",
+                "title": "ICL3_Acute Coronary Syndrome",
+                "delta_occurrences": 0.0006000000000000001,
+                "delta_evac_prob": 0.0006000000000000001,
+                "delta_qamtl_hrs": 0.045581369468171554
+              },
+              {
+                "condition_id": "burn_chemical_eye",
+                "title": "ICL19_Burn - Chemical Eye",
+                "delta_occurrences": 0.0007499999999999989,
+                "delta_evac_prob": 0.00034999999999999994,
+                "delta_qamtl_hrs": 0.1135604306413761
+              },
+              {
+                "condition_id": "toxic_inhalation_exposure_combustion_products",
+                "title": "ICL111_Toxic Inhalation Exposure - Combustion Products",
+                "delta_occurrences": 0.0,
+                "delta_evac_prob": -0.00015000000000000001,
+                "delta_qamtl_hrs": 0.00010343624095729767
+              },
+              {
+                "condition_id": "eye_irritation_corneal_abrasion_ulceration",
+                "title": "ICL49_Eye Irritation/Corneal Abrasion/Ulceration",
+                "delta_occurrences": 0.0011499999999999844,
+                "delta_evac_prob": -0.00010000000000000005,
+                "delta_qamtl_hrs": 0.004274389493419739
+              },
+              {
+                "condition_id": "pregnancy_risk",
+                "title": "ICL76_Pregnancy, Risk For",
+                "delta_occurrences": 4.99999999999997e-05,
+                "delta_evac_prob": -0.00010000000000000005,
+                "delta_qamtl_hrs": 2.590210876129463e-05
+              }
+            ],
+            "top_increased_resources": []
+          },
+          {
+            "comorbidity_id": "history_nephrolithiasis",
+            "name": "Prior History of Nephrolithiasis (Kidney Stones)",
+            "category": "Renal/Urologic",
+            "tme_mean": 16.63125,
+            "chi_mean": 93.47672562961591,
+            "pevac": 0.0095,
+            "plocl": 0.00015,
+            "delta_tme": 0.04210000000000136,
+            "delta_chi": -0.04767468286772214,
+            "delta_pevac": 0.0013500000000000005,
+            "delta_plocl": -0.00025,
+            "evac_multiplier": 1.1656441717791413,
+            "locl_multiplier": 0.37499999999999994,
+            "top_affected_conditions": [
+              {
+                "condition_id": "nephrolithiasis",
+                "title": "ICL71_Nephrolithiasis",
+                "delta_occurrences": 0.0036499999999999996,
+                "delta_evac_prob": 0.0007,
+                "delta_qamtl_hrs": 0.09884729571392689
+              },
+              {
+                "condition_id": "pregnancy_risk",
+                "title": "ICL76_Pregnancy, Risk For",
+                "delta_occurrences": -0.00015000000000000083,
+                "delta_evac_prob": -0.0005,
+                "delta_qamtl_hrs": -8.421323416747065e-05
+              },
+              {
+                "condition_id": "eye_foreign_body",
+                "title": "ICL48_Eye Foreign Body",
+                "delta_occurrences": 0.0,
+                "delta_evac_prob": 0.0004499999999999999,
+                "delta_qamtl_hrs": 0.025602638104629927
+              },
+              {
+                "condition_id": "burn_chemical_eye",
+                "title": "ICL19_Burn - Chemical Eye",
+                "delta_occurrences": 0.0,
+                "delta_evac_prob": 0.00034999999999999994,
+                "delta_qamtl_hrs": 0.06909647836930864
+              },
+              {
+                "condition_id": "skin_infection_bacterial",
+                "title": "ICL87_Skin Infection - Bacterial",
+                "delta_occurrences": -0.00030000000000000165,
+                "delta_evac_prob": 0.00024999999999999995,
+                "delta_qamtl_hrs": -0.03499045134561182
+              },
+              {
+                "condition_id": "bhp_depression",
+                "title": "ICL15_Bhp - Depression",
+                "delta_occurrences": 0.0,
+                "delta_evac_prob": 0.00015,
+                "delta_qamtl_hrs": 0.01954784724152627
+              }
+            ],
+            "top_increased_resources": []
+          },
+          {
+            "comorbidity_id": "elevated_cac_100_plus",
+            "name": "Moderate-High Coronary Artery Calcium (CAC >= 100)",
+            "category": "Cardiovascular",
+            "tme_mean": 16.6643,
+            "chi_mean": 93.47458744309,
+            "pevac": 0.0093,
+            "plocl": 0.0002,
+            "delta_tme": 0.07515000000000072,
+            "delta_chi": -0.04981286939363372,
+            "delta_pevac": 0.00115,
+            "delta_plocl": -0.0002,
+            "evac_multiplier": 1.1411042944785277,
+            "locl_multiplier": 0.5,
+            "top_affected_conditions": [
+              {
+                "condition_id": "eye_foreign_body",
+                "title": "ICL48_Eye Foreign Body",
+                "delta_occurrences": 0.005299999999999999,
+                "delta_evac_prob": 0.0007999999999999999,
+                "delta_qamtl_hrs": 0.06400072611838725
+              },
+              {
+                "condition_id": "acute_coronary_syndrome",
+                "title": "ICL3_Acute Coronary Syndrome",
+                "delta_occurrences": 0.00055,
+                "delta_evac_prob": 0.00055,
+                "delta_qamtl_hrs": 0.04072146847583051
+              },
+              {
+                "condition_id": "space_adaptation_epistaxis",
+                "title": "ICL93_Space Adaptation - Epistaxis",
+                "delta_occurrences": 5.000000000000143e-05,
+                "delta_evac_prob": -0.00030000000000000003,
+                "delta_qamtl_hrs": -0.001707873120843889
+              },
+              {
+                "condition_id": "pregnancy_risk",
+                "title": "ICL76_Pregnancy, Risk For",
+                "delta_occurrences": -0.0002999999999999999,
+                "delta_evac_prob": -0.00030000000000000003,
+                "delta_qamtl_hrs": -0.00016832095669234732
+              },
+              {
+                "condition_id": "gastroenteritis_acute_diarrhea",
+                "title": "ICL59_Gastroenteritis/Acute Diarrhea",
+                "delta_occurrences": 0.00244999999999998,
+                "delta_evac_prob": 0.0002,
+                "delta_qamtl_hrs": 0.027670528433084762
+              },
+              {
+                "condition_id": "abnormal_uterine_bleeding",
+                "title": "ICL2_Abnormal Uterine Bleeding",
+                "delta_occurrences": -0.0004000000000000002,
+                "delta_evac_prob": -0.00019999999999999998,
+                "delta_qamtl_hrs": -0.022174923174264023
+              }
+            ],
+            "top_increased_resources": []
+          },
+          {
+            "comorbidity_id": "obesity_vte_risk",
+            "name": "Obesity (BMI >= 30) / Elevated VTE Risk",
+            "category": "Cardiovascular",
+            "tme_mean": 16.68,
+            "chi_mean": 93.43834778836614,
+            "pevac": 0.00785,
+            "plocl": 0.00035,
+            "delta_tme": 0.09084999999999965,
+            "delta_chi": -0.0860525241174912,
+            "delta_pevac": -0.0002999999999999999,
+            "delta_plocl": -5.000000000000002e-05,
+            "evac_multiplier": 0.9631901840490797,
+            "locl_multiplier": 0.875,
+            "top_affected_conditions": [
+              {
+                "condition_id": "gastroenteritis_acute_diarrhea",
+                "title": "ICL59_Gastroenteritis/Acute Diarrhea",
+                "delta_occurrences": -0.000800000000000009,
+                "delta_evac_prob": 0.00024999999999999995,
+                "delta_qamtl_hrs": 0.01829945568457253
+              },
+              {
+                "condition_id": "pregnancy_risk",
+                "title": "ICL76_Pregnancy, Risk For",
+                "delta_occurrences": 4.99999999999997e-05,
+                "delta_evac_prob": -0.00019999999999999998,
+                "delta_qamtl_hrs": 2.4332730447505606e-05
+              },
+              {
+                "condition_id": "bhp_depression",
+                "title": "ICL15_Bhp - Depression",
+                "delta_occurrences": 0.0,
+                "delta_evac_prob": 0.00015,
+                "delta_qamtl_hrs": 0.018417329513717516
+              },
+              {
+                "condition_id": "respiratory_failure",
+                "title": "ICL80_Respiratory Failure",
+                "delta_occurrences": 0.0,
+                "delta_evac_prob": 0.00015,
+                "delta_qamtl_hrs": 0.0009581220691263891
+              },
+              {
+                "condition_id": "eye_foreign_body",
+                "title": "ICL48_Eye Foreign Body",
+                "delta_occurrences": -4.999999999999449e-05,
+                "delta_evac_prob": -0.00014999999999999996,
+                "delta_qamtl_hrs": 0.020284382314046168
+              },
+              {
+                "condition_id": "eye_irritation_corneal_abrasion_ulceration",
+                "title": "ICL49_Eye Irritation/Corneal Abrasion/Ulceration",
+                "delta_occurrences": 4.999999999999449e-05,
+                "delta_evac_prob": -0.00010000000000000005,
+                "delta_qamtl_hrs": -0.012547438838311498
+              }
+            ],
+            "top_increased_resources": []
+          }
+        ],
+        "combined_commercial_profile": {
+          "comorbidity_id": "combined",
+          "name": "Combined Commercial Profile (5 active factors)",
+          "category": "Combined",
+          "tme_mean": 16.772,
+          "chi_mean": 93.302301910363,
+          "pevac": 0.0188,
+          "plocl": 0.0012,
+          "delta_tme": 0.1828499999999984,
+          "delta_chi": -0.22209840212063625,
+          "delta_pevac": 0.010650000000000001,
+          "delta_plocl": 0.0007999999999999999,
+          "evac_multiplier": 2.306748466257669,
+          "locl_multiplier": 2.9999999999999996,
+          "top_affected_conditions": [
+            {
+              "condition_id": "acute_coronary_syndrome",
+              "title": "ICL3_Acute Coronary Syndrome",
+              "delta_occurrences": 0.005050000000000001,
+              "delta_evac_prob": 0.005050000000000001,
+              "delta_qamtl_hrs": 0.2919544096103482
+            },
+            {
+              "condition_id": "atrial_fibrillation_atrial_flutter",
+              "title": "ICL10_Atrial Fibrillation/Atrial Flutter",
+              "delta_occurrences": 0.0225,
+              "delta_evac_prob": 0.0027,
+              "delta_qamtl_hrs": 0.2368891598142076
+            },
+            {
+              "condition_id": "nephrolithiasis",
+              "title": "ICL71_Nephrolithiasis",
+              "delta_occurrences": 0.0036499999999999996,
+              "delta_evac_prob": 0.0012,
+              "delta_qamtl_hrs": 0.1114628804039558
+            },
+            {
+              "condition_id": "cerebrovascular_accident",
+              "title": "ICL23_Cerebrovascular Accident",
+              "delta_occurrences": 0.0005,
+              "delta_evac_prob": 0.0005,
+              "delta_qamtl_hrs": 0.07047474841891857
+            },
+            {
+              "condition_id": "cholelithiasis_biliary_colic_acute",
+              "title": "ICL26_Cholelithiasis/Biliary Colic, Acute",
+              "delta_occurrences": 0.00044999999999999993,
+              "delta_evac_prob": 0.0003,
+              "delta_qamtl_hrs": 0.01991857989363877
+            },
+            {
+              "condition_id": "eye_foreign_body",
+              "title": "ICL48_Eye Foreign Body",
+              "delta_occurrences": 0.0012500000000000011,
+              "delta_evac_prob": 0.0002000000000000001,
+              "delta_qamtl_hrs": 0.049709643915350155
+            }
+          ],
+          "top_increased_resources": []
+        }
+      },
+      "realistic_mixed_commercial_crew": {
+        "crew_assignments": [
+          {
+            "id": "Comm-1",
+            "sex": "male",
+            "comorbidities": []
+          },
+          {
+            "id": "Comm-2",
+            "sex": "male",
+            "comorbidities": [
+              "age_60_69",
+              "hypertension_controlled",
+              "dental_crowns_restorations"
+            ]
+          },
+          {
+            "id": "Comm-3",
+            "sex": "female",
+            "comorbidities": [
+              "age_50_59",
+              "history_nephrolithiasis",
+              "gerd_pud_history"
+            ]
+          },
+          {
+            "id": "Comm-4",
+            "sex": "female",
+            "comorbidities": [
+              "age_50_59",
+              "migraine_history",
+              "prior_abdominal_surgery",
+              "contact_lens_wearer"
+            ]
+          }
+        ],
+        "imm100": {
+          "comorbidity_id": "realistic_mixed",
+          "name": "Realistic Mixed 4-Crew Commercial LEO",
+          "category": "Mixed",
+          "tme_mean": 15.91625,
+          "chi_mean": 96.98386645237225,
+          "pevac": 0.003,
+          "plocl": 0.0007,
+          "delta_tme": 0.4731000000000005,
+          "delta_chi": -0.07825642478104555,
+          "delta_pevac": 0.0012000000000000001,
+          "delta_plocl": 0.00055,
+          "evac_multiplier": 1.6666666666666667,
+          "locl_multiplier": 4.666666666666667,
+          "top_affected_conditions": [
+            {
+              "condition_id": "nephrolithiasis",
+              "title": "Nephrolithiasis Cliff",
+              "delta_occurrences": 0.0015500000000000002,
+              "delta_evac_prob": 0.00035,
+              "delta_qamtl_hrs": 0.031479947710017386
+            },
+            {
+              "condition_id": "stroke_cerebrovascular_accident",
+              "title": "Stroke (cerebrovascular accident) Cliff",
+              "delta_occurrences": 0.00045,
+              "delta_evac_prob": 0.00030000000000000003,
+              "delta_qamtl_hrs": 0.028494911108199003
+            },
+            {
+              "condition_id": "urinary_retention_space_adaptation",
+              "title": "Urinary Retention (space adaptation) Cliff",
+              "delta_occurrences": 0.0683,
+              "delta_evac_prob": -0.00015000000000000001,
+              "delta_qamtl_hrs": 0.25674656144039554
+            },
+            {
+              "condition_id": "sepsis",
+              "title": "Sepsis Cliff",
+              "delta_occurrences": 0.0,
+              "delta_evac_prob": 0.00015000000000000001,
+              "delta_qamtl_hrs": 0.007830837659517132
+            },
+            {
+              "condition_id": "herpes_zoster_reactivation_shingles",
+              "title": "Herpes Zoster Reactivation (shingles) Cliff",
+              "delta_occurrences": -0.00015000000000000083,
+              "delta_evac_prob": 0.00015000000000000001,
+              "delta_qamtl_hrs": -0.004963897674480439
+            },
+            {
+              "condition_id": "small_bowel_obstruction",
+              "title": "Small Bowel Obstruction Cliff",
+              "delta_occurrences": 0.00015,
+              "delta_evac_prob": 0.00015,
+              "delta_qamtl_hrs": 0.004419906775752067
+            }
+          ],
+          "top_increased_resources": [
+            {
+              "resource_id": "motrin_ibuprofen_400mg",
+              "canonical_name": "Motrin (Ibuprofen) 400mg",
+              "baseline_mean_qty": 10.215581681051898,
+              "new_mean_qty": 10.490218672830858,
+              "delta_mean_qty": 0.2746369917789604
+            },
+            {
+              "resource_id": "tylenol_acetaminophen_325_mg",
+              "canonical_name": "Tylenol (Acetaminophen) 325 mg",
+              "baseline_mean_qty": 5.22214088971296,
+              "new_mean_qty": 5.44742827586957,
+              "delta_mean_qty": 0.22528738615661048
+            },
+            {
+              "resource_id": "prilosec_20mg",
+              "canonical_name": "Prilosec 20mg",
+              "baseline_mean_qty": 0.3475799492765854,
+              "new_mean_qty": 0.5474045882106652,
+              "delta_mean_qty": 0.19982463893407976
+            },
+            {
+              "resource_id": "bactrim_ds_sulfamethoxazole_trimethoprim_800_mg_160_mg_tablet",
+              "canonical_name": "Bactrim DS (Sulfamethoxazole/Trimethoprim) 800 mg/160 mg tablet",
+              "baseline_mean_qty": 1.537458619336801,
+              "new_mean_qty": 1.7341973250133913,
+              "delta_mean_qty": 0.19673870567659035
+            },
+            {
+              "resource_id": "bzk_wipes",
+              "canonical_name": "BZK wipes",
+              "baseline_mean_qty": 4.909484114102038,
+              "new_mean_qty": 5.074853645952579,
+              "delta_mean_qty": 0.1653695318505406
+            },
+            {
+              "resource_id": "urine_chemstrips",
+              "canonical_name": "Urine chemstrips",
+              "baseline_mean_qty": 0.2978250893186857,
+              "new_mean_qty": 0.39876292679516695,
+              "delta_mean_qty": 0.10093783747648127
+            }
+          ],
+          "pevac_ci95": [
+            0.0023,
+            0.0036
+          ],
+          "plocl_ci95": [
+            0.00035,
+            0.0010012500000000004
+          ]
+        },
+        "impact119": {
+          "comorbidity_id": "realistic_mixed_119",
+          "name": "Realistic Mixed 4-Crew Commercial LEO (IMPACT-119)",
+          "category": "Mixed",
+          "tme_mean": 17.1206,
+          "chi_mean": 93.43127900633603,
+          "pevac": 0.01165,
+          "plocl": 0.0007,
+          "delta_tme": 0.5314499999999995,
+          "delta_chi": -0.0931213061476086,
+          "delta_pevac": 0.0035000000000000014,
+          "delta_plocl": 0.0003,
+          "evac_multiplier": 1.4294478527607364,
+          "locl_multiplier": 1.75,
+          "top_affected_conditions": [
+            {
+              "condition_id": "eye_foreign_body",
+              "title": "ICL48_Eye Foreign Body",
+              "delta_occurrences": -0.0033999999999999864,
+              "delta_evac_prob": 0.0011000000000000003,
+              "delta_qamtl_hrs": 0.020284177979492668
+            },
+            {
+              "condition_id": "acute_coronary_syndrome",
+              "title": "ICL3_Acute Coronary Syndrome",
+              "delta_occurrences": 0.00095,
+              "delta_evac_prob": 0.00095,
+              "delta_qamtl_hrs": 0.047706519905230595
+            },
+            {
+              "condition_id": "nephrolithiasis",
+              "title": "ICL71_Nephrolithiasis",
+              "delta_occurrences": 0.0012000000000000001,
+              "delta_evac_prob": 0.00045000000000000004,
+              "delta_qamtl_hrs": 0.030075723305056666
+            },
+            {
+              "condition_id": "gastroenteritis_acute_diarrhea",
+              "title": "ICL59_Gastroenteritis/Acute Diarrhea",
+              "delta_occurrences": 0.00014999999999998348,
+              "delta_evac_prob": 0.00024999999999999995,
+              "delta_qamtl_hrs": 0.025131855243278045
+            },
+            {
+              "condition_id": "cerebrovascular_accident",
+              "title": "ICL23_Cerebrovascular Accident",
+              "delta_occurrences": 0.0002,
+              "delta_evac_prob": 0.0002,
+              "delta_qamtl_hrs": 0.01832166529067812
+            },
+            {
+              "condition_id": "abnormal_uterine_bleeding",
+              "title": "ICL2_Abnormal Uterine Bleeding",
+              "delta_occurrences": 0.00014999999999999996,
+              "delta_evac_prob": -0.00015,
+              "delta_qamtl_hrs": -0.010094467887286032
+            }
+          ],
+          "top_increased_resources": [],
+          "pevac_ci95": [
+            0.01054625,
+            0.013105000000000002
+          ],
+          "plocl_ci95": [
+            0.00035,
+            0.0011
+          ]
+        }
+      }
+    }
+  }
+}

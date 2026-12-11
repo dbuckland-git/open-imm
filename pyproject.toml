@@ -1,0 +1,10 @@
+[project]
+name = "open-imm"
+version = "0.1.0"
+description = "Open-access reverse-engineered NASA Integrated Medical Model (IMM v4.1 & IMPACT-119) for commercial spaceflight."
+requires-python = ">=3.12"
+license = { file = "LICENSE" }
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

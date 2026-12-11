@@ -1,0 +1,5528 @@
+{
+  "metadata": {
+    "raw_string_count": 235,
+    "canonical_resource_count": 199,
+    "therapeutic_classes": {
+      "iv_catheter": {
+        "description": "Peripheral IV Catheters (equal treatment capability across gauges per C2-20200224-391)",
+        "members": [
+          "iv catheter (14g)",
+          "iv catheter (18g)",
+          "iv catheter (20g)",
+          "iv catheter (22g)",
+          "iv catheter (18g, 20g, or 22g)"
+        ]
+      },
+      "oral_analgesic_mild_mod": {
+        "description": "Mild/moderate oral analgesics & antipyretics (Assumption #22: acetaminophen <-> ibuprofen)",
+        "members": [
+          "tylenol (acetaminophen) 325 mg",
+          "motrin (ibuprofen) 400mg"
+        ]
+      },
+      "opioid_analgesic": {
+        "description": "Moderate/severe pain analgesics (Orion Appendix E & IMM equivalence)",
+        "members": [
+          "vicodin hp (hydrocodone/ acetaminophen hp) 10 mg/660 mg",
+          "dilaudid (hydromorphone) 2mg/ml, 1ml syringe",
+          "toradol (ketorolac) 30mg/ml, 2ml single dose vial"
+        ]
+      },
+      "antiemetic": {
+        "description": "Antiemetics for nausea/vomiting",
+        "members": [
+          "zofran (ondansetron) 8 mg tablet",
+          "phenergan (promethazine tablet) 25 mg",
+          "promethazine injectable (phenergan) 50mg/ml single dose vial",
+          "promethazine (phenergan) 25mg/ml 1 ml injectable"
+        ]
+      },
+      "broad_spectrum_oral_abx": {
+        "description": "Broad-spectrum oral antibiotics (Orion Appendix E clinician translations)",
+        "members": [
+          "bactrim ds (sulfamethoxazole/trimethoprim) 800 mg/160 mg tablet",
+          "levaquin (levofloxacin) 500mg",
+          "augmentin (amoxicillin/clavulanate) 875mg/125mg",
+          "amoxicillin 500 mg capsule",
+          "cleocin (clindamycin) 300mg",
+          "zithromax (azithromycin) 250 mg"
+        ]
+      },
+      "parenteral_broad_abx": {
+        "description": "Parenteral broad-spectrum antibiotics",
+        "members": [
+          "ertapenem 1gm",
+          "rocephin (ceftriaxone) 1 gm"
+        ]
+      },
+      "sleep_aid": {
+        "description": "Short-acting hypnotics / sleep aids",
+        "members": [
+          "ambien 10mg tablet",
+          "sonata (zaleplon) 10 mg",
+          "melatonin 3 mg"
+        ]
+      },
+      "urinary_catheter": {
+        "description": "Straight/short intermittent urinary catheters",
+        "members": [
+          "urine catheter straight",
+          "urine catheter short"
+        ]
+      },
+      "ophthalmic_antibiotic": {
+        "description": "Ophthalmic topical anti-infectives",
+        "members": [
+          "moxifloxacin (avelox) 0.5%, 3ml bottle",
+          "erythromycin ointment 0.5%, 3.5 gm tube",
+          "tobramycin and dexamethasone 0.3%; 0.1%, 10ml bottle"
+        ]
+      },
+      "ophthalmic_anesthetic": {
+        "description": "Topical ophthalmic anesthetic",
+        "members": [
+          "proparacaine eye drops 0.5%, 15ml bottle",
+          "tetracaine 0.5% 15ml bottle"
+        ]
+      },
+      "sterile_topical_prep": {
+        "description": "Antiseptic skin prep wipes/swabs",
+        "members": [
+          "bzk wipes",
+          "iodine swab stick",
+          "alcohol wipes"
+        ]
+      }
+    },
+    "qty_discrepancies": [
+      {
+        "resource_id": "afrin_oxymetazoline_0_05_15ml_bottle",
+        "canonical_name": "Afrin (Oxymetazoline) 0.05% 15mL bottle",
+        "observed_iss_qtys": {
+          "10.0": 2,
+          "12.0": 1
+        },
+        "resolved_iss_qty": 10.0
+      },
+      {
+        "resource_id": "bacitracin_500_units_gm_28_gm_tube",
+        "canonical_name": "Bacitracin 500 units/gm. 28 gm tube",
+        "observed_iss_qtys": {
+          "1.0": 3,
+          "34.0": 2
+        },
+        "resolved_iss_qty": 1.0
+      },
+      {
+        "resource_id": "bandaid_strip",
+        "canonical_name": "Bandaid strip",
+        "observed_iss_qtys": {
+          "20.0": 4,
+          "10.0": 1
+        },
+        "resolved_iss_qty": 20.0
+      },
+      {
+        "resource_id": "dermabond_applicator_0_5ml",
+        "canonical_name": "Dermabond applicator 0.5mL",
+        "observed_iss_qtys": {
+          "4.0": 1,
+          "2.0": 1
+        },
+        "resolved_iss_qty": 4.0
+      },
+      {
+        "resource_id": "endotracheal_tube_7_0_8_0",
+        "canonical_name": "Endotracheal Tube 7.0/8.0",
+        "observed_iss_qtys": {
+          "4.0": 10,
+          "1.0": 1
+        },
+        "resolved_iss_qty": 4.0
+      },
+      {
+        "resource_id": "ketamine_50_mg_ml_10_ml_multi_dose_vial",
+        "canonical_name": "Ketamine 50 mg/mL, 10 mL multi dose vial",
+        "observed_iss_qtys": {
+          "6.0": 10,
+          "2.0": 1
+        },
+        "resolved_iss_qty": 6.0
+      },
+      {
+        "resource_id": "levaquin_levofloxacin_500mg",
+        "canonical_name": "Levaquin (levofloxacin) 500mg",
+        "observed_iss_qtys": {
+          "50.0": 2,
+          "30.0": 1
+        },
+        "resolved_iss_qty": 50.0
+      },
+      {
+        "resource_id": "motrin_ibuprofen_400mg",
+        "canonical_name": "Motrin (Ibuprofen) 400mg",
+        "observed_iss_qtys": {
+          "500.0": 16,
+          "400.0": 14
+        },
+        "resolved_iss_qty": 500.0
+      },
+      {
+        "resource_id": "sudafed_12_hour_pseudoephedrine_120_mg",
+        "canonical_name": "Sudafed 12 Hour (Pseudoephedrine) 120 mg",
+        "observed_iss_qtys": {
+          "100.0": 1,
+          "125.0": 2
+        },
+        "resolved_iss_qty": 125.0
+      },
+      {
+        "resource_id": "tylenol_acetaminophen_325_mg",
+        "canonical_name": "Tylenol (Acetaminophen) 325 mg",
+        "observed_iss_qtys": {
+          "150.0": 21,
+          "250.0": 11
+        },
+        "resolved_iss_qty": 150.0
+      }
+    ],
+    "consumable_discrepancies": [
+      {
+        "resource_id": "endotracheal_tube_7_0_8_0",
+        "canonical_name": "Endotracheal Tube 7.0/8.0",
+        "observed_consumable": {
+          "True": 10,
+          "False": 1
+        },
+        "resolved_consumable": true
+      },
+      {
+        "resource_id": "medical_tape",
+        "canonical_name": "Medical Tape",
+        "observed_consumable": {
+          "True": 36,
+          "False": 1
+        },
+        "resolved_consumable": true
+      }
+    ],
+    "category_counts": {
+      "medication_oral": 35,
+      "consumable_supply": 53,
+      "medication_injectable": 17,
+      "diagnostic_device": 20,
+      "medication_topical_ophthalmic": 15,
+      "medication_inhaled": 1,
+      "airway_trauma_hardware": 40,
+      "dental_hardware": 11,
+      "iv_fluid_supply": 7
+    },
+    "linked_to_2023_iss_formulary_count": 73,
+    "mass_volume_calibration": {
+      "note": "Unit mass (g) and volume (cm3) are editable flight-packaged estimates leaving ~10-25% tray/bag/foam containment allowance under NASA Orion gross kit limits.",
+      "orion_s406_20lb_13721cc": {
+        "net_contents_mass_g": 7992.9,
+        "net_contents_mass_lb": 17.62,
+        "net_contents_volume_cm3": 12186.2,
+        "item_count": 107,
+        "nasa_gross_mass_g": 9071.8,
+        "nasa_gross_vol_cm3": 13721.0
+      },
+      "orion_s417_46_63lb_29755cc": {
+        "net_contents_mass_g": 5759.4,
+        "net_contents_mass_lb": 12.7,
+        "net_contents_volume_cm3": 9708.0,
+        "item_count": 106,
+        "nasa_gross_mass_g": 21151.0,
+        "nasa_gross_vol_cm3": 29755.0
+      },
+      "iss_2020_full_baseline": {
+        "net_contents_mass_g": 50388.4,
+        "net_contents_mass_lb": 111.09,
+        "net_contents_volume_cm3": 95067.3,
+        "item_count": 199
+      }
+    }
+  },
+  "resources": {
+    "abilify_aripiprazole_5_mg": {
+      "resource_id": "abilify_aripiprazole_5_mg",
+      "canonical_name": "Abilify (Aripiprazole) 5 mg",
+      "norm_key": "abilify (aripiprazole) 5 mg",
+      "raw_aliases": [
+        "Abilify (Aripiprazole) 5 mg"
+      ],
+      "consumable": true,
+      "iss_qty_available": 30.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "medication_oral",
+      "unit_mass_g": 0.9,
+      "unit_volume_cm3": 1.4,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": true,
+        "pack": "Oral Pack",
+        "drug_class": "Behavioral Health",
+        "medication_name_2023": "Aripiprazole (Abilify) 5 mg Tablet",
+        "shelf_life_min_months": 24,
+        "shelf_life_max_months": 48,
+        "status_vs_imm2020": "matched",
+        "updated_note": ""
+      }
+    },
+    "absorbable_suture_3_0": {
+      "resource_id": "absorbable_suture_3_0",
+      "canonical_name": "Absorbable Suture 3.0",
+      "norm_key": "absorbable suture 3.0",
+      "raw_aliases": [
+        "Absorbable Suture 3.0"
+      ],
+      "consumable": true,
+      "iss_qty_available": 2.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "consumable_supply",
+      "unit_mass_g": 5.5,
+      "unit_volume_cm3": 14.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "ace_bandage_2_inches": {
+      "resource_id": "ace_bandage_2_inches",
+      "canonical_name": "Ace bandage 2 inches",
+      "norm_key": "ace bandage 2 inches",
+      "raw_aliases": [
+        "Ace bandage 2 inches"
+      ],
+      "consumable": false,
+      "iss_qty_available": 1.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "consumable_supply",
+      "unit_mass_g": 34.0,
+      "unit_volume_cm3": 75.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "ace_bandage_3_inches": {
+      "resource_id": "ace_bandage_3_inches",
+      "canonical_name": "Ace bandage 3 inches",
+      "norm_key": "ace bandage 3 inches",
+      "raw_aliases": [
+        "Ace bandage 3 inches"
+      ],
+      "consumable": false,
+      "iss_qty_available": 1.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "consumable_supply",
+      "unit_mass_g": 46.0,
+      "unit_volume_cm3": 105.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "ace_bandage_4_inches": {
+      "resource_id": "ace_bandage_4_inches",
+      "canonical_name": "Ace bandage 4 inches",
+      "norm_key": "ace bandage 4 inches",
+      "raw_aliases": [
+        "Ace bandage 4 inches"
+      ],
+      "consumable": false,
+      "iss_qty_available": 1.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "consumable_supply",
+      "unit_mass_g": 60.0,
+      "unit_volume_cm3": 135.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "adrenaline_epinephrine_1_10000_10ml": {
+      "resource_id": "adrenaline_epinephrine_1_10000_10ml",
+      "canonical_name": "Adrenaline (Epinephrine 1:10000) 10mL",
+      "norm_key": "adrenaline (epinephrine 1:10000) 10ml",
+      "raw_aliases": [
+        "Adrenaline (Epinephrine\n1:10000) 10mL"
+      ],
+      "consumable": true,
+      "iss_qty_available": 4.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "medication_injectable",
+      "unit_mass_g": 15.0,
+      "unit_volume_cm3": 24.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": true,
+        "pack": "Emergency Pack",
+        "drug_class": "ALS",
+        "medication_name_2023": "Epinephrine 0.1 mg/mL, 10 mL Syringe",
+        "shelf_life_min_months": 12,
+        "shelf_life_max_months": 24,
+        "status_vs_imm2020": "matched",
+        "updated_note": "24m max expiry critical for lunar base reserves"
+      }
+    },
+    "aed": {
+      "resource_id": "aed",
+      "canonical_name": "AED",
+      "norm_key": "aed",
+      "raw_aliases": [
+        "AED"
+      ],
+      "consumable": false,
+      "iss_qty_available": 1.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "diagnostic_device",
+      "unit_mass_g": 1450.0,
+      "unit_volume_cm3": 2400.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "afrin_oxymetazoline_0_05_15ml_bottle": {
+      "resource_id": "afrin_oxymetazoline_0_05_15ml_bottle",
+      "canonical_name": "Afrin (Oxymetazoline) 0.05% 15mL bottle",
+      "norm_key": "afrin (oxymetazoline) 0.05% 15ml bottle",
+      "raw_aliases": [
+        "Afrin (Oxymetazoline) 0.05%\n15mL bottle"
+      ],
+      "consumable": true,
+      "iss_qty_available": 10.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "medication_topical_ophthalmic",
+      "unit_mass_g": 22.0,
+      "unit_volume_cm3": 32.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": true,
+        "pack": "Convenience Pack",
+        "drug_class": "Decongestant",
+        "medication_name_2023": "Oxymetazoline (Afrin) 0.05%, 15 mL Bottle",
+        "shelf_life_min_months": 30,
+        "shelf_life_max_months": 36,
+        "status_vs_imm2020": "matched",
+        "updated_note": ""
+      }
+    },
+    "air_filter": {
+      "resource_id": "air_filter",
+      "canonical_name": "Air Filter",
+      "norm_key": "air filter",
+      "raw_aliases": [
+        "Air Filter"
+      ],
+      "consumable": true,
+      "iss_qty_available": 3.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "consumable_supply",
+      "unit_mass_g": 22.0,
+      "unit_volume_cm3": 56.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "albuterol_inhaler_proventil_90_mcg_6_7_gm": {
+      "resource_id": "albuterol_inhaler_proventil_90_mcg_6_7_gm",
+      "canonical_name": "Albuterol inhaler (Proventil) 90 mcg, 6.7 gm",
+      "norm_key": "albuterol inhaler (proventil) 90 mcg, 6.7 gm",
+      "raw_aliases": [
+        "Albuterol inhaler (Proventil) 90\nmcg, 6.7 gm"
+      ],
+      "consumable": true,
+      "iss_qty_available": 3.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "medication_inhaled",
+      "unit_mass_g": 34.0,
+      "unit_volume_cm3": 58.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": true,
+        "pack": "Topical & Injectable Pack",
+        "drug_class": "Breathing",
+        "medication_name_2023": "Albuterol (Proventil HFA) 90 mcg, 6.7 g Inhaler",
+        "shelf_life_min_months": 24,
+        "shelf_life_max_months": 36,
+        "status_vs_imm2020": "matched",
+        "updated_note": ""
+      }
+    },
+    "ambu_bag_and_mask": {
+      "resource_id": "ambu_bag_and_mask",
+      "canonical_name": "Ambu bag and mask",
+      "norm_key": "ambu bag and mask",
+      "raw_aliases": [
+        "Ambu bag and mask"
+      ],
+      "consumable": false,
+      "iss_qty_available": 1.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "airway_trauma_hardware",
+      "unit_mass_g": 310.0,
+      "unit_volume_cm3": 780.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "amoxicillin_500_mg_capsule": {
+      "resource_id": "amoxicillin_500_mg_capsule",
+      "canonical_name": "Amoxicillin 500 mg capsule",
+      "norm_key": "amoxicillin 500 mg capsule",
+      "raw_aliases": [
+        "Amoxicillin 500 mg capsule"
+      ],
+      "consumable": true,
+      "iss_qty_available": 100.0,
+      "therapeutic_class": "broad_spectrum_oral_abx",
+      "alternative_resource_ids": [
+        "bactrim_ds_sulfamethoxazole_trimethoprim_800_mg_160_mg_tablet",
+        "levaquin_levofloxacin_500mg",
+        "cleocin_clindamycin_300mg",
+        "zithromax_azithromycin_250_mg"
+      ],
+      "category": "medication_oral",
+      "unit_mass_g": 1.5,
+      "unit_volume_cm3": 2.1,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": true,
+        "pack": "Oral Pack",
+        "drug_class": "Antibiotic",
+        "medication_name_2023": "Amoxicillin (Amoxil) 500 mg Capsule",
+        "shelf_life_min_months": 24,
+        "shelf_life_max_months": 48,
+        "status_vs_imm2020": "matched",
+        "updated_note": ""
+      }
+    },
+    "aspirin_325mg_tab": {
+      "resource_id": "aspirin_325mg_tab",
+      "canonical_name": "Aspirin 325mg tab",
+      "norm_key": "aspirin 325mg tab",
+      "raw_aliases": [
+        "Aspirin 325mg tab",
+        "Aspirin 325mg tab."
+      ],
+      "consumable": true,
+      "iss_qty_available": 60.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "medication_oral",
+      "unit_mass_g": 0.9,
+      "unit_volume_cm3": 1.4,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": true,
+        "pack": "Convenience Pack",
+        "drug_class": "Pain Reliever",
+        "medication_name_2023": "Aspirin 325 mg Tablet",
+        "shelf_life_min_months": 24,
+        "shelf_life_max_months": 60,
+        "status_vs_imm2020": "matched",
+        "updated_note": ""
+      }
+    },
+    "ativan_lorazepam_1_mg_tablet": {
+      "resource_id": "ativan_lorazepam_1_mg_tablet",
+      "canonical_name": "Ativan (Lorazepam) 1 mg tablet",
+      "norm_key": "ativan (lorazepam) 1 mg tablet",
+      "raw_aliases": [
+        "Ativan (Lorazepam) 1 mg tablet"
+      ],
+      "consumable": true,
+      "iss_qty_available": 30.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "medication_oral",
+      "unit_mass_g": 0.9,
+      "unit_volume_cm3": 1.4,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": true,
+        "pack": "Oral Pack",
+        "drug_class": "Behavioral Health",
+        "medication_name_2023": "Lorazepam (Ativan) 1 mg Tablet",
+        "shelf_life_min_months": 20,
+        "shelf_life_max_months": 24,
+        "status_vs_imm2020": "matched",
+        "updated_note": "24m max expiry across US/EU/NZ/AU"
+      }
+    },
+    "bacitracin_500_units_gm_28_gm_tube": {
+      "resource_id": "bacitracin_500_units_gm_28_gm_tube",
+      "canonical_name": "Bacitracin 500 units/gm. 28 gm tube",
+      "norm_key": "bacitracin 500 units/gm. 28 gm tube",
+      "raw_aliases": [
+        "Bacitracin 500 units/gm. 28 gm\ntube",
+        "Bacitracin 500 units/gm. 28 gm tube"
+      ],
+      "consumable": true,
+      "iss_qty_available": 1.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "medication_topical_ophthalmic",
+      "unit_mass_g": 38.0,
+      "unit_volume_cm3": 52.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": true,
+        "pack": "Convenience Pack",
+        "drug_class": "Antibiotic",
+        "medication_name_2023": "Bacitracin 500 u/gm, 0.9 gm unit dose pack",
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "form_updated",
+        "updated_note": "2023 convenience pack uses 0.9g unit-dose packets (28g tube is in Topical Pack)"
+      }
+    },
+    "bactrim_ds_sulfamethoxazole_trimethoprim_800_mg_160_mg_tablet": {
+      "resource_id": "bactrim_ds_sulfamethoxazole_trimethoprim_800_mg_160_mg_tablet",
+      "canonical_name": "Bactrim DS (Sulfamethoxazole/Trimethoprim) 800 mg/160 mg tablet",
+      "norm_key": "bactrim ds (sulfamethoxazole/trimethoprim) 800 mg/160 mg tablet",
+      "raw_aliases": [
+        "Bactrim DS\n(Sulfamethoxazole/Trimethoprim)\n800 mg/160 mg tablet",
+        "Bactrim DS \n(Sulfamethoxazole/Trimethoprim) 800 mg/160 mg tablet"
+      ],
+      "consumable": true,
+      "iss_qty_available": 40.0,
+      "therapeutic_class": "broad_spectrum_oral_abx",
+      "alternative_resource_ids": [
+        "levaquin_levofloxacin_500mg",
+        "amoxicillin_500_mg_capsule",
+        "cleocin_clindamycin_300mg",
+        "zithromax_azithromycin_250_mg"
+      ],
+      "category": "medication_oral",
+      "unit_mass_g": 1.5,
+      "unit_volume_cm3": 2.1,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": true,
+        "pack": "Oral Pack",
+        "drug_class": "Antibiotic",
+        "medication_name_2023": "Sulfamethoxazole/Trimethoprim (Bactrim DS) 800/160 mg Tablet",
+        "shelf_life_min_months": 36,
+        "shelf_life_max_months": 60,
+        "status_vs_imm2020": "matched",
+        "updated_note": ""
+      }
+    },
+    "bandaid_strip": {
+      "resource_id": "bandaid_strip",
+      "canonical_name": "Bandaid strip",
+      "norm_key": "bandaid strip",
+      "raw_aliases": [
+        "Bandaid strip"
+      ],
+      "consumable": true,
+      "iss_qty_available": 20.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "consumable_supply",
+      "unit_mass_g": 2.5,
+      "unit_volume_cm3": 7.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "benadryl_25_mg_capsule": {
+      "resource_id": "benadryl_25_mg_capsule",
+      "canonical_name": "Benadryl 25 mg capsule",
+      "norm_key": "benadryl 25 mg capsule",
+      "raw_aliases": [
+        "Benadryl 25 mg capsule"
+      ],
+      "consumable": true,
+      "iss_qty_available": 60.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "medication_oral",
+      "unit_mass_g": 0.9,
+      "unit_volume_cm3": 1.4,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": true,
+        "pack": "Oral Pack",
+        "drug_class": "Antihistamine",
+        "medication_name_2023": "Diphenhydramine (Benadryl) 25 mg Capsule",
+        "shelf_life_min_months": 24,
+        "shelf_life_max_months": 48,
+        "status_vs_imm2020": "matched",
+        "updated_note": ""
+      }
+    },
+    "benadryl_50_mg_ml_1ml_injectable": {
+      "resource_id": "benadryl_50_mg_ml_1ml_injectable",
+      "canonical_name": "Benadryl 50 mg/mL, 1mL injectable",
+      "norm_key": "benadryl 50 mg/ml, 1ml injectable",
+      "raw_aliases": [
+        "Benadryl 50 mg/mL, 1mL injectable"
+      ],
+      "consumable": true,
+      "iss_qty_available": 6.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "medication_injectable",
+      "unit_mass_g": 15.0,
+      "unit_volume_cm3": 24.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": true,
+        "pack": "Topical & Injectable Pack",
+        "drug_class": "Antihistamine",
+        "medication_name_2023": "Diphenhydramine (Benadryl) 50 mg/mL, 1 mL Single-Dose Vial",
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "matched",
+        "updated_note": ""
+      }
+    },
+    "benzocaine_swab_stick_oral_20_0_15_ml_swab": {
+      "resource_id": "benzocaine_swab_stick_oral_20_0_15_ml_swab",
+      "canonical_name": "Benzocaine Swab Stick Oral 20%, 0.15 mL swab",
+      "norm_key": "benzocaine swab stick oral 20%, 0.15 ml swab",
+      "raw_aliases": [
+        "Benzocaine Swab Stick Oral\n20%, 0.15 mL swab"
+      ],
+      "consumable": true,
+      "iss_qty_available": 24.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "consumable_supply",
+      "unit_mass_g": 2.4,
+      "unit_volume_cm3": 4.8,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": true,
+        "pack": "Topical & Injectable Pack",
+        "drug_class": "Anesthetic Dental",
+        "medication_name_2023": "Benzocaine Swabstick 20%, 0.15 mL Swab",
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "matched",
+        "updated_note": ""
+      }
+    },
+    "benzonatate_tessalon_perles_100mg": {
+      "resource_id": "benzonatate_tessalon_perles_100mg",
+      "canonical_name": "Benzonatate (Tessalon Perles) 100mg",
+      "norm_key": "benzonatate (tessalon perles) 100mg",
+      "raw_aliases": [
+        "Benzonatate (Tessalon Perles) 100mg",
+        "Benzonatate (Tessalon Perles) 100mg \n\n"
+      ],
+      "consumable": true,
+      "iss_qty_available": 30.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "medication_oral",
+      "unit_mass_g": 0.9,
+      "unit_volume_cm3": 1.4,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": true,
+        "pack": "Oral Pack",
+        "drug_class": "Cough Relief",
+        "medication_name_2023": "Benzonatate (Tessalon Perles) 100 mg Softgel",
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "matched",
+        "updated_note": ""
+      }
+    },
+    "biohazard_trash_bag": {
+      "resource_id": "biohazard_trash_bag",
+      "canonical_name": "Biohazard Trash Bag",
+      "norm_key": "biohazard trash bag",
+      "raw_aliases": [
+        "Biohazard Trash Bag"
+      ],
+      "consumable": true,
+      "iss_qty_available": 15.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "consumable_supply",
+      "unit_mass_g": 22.0,
+      "unit_volume_cm3": 56.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "blood_oximeter": {
+      "resource_id": "blood_oximeter",
+      "canonical_name": "Blood Oximeter",
+      "norm_key": "blood oximeter",
+      "raw_aliases": [
+        "Blood Oximeter"
+      ],
+      "consumable": false,
+      "iss_qty_available": 1.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "diagnostic_device",
+      "unit_mass_g": 68.0,
+      "unit_volume_cm3": 105.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "blood_pressure_cuff_regular_large": {
+      "resource_id": "blood_pressure_cuff_regular_large",
+      "canonical_name": "Blood Pressure Cuff (regular, large)",
+      "norm_key": "blood pressure cuff (regular, large)",
+      "raw_aliases": [
+        "Blood Pressure Cuff (regular, large)"
+      ],
+      "consumable": false,
+      "iss_qty_available": 2.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "diagnostic_device",
+      "unit_mass_g": 145.0,
+      "unit_volume_cm3": 220.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "blood_pressure_monitor": {
+      "resource_id": "blood_pressure_monitor",
+      "canonical_name": "Blood Pressure Monitor",
+      "norm_key": "blood pressure monitor",
+      "raw_aliases": [
+        "Blood Pressure Monitor"
+      ],
+      "consumable": false,
+      "iss_qty_available": 1.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "diagnostic_device",
+      "unit_mass_g": 280.0,
+      "unit_volume_cm3": 410.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "burn_bandage": {
+      "resource_id": "burn_bandage",
+      "canonical_name": "Burn Bandage",
+      "norm_key": "burn bandage",
+      "raw_aliases": [
+        "Burn Bandage"
+      ],
+      "consumable": true,
+      "iss_qty_available": 10.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "consumable_supply",
+      "unit_mass_g": 2.5,
+      "unit_volume_cm3": 7.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "bzk_wipes": {
+      "resource_id": "bzk_wipes",
+      "canonical_name": "BZK wipes",
+      "norm_key": "bzk wipes",
+      "raw_aliases": [
+        "BZK wipes"
+      ],
+      "consumable": true,
+      "iss_qty_available": 60.0,
+      "therapeutic_class": "sterile_topical_prep",
+      "alternative_resource_ids": [
+        "iodine_swab_stick"
+      ],
+      "category": "consumable_supply",
+      "unit_mass_g": 1.8,
+      "unit_volume_cm3": 4.2,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "camera": {
+      "resource_id": "camera",
+      "canonical_name": "Camera",
+      "norm_key": "camera",
+      "raw_aliases": [
+        "Camera"
+      ],
+      "consumable": false,
+      "iss_qty_available": 1.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "diagnostic_device",
+      "unit_mass_g": 290.0,
+      "unit_volume_cm3": 420.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "ciprofloxacin_and_dexamethasone_ciprodex_3_7_7_5_ml_bottle": {
+      "resource_id": "ciprofloxacin_and_dexamethasone_ciprodex_3_7_7_5_ml_bottle",
+      "canonical_name": "Ciprofloxacin and Dexamethasone (Ciprodex) 3%,7%, 7.5 mL bottle",
+      "norm_key": "ciprofloxacin and dexamethasone (ciprodex) 3%,7%, 7.5 ml bottle",
+      "raw_aliases": [
+        "Ciprofloxacin and Dexamethasone\n(Ciprodex) 3%,7%, 7.5 mL bottle"
+      ],
+      "consumable": true,
+      "iss_qty_available": 2.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "medication_topical_ophthalmic",
+      "unit_mass_g": 14.0,
+      "unit_volume_cm3": 22.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": true,
+        "pack": "Topical & Injectable Pack",
+        "drug_class": "Antibiotic",
+        "medication_name_2023": "Ciprofloxacin/Dexamethasone (Ciprodex) 0.3%/0.1%, 7.5 mL Bottle",
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "matched",
+        "updated_note": ""
+      }
+    },
+    "clear_bandage": {
+      "resource_id": "clear_bandage",
+      "canonical_name": "Clear Bandage",
+      "norm_key": "clear bandage",
+      "raw_aliases": [
+        "Clear Bandage"
+      ],
+      "consumable": true,
+      "iss_qty_available": 9.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "consumable_supply",
+      "unit_mass_g": 2.5,
+      "unit_volume_cm3": 7.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "cleocin_clindamycin_300mg": {
+      "resource_id": "cleocin_clindamycin_300mg",
+      "canonical_name": "Cleocin (Clindamycin) 300mg",
+      "norm_key": "cleocin (clindamycin) 300mg",
+      "raw_aliases": [
+        "Cleocin (Clindamycin) 300mg"
+      ],
+      "consumable": true,
+      "iss_qty_available": 60.0,
+      "therapeutic_class": "broad_spectrum_oral_abx",
+      "alternative_resource_ids": [
+        "bactrim_ds_sulfamethoxazole_trimethoprim_800_mg_160_mg_tablet",
+        "levaquin_levofloxacin_500mg",
+        "amoxicillin_500_mg_capsule",
+        "zithromax_azithromycin_250_mg"
+      ],
+      "category": "medication_oral",
+      "unit_mass_g": 0.9,
+      "unit_volume_cm3": 1.4,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": true,
+        "pack": "Oral Pack",
+        "drug_class": "Antibiotic",
+        "medication_name_2023": "Clindamycin (Cleocin) 300 mg Capsule",
+        "shelf_life_min_months": 36,
+        "shelf_life_max_months": 60,
+        "status_vs_imm2020": "matched",
+        "updated_note": ""
+      }
+    },
+    "cmrs": {
+      "resource_id": "cmrs",
+      "canonical_name": "CMRS",
+      "norm_key": "cmrs",
+      "raw_aliases": [
+        "CMRS"
+      ],
+      "consumable": false,
+      "iss_qty_available": 1.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "airway_trauma_hardware",
+      "unit_mass_g": 2100.0,
+      "unit_volume_cm3": 3500.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "cotton_balls": {
+      "resource_id": "cotton_balls",
+      "canonical_name": "Cotton balls",
+      "norm_key": "cotton balls",
+      "raw_aliases": [
+        "Cotton balls"
+      ],
+      "consumable": true,
+      "iss_qty_available": 40.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "consumable_supply",
+      "unit_mass_g": 1.8,
+      "unit_volume_cm3": 4.2,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "cotton_pellet": {
+      "resource_id": "cotton_pellet",
+      "canonical_name": "Cotton pellet",
+      "norm_key": "cotton pellet",
+      "raw_aliases": [
+        "Cotton pellet"
+      ],
+      "consumable": true,
+      "iss_qty_available": 6.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "consumable_supply",
+      "unit_mass_g": 1.8,
+      "unit_volume_cm3": 4.2,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "cotton_swabs": {
+      "resource_id": "cotton_swabs",
+      "canonical_name": "Cotton swabs",
+      "norm_key": "cotton swabs",
+      "raw_aliases": [
+        "Cotton swabs"
+      ],
+      "consumable": true,
+      "iss_qty_available": 6.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "consumable_supply",
+      "unit_mass_g": 2.4,
+      "unit_volume_cm3": 4.8,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "cyclopentolate_1_15ml_bottle": {
+      "resource_id": "cyclopentolate_1_15ml_bottle",
+      "canonical_name": "Cyclopentolate 1% 15mL bottle",
+      "norm_key": "cyclopentolate 1% 15ml bottle",
+      "raw_aliases": [
+        "Cyclopentolate 1% 15mL bottle"
+      ],
+      "consumable": true,
+      "iss_qty_available": 1.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "medication_topical_ophthalmic",
+      "unit_mass_g": 22.0,
+      "unit_volume_cm3": 32.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": true,
+        "pack": "Topical & Injectable Pack",
+        "drug_class": "Eye",
+        "medication_name_2023": "Cyclopentolate (Cyclogyl) 1%, 15 mL Bottle",
+        "shelf_life_min_months": 15,
+        "shelf_life_max_months": 30,
+        "status_vs_imm2020": "matched",
+        "updated_note": ""
+      }
+    },
+    "dcs_examination_scorecard": {
+      "resource_id": "dcs_examination_scorecard",
+      "canonical_name": "DCS Examination Scorecard",
+      "norm_key": "dcs examination scorecard",
+      "raw_aliases": [
+        "DCS Examination Scorecard"
+      ],
+      "consumable": false,
+      "iss_qty_available": 1.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "diagnostic_device",
+      "unit_mass_g": 8.0,
+      "unit_volume_cm3": 12.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "dental_adhesive_76_grams": {
+      "resource_id": "dental_adhesive_76_grams",
+      "canonical_name": "Dental Adhesive (76 grams)",
+      "norm_key": "dental adhesive (76 grams)",
+      "raw_aliases": [
+        "Dental Adhesive (76 grams)"
+      ],
+      "consumable": true,
+      "iss_qty_available": 1.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "dental_hardware",
+      "unit_mass_g": 105.0,
+      "unit_volume_cm3": 125.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "dental_adhesive_tip": {
+      "resource_id": "dental_adhesive_tip",
+      "canonical_name": "Dental Adhesive Tip",
+      "norm_key": "dental adhesive tip",
+      "raw_aliases": [
+        "Dental Adhesive Tip"
+      ],
+      "consumable": true,
+      "iss_qty_available": 1.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "dental_hardware",
+      "unit_mass_g": 3.0,
+      "unit_volume_cm3": 5.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "dental_carver_file_g": {
+      "resource_id": "dental_carver_file_g",
+      "canonical_name": "Dental carver file (G)",
+      "norm_key": "dental carver file (g)",
+      "raw_aliases": [
+        "Dental carver file (G)"
+      ],
+      "consumable": false,
+      "iss_qty_available": 1.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "dental_hardware",
+      "unit_mass_g": 26.0,
+      "unit_volume_cm3": 30.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "dental_elevator_301_i": {
+      "resource_id": "dental_elevator_301_i",
+      "canonical_name": "Dental elevator - 301 (I)",
+      "norm_key": "dental elevator - 301 (i)",
+      "raw_aliases": [
+        "Dental elevator - 301 (I)"
+      ],
+      "consumable": false,
+      "iss_qty_available": 1.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "dental_hardware",
+      "unit_mass_g": 38.0,
+      "unit_volume_cm3": 44.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "dental_elevator_34s_j": {
+      "resource_id": "dental_elevator_34s_j",
+      "canonical_name": "Dental elevator - 34S (J)",
+      "norm_key": "dental elevator - 34s (j)",
+      "raw_aliases": [
+        "Dental elevator - 34S (J)"
+      ],
+      "consumable": false,
+      "iss_qty_available": 1.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "dental_hardware",
+      "unit_mass_g": 40.0,
+      "unit_volume_cm3": 46.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "dental_eugenol_anesthetic_1ml_oral_syringe": {
+      "resource_id": "dental_eugenol_anesthetic_1ml_oral_syringe",
+      "canonical_name": "Dental eugenol anesthetic 1mL oral syringe",
+      "norm_key": "dental eugenol anesthetic 1ml oral syringe",
+      "raw_aliases": [
+        "Dental eugenol anesthetic 1mL oral syringe"
+      ],
+      "consumable": true,
+      "iss_qty_available": 2.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "medication_topical_ophthalmic",
+      "unit_mass_g": 9.0,
+      "unit_volume_cm3": 14.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": true,
+        "pack": "Topical & Injectable Pack",
+        "drug_class": "Dental",
+        "medication_name_2023": "Eugenol 1 mL Oral Syringe",
+        "shelf_life_min_months": 36,
+        "shelf_life_max_months": 36,
+        "status_vs_imm2020": "matched",
+        "updated_note": ""
+      }
+    },
+    "dental_explorer_probe_e": {
+      "resource_id": "dental_explorer_probe_e",
+      "canonical_name": "Dental explorer/probe (E)",
+      "norm_key": "dental explorer/probe (e)",
+      "raw_aliases": [
+        "Dental explorer/probe (E)"
+      ],
+      "consumable": false,
+      "iss_qty_available": 1.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "dental_hardware",
+      "unit_mass_g": 22.0,
+      "unit_volume_cm3": 26.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "dental_forceps_10s_a": {
+      "resource_id": "dental_forceps_10s_a",
+      "canonical_name": "Dental forceps-10S (A)",
+      "norm_key": "dental forceps-10s (a)",
+      "raw_aliases": [
+        "Dental forceps-10S (A)"
+      ],
+      "consumable": false,
+      "iss_qty_available": 1.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "dental_hardware",
+      "unit_mass_g": 125.0,
+      "unit_volume_cm3": 135.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "dental_forceps_151a_b": {
+      "resource_id": "dental_forceps_151a_b",
+      "canonical_name": "Dental forceps-151A (B)",
+      "norm_key": "dental forceps-151a (b)",
+      "raw_aliases": [
+        "Dental forceps-151A (B)"
+      ],
+      "consumable": false,
+      "iss_qty_available": 1.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "dental_hardware",
+      "unit_mass_g": 120.0,
+      "unit_volume_cm3": 130.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "dental_forceps_17_c": {
+      "resource_id": "dental_forceps_17_c",
+      "canonical_name": "Dental forceps-17 (C)",
+      "norm_key": "dental forceps-17 (c)",
+      "raw_aliases": [
+        "Dental forceps-17 (C)"
+      ],
+      "consumable": false,
+      "iss_qty_available": 1.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "dental_hardware",
+      "unit_mass_g": 125.0,
+      "unit_volume_cm3": 135.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "dental_mirror_h": {
+      "resource_id": "dental_mirror_h",
+      "canonical_name": "Dental mirror (H)",
+      "norm_key": "dental mirror (h)",
+      "raw_aliases": [
+        "Dental mirror (H)"
+      ],
+      "consumable": false,
+      "iss_qty_available": 1.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "dental_hardware",
+      "unit_mass_g": 24.0,
+      "unit_volume_cm3": 28.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "dermabond_applicator_0_5ml": {
+      "resource_id": "dermabond_applicator_0_5ml",
+      "canonical_name": "Dermabond applicator 0.5mL",
+      "norm_key": "dermabond applicator 0.5ml",
+      "raw_aliases": [
+        "Dermabond applicator 0.5mL"
+      ],
+      "consumable": true,
+      "iss_qty_available": 4.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "consumable_supply",
+      "unit_mass_g": 10.0,
+      "unit_volume_cm3": 22.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": true,
+        "pack": "Topical & Injectable Pack",
+        "drug_class": "Wound Repair",
+        "medication_name_2023": "Cyanoacrylate (Dermabond) 0.7 mL Swab",
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "strength_updated",
+        "updated_note": "0.7 mL vs 0.5 mL in 2020 IMM baseline"
+      }
+    },
+    "dexamethasone_decadron_10mg_injectable": {
+      "resource_id": "dexamethasone_decadron_10mg_injectable",
+      "canonical_name": "Dexamethasone (Decadron) 10mg injectable",
+      "norm_key": "dexamethasone (decadron) 10mg injectable",
+      "raw_aliases": [
+        "Dexamethasone (Decadron) 10mg injectable ",
+        "Dexamethasone (Decadron) 10mg injectable \n"
+      ],
+      "consumable": true,
+      "iss_qty_available": 20.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "medication_injectable",
+      "unit_mass_g": 15.0,
+      "unit_volume_cm3": 24.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": true,
+        "pack": "Topical & Injectable Pack",
+        "drug_class": "Steroid",
+        "medication_name_2023": "Dexamethasone (Decadron) 10 mg/mL, 1 mL Single-Dose Vial",
+        "shelf_life_min_months": 18,
+        "shelf_life_max_months": 24,
+        "status_vs_imm2020": "matched",
+        "updated_note": "24m max expiry"
+      }
+    },
+    "dextromethorphan_robitussin_15mg_capsule": {
+      "resource_id": "dextromethorphan_robitussin_15mg_capsule",
+      "canonical_name": "Dextromethorphan (Robitussin) 15mg capsule",
+      "norm_key": "dextromethorphan (robitussin) 15mg capsule",
+      "raw_aliases": [
+        "Dextromethorphan (Robitussin) 15mg capsule",
+        "Dextromethorphan (Robitussin) 15mg capsule "
+      ],
+      "consumable": true,
+      "iss_qty_available": 20.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "medication_oral",
+      "unit_mass_g": 0.9,
+      "unit_volume_cm3": 1.4,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": true,
+        "pack": "Convenience Pack",
+        "drug_class": "Cough Relief",
+        "medication_name_2023": "Dextromethorphan (Robitussin) 15 mg Capsule",
+        "shelf_life_min_months": 36,
+        "shelf_life_max_months": 36,
+        "status_vs_imm2020": "matched",
+        "updated_note": ""
+      }
+    },
+    "diamox_acetazolamide_250_mg_tablets": {
+      "resource_id": "diamox_acetazolamide_250_mg_tablets",
+      "canonical_name": "Diamox (Acetazolamide) 250 mg tablets",
+      "norm_key": "diamox (acetazolamide) 250 mg tablets",
+      "raw_aliases": [
+        "Diamox (Acetazolamide) 250 mg tablets",
+        "Diamox (Acetazolamide) 250 mg tablets "
+      ],
+      "consumable": true,
+      "iss_qty_available": 100.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "medication_oral",
+      "unit_mass_g": 0.9,
+      "unit_volume_cm3": 1.4,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": true,
+        "pack": "Oral Pack",
+        "drug_class": "Altitude Sickness",
+        "medication_name_2023": "Acetazolamide (Diamox) 250 mg Tablet",
+        "shelf_life_min_months": 24,
+        "shelf_life_max_months": 48,
+        "status_vs_imm2020": "matched",
+        "updated_note": ""
+      }
+    },
+    "diflucan_fluconazole_150_mg": {
+      "resource_id": "diflucan_fluconazole_150_mg",
+      "canonical_name": "Diflucan (Fluconazole) 150 mg",
+      "norm_key": "diflucan (fluconazole) 150 mg",
+      "raw_aliases": [
+        "Diflucan (Fluconazole) 150 mg"
+      ],
+      "consumable": true,
+      "iss_qty_available": 150.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "medication_oral",
+      "unit_mass_g": 0.9,
+      "unit_volume_cm3": 1.4,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": true,
+        "pack": "Oral Pack",
+        "drug_class": "Antifungal",
+        "medication_name_2023": "Fluconazole (Diflucan) 150 mg Tablet",
+        "shelf_life_min_months": 60,
+        "shelf_life_max_months": 60,
+        "status_vs_imm2020": "matched",
+        "updated_note": ""
+      }
+    },
+    "dilaudid_hydromorphone_2mg_ml_1ml_syringe": {
+      "resource_id": "dilaudid_hydromorphone_2mg_ml_1ml_syringe",
+      "canonical_name": "Dilaudid (Hydromorphone) 2mg/mL, 1mL syringe",
+      "norm_key": "dilaudid (hydromorphone) 2mg/ml, 1ml syringe",
+      "raw_aliases": [
+        "Dilaudid (Hydromorphone) 2mg/mL, 1mL syringe",
+        "Dilaudid (Hydromorphone) 2mg/mL, 1mL syringe ",
+        "Dilaudid (Hydromorphone) 2mg/mL, 1mL syringe \n"
+      ],
+      "consumable": true,
+      "iss_qty_available": 18.0,
+      "therapeutic_class": "opioid_analgesic",
+      "alternative_resource_ids": [
+        "vicodin_hp_hydrocodone_acetaminophen_hp_10_mg_660_mg",
+        "toradol_ketorolac_30mg_ml_2ml_single_dose_vial"
+      ],
+      "category": "medication_injectable",
+      "unit_mass_g": 15.0,
+      "unit_volume_cm3": 24.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": true,
+        "pack": "Topical & Injectable Pack",
+        "drug_class": "Pain Reliever",
+        "medication_name_2023": "Hydromorphone (Dilaudid) 2 mg/mL, 1 mL Syringe",
+        "shelf_life_min_months": 32,
+        "shelf_life_max_months": 36,
+        "status_vs_imm2020": "matched",
+        "updated_note": ""
+      }
+    },
+    "disposable_otoscope_specula_regular_small": {
+      "resource_id": "disposable_otoscope_specula_regular_small",
+      "canonical_name": "Disposable Otoscope Specula (regular, small)",
+      "norm_key": "disposable otoscope specula (regular, small)",
+      "raw_aliases": [
+        "Disposable Otoscope Specula\n(regular, small)",
+        "Disposable Otoscope Specula (regular, small)",
+        "Disposable Otoscope Specula (regular, small) ",
+        "Disposable Otoscope Specula (regular, small) \n"
+      ],
+      "consumable": true,
+      "iss_qty_available": 90.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "consumable_supply",
+      "unit_mass_g": 10.0,
+      "unit_volume_cm3": 22.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "dulcolax_bisacodyl_tablet_5mg": {
+      "resource_id": "dulcolax_bisacodyl_tablet_5mg",
+      "canonical_name": "Dulcolax (Bisacodyl) tablet 5mg",
+      "norm_key": "dulcolax (bisacodyl) tablet 5mg",
+      "raw_aliases": [
+        "Dulcolax (Bisacodyl) tablet 5mg"
+      ],
+      "consumable": true,
+      "iss_qty_available": 40.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "medication_oral",
+      "unit_mass_g": 0.9,
+      "unit_volume_cm3": 1.4,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": true,
+        "pack": "Convenience Pack",
+        "drug_class": "Stool Softener",
+        "medication_name_2023": "Bisacodyl (Dulcolax) 5 mg Tablet",
+        "shelf_life_min_months": 24,
+        "shelf_life_max_months": 36,
+        "status_vs_imm2020": "matched",
+        "updated_note": ""
+      }
+    },
+    "ear_wick": {
+      "resource_id": "ear_wick",
+      "canonical_name": "Ear Wick",
+      "norm_key": "ear wick",
+      "raw_aliases": [
+        "Ear Wick"
+      ],
+      "consumable": true,
+      "iss_qty_available": 6.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "consumable_supply",
+      "unit_mass_g": 1.8,
+      "unit_volume_cm3": 4.2,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "ecg_monitor_device_usb_charge_cable_lead_set_cable_cue_card": {
+      "resource_id": "ecg_monitor_device_usb_charge_cable_lead_set_cable_cue_card",
+      "canonical_name": "ECG Monitor (Device, USB Charge Cable, Lead Set Cable, Cue Card)",
+      "norm_key": "ecg monitor (device, usb charge cable, lead set cable, cue card)",
+      "raw_aliases": [
+        "\nECG Monitor (Device, USB Charge Cable, Lead Set Cable, Cue Card)",
+        "ECG Monitor (Device, USB Charge Cable, Lead Set Cable, Cue Card)",
+        "ECG Monitor (Device, USB Charge Cable, Lead Set Cable, Cue Card) \n"
+      ],
+      "consumable": false,
+      "iss_qty_available": 1.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "diagnostic_device",
+      "unit_mass_g": 440.0,
+      "unit_volume_cm3": 620.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "effexor_xr_venlafaxine_xr_75_mg_capsules": {
+      "resource_id": "effexor_xr_venlafaxine_xr_75_mg_capsules",
+      "canonical_name": "Effexor XR (Venlafaxine XR) 75 mg capsules",
+      "norm_key": "effexor xr (venlafaxine xr) 75 mg capsules",
+      "raw_aliases": [
+        "Effexor XR (Venlafaxine XR) 75 mg capsules"
+      ],
+      "consumable": true,
+      "iss_qty_available": 60.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "medication_oral",
+      "unit_mass_g": 0.9,
+      "unit_volume_cm3": 1.4,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": true,
+        "pack": "Oral Pack",
+        "drug_class": "Behavioral Health",
+        "medication_name_2023": "Venlafaxine (Effexor XR) 75 mg Tablet",
+        "shelf_life_min_months": 24,
+        "shelf_life_max_months": 36,
+        "status_vs_imm2020": "matched",
+        "updated_note": ""
+      }
+    },
+    "endotracheal_stylet": {
+      "resource_id": "endotracheal_stylet",
+      "canonical_name": "Endotracheal Stylet",
+      "norm_key": "endotracheal stylet",
+      "raw_aliases": [
+        "Endotracheal Stylet"
+      ],
+      "consumable": false,
+      "iss_qty_available": 1.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "airway_trauma_hardware",
+      "unit_mass_g": 30.0,
+      "unit_volume_cm3": 52.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "endotracheal_tube_7_0_8_0": {
+      "resource_id": "endotracheal_tube_7_0_8_0",
+      "canonical_name": "Endotracheal Tube 7.0/8.0",
+      "norm_key": "endotracheal tube 7.0/8.0",
+      "raw_aliases": [
+        "Endotracheal Tube 7.0/8.0"
+      ],
+      "consumable": true,
+      "iss_qty_available": 4.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "airway_trauma_hardware",
+      "unit_mass_g": 44.0,
+      "unit_volume_cm3": 115.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "epipen_1_1000": {
+      "resource_id": "epipen_1_1000",
+      "canonical_name": "EpiPen 1:1000",
+      "norm_key": "epipen 1:1000",
+      "raw_aliases": [
+        "EpiPen 1:1000"
+      ],
+      "consumable": true,
+      "iss_qty_available": 3.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "medication_injectable",
+      "unit_mass_g": 55.0,
+      "unit_volume_cm3": 78.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": true,
+        "pack": "Emergency Pack",
+        "drug_class": "Severe Allergic Reaction",
+        "medication_name_2023": "Epinephrine (EpiPen) 0.3 mg/0.3 mL Autoinjector",
+        "shelf_life_min_months": 15,
+        "shelf_life_max_months": 24,
+        "status_vs_imm2020": "matched",
+        "updated_note": "24m max expiry; 15m minimum"
+      }
+    },
+    "ept": {
+      "resource_id": "ept",
+      "canonical_name": "EPT",
+      "norm_key": "ept",
+      "raw_aliases": [
+        "EPT"
+      ],
+      "consumable": true,
+      "iss_qty_available": 2.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "consumable_supply",
+      "unit_mass_g": 2.5,
+      "unit_volume_cm3": 7.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "ertapenem_1gm": {
+      "resource_id": "ertapenem_1gm",
+      "canonical_name": "Ertapenem 1gm",
+      "norm_key": "ertapenem 1gm",
+      "raw_aliases": [
+        "Ertapenem 1gm"
+      ],
+      "consumable": true,
+      "iss_qty_available": 6.0,
+      "therapeutic_class": "parenteral_broad_abx",
+      "alternative_resource_ids": [
+        "rocephin_ceftriaxone_1_gm"
+      ],
+      "category": "medication_injectable",
+      "unit_mass_g": 26.0,
+      "unit_volume_cm3": 40.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": true,
+        "pack": "Topical & Injectable Pack",
+        "drug_class": "Antibiotic",
+        "medication_name_2023": "Ertapenem (Invanz) 1 g Single-Dose Vial",
+        "shelf_life_min_months": 24,
+        "shelf_life_max_months": 24,
+        "status_vs_imm2020": "matched",
+        "updated_note": "24m max expiry across all sources"
+      }
+    },
+    "erythromycin_ointment_0_5_3_5_gm_tube": {
+      "resource_id": "erythromycin_ointment_0_5_3_5_gm_tube",
+      "canonical_name": "Erythromycin Ointment 0.5%, 3.5 gm tube",
+      "norm_key": "erythromycin ointment 0.5%, 3.5 gm tube",
+      "raw_aliases": [
+        "Erythromycin Ointment 0.5%, 3.5\ngm tube"
+      ],
+      "consumable": true,
+      "iss_qty_available": 4.0,
+      "therapeutic_class": "ophthalmic_antibiotic",
+      "alternative_resource_ids": [
+        "moxifloxacin_avelox_0_5_3ml_bottle"
+      ],
+      "category": "medication_topical_ophthalmic",
+      "unit_mass_g": 14.0,
+      "unit_volume_cm3": 22.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": true,
+        "pack": "Topical & Injectable Pack",
+        "drug_class": "Antibiotic",
+        "medication_name_2023": "Erythromycin 0.5%, 3.5 g Tube",
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "matched",
+        "updated_note": ""
+      }
+    },
+    "etco2_monitor_with_emma_adapter": {
+      "resource_id": "etco2_monitor_with_emma_adapter",
+      "canonical_name": "EtCO2 Monitor with EMMA adapter",
+      "norm_key": "etco2 monitor with emma adapter",
+      "raw_aliases": [
+        "EtCO2 Monitor with EMMA\nadapter",
+        "EtCO2 Monitor with EMMA adapter"
+      ],
+      "consumable": false,
+      "iss_qty_available": 1.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "diagnostic_device",
+      "unit_mass_g": 185.0,
+      "unit_volume_cm3": 260.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "eye_chart": {
+      "resource_id": "eye_chart",
+      "canonical_name": "Eye Chart",
+      "norm_key": "eye chart",
+      "raw_aliases": [
+        "Eye Chart"
+      ],
+      "consumable": false,
+      "iss_qty_available": 1.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "diagnostic_device",
+      "unit_mass_g": 10.0,
+      "unit_volume_cm3": 15.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "eye_shield": {
+      "resource_id": "eye_shield",
+      "canonical_name": "Eye shield",
+      "norm_key": "eye shield",
+      "raw_aliases": [
+        "Eye shield"
+      ],
+      "consumable": false,
+      "iss_qty_available": 1.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "airway_trauma_hardware",
+      "unit_mass_g": 12.0,
+      "unit_volume_cm3": 24.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "eye_wash_goggles_tubing": {
+      "resource_id": "eye_wash_goggles_tubing",
+      "canonical_name": "eye wash goggles & tubing",
+      "norm_key": "eye wash goggles & tubing",
+      "raw_aliases": [
+        "eye wash goggles & tubing"
+      ],
+      "consumable": false,
+      "iss_qty_available": 1.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "airway_trauma_hardware",
+      "unit_mass_g": 140.0,
+      "unit_volume_cm3": 310.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "eyewash_waste_water_bag": {
+      "resource_id": "eyewash_waste_water_bag",
+      "canonical_name": "Eyewash waste water bag",
+      "norm_key": "eyewash waste water bag",
+      "raw_aliases": [
+        "Eyewash waste water bag"
+      ],
+      "consumable": true,
+      "iss_qty_available": 6.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "consumable_supply",
+      "unit_mass_g": 22.0,
+      "unit_volume_cm3": 48.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "finger_splint": {
+      "resource_id": "finger_splint",
+      "canonical_name": "Finger splint",
+      "norm_key": "finger splint",
+      "raw_aliases": [
+        "Finger splint"
+      ],
+      "consumable": false,
+      "iss_qty_available": 1.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "airway_trauma_hardware",
+      "unit_mass_g": 14.0,
+      "unit_volume_cm3": 28.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "flagyl_metronidazole_500mg": {
+      "resource_id": "flagyl_metronidazole_500mg",
+      "canonical_name": "Flagyl (Metronidazole) 500mg",
+      "norm_key": "flagyl (metronidazole) 500mg",
+      "raw_aliases": [
+        "Flagyl (Metronidazole) 500mg"
+      ],
+      "consumable": true,
+      "iss_qty_available": 100.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "medication_oral",
+      "unit_mass_g": 1.5,
+      "unit_volume_cm3": 2.1,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": true,
+        "pack": "Oral Pack",
+        "drug_class": "Antibiotic",
+        "medication_name_2023": "Metronidazole (Flagyl) 500 mg Tablet",
+        "shelf_life_min_months": 36,
+        "shelf_life_max_months": 36,
+        "status_vs_imm2020": "matched",
+        "updated_note": ""
+      }
+    },
+    "flumazenil_romazicon_0_1mg_ml_10_ml": {
+      "resource_id": "flumazenil_romazicon_0_1mg_ml_10_ml",
+      "canonical_name": "Flumazenil (Romazicon) 0.1mg/mL, 10 mL",
+      "norm_key": "flumazenil (romazicon) 0.1mg/ml, 10 ml",
+      "raw_aliases": [
+        "Flumazenil (Romazicon)\n0.1mg/mL, 10 mL"
+      ],
+      "consumable": true,
+      "iss_qty_available": 1.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "consumable_supply",
+      "unit_mass_g": 10.0,
+      "unit_volume_cm3": 22.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": true,
+        "pack": "Emergency Pack",
+        "drug_class": "Overdose",
+        "medication_name_2023": "Flumazenil (Romazicon) 0.1 mg/mL, 10 mL Vial",
+        "shelf_life_min_months": 24,
+        "shelf_life_max_months": 60,
+        "status_vs_imm2020": "matched",
+        "updated_note": ""
+      }
+    },
+    "fluocinonide_0_05_30gm_tube": {
+      "resource_id": "fluocinonide_0_05_30gm_tube",
+      "canonical_name": "Fluocinonide 0.05%, 30gm tube",
+      "norm_key": "fluocinonide 0.05%, 30gm tube",
+      "raw_aliases": [
+        "Fluocinonide 0.05%, 30gm tube"
+      ],
+      "consumable": true,
+      "iss_qty_available": 2.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "medication_topical_ophthalmic",
+      "unit_mass_g": 38.0,
+      "unit_volume_cm3": 52.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": true,
+        "pack": "Topical & Injectable Pack",
+        "drug_class": "Steroid",
+        "medication_name_2023": "Fluocinonide (Lidex) 0.05%, 30 g Tube",
+        "shelf_life_min_months": 36,
+        "shelf_life_max_months": 36,
+        "status_vs_imm2020": "matched",
+        "updated_note": ""
+      }
+    },
+    "fluorescein_1mg_strips_2_strips": {
+      "resource_id": "fluorescein_1mg_strips_2_strips",
+      "canonical_name": "Fluorescein 1mg strips (2 strips)",
+      "norm_key": "fluorescein 1mg strips (2 strips)",
+      "raw_aliases": [
+        "Fluorescein 1mg strips (2 strips)"
+      ],
+      "consumable": true,
+      "iss_qty_available": 10.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "consumable_supply",
+      "unit_mass_g": 2.5,
+      "unit_volume_cm3": 7.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": true,
+        "pack": "Topical & Injectable Pack",
+        "drug_class": "Eye",
+        "medication_name_2023": "Fluorescein Strip 1 mg Strip",
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "matched",
+        "updated_note": ""
+      }
+    },
+    "gauze_pads_4x4": {
+      "resource_id": "gauze_pads_4x4",
+      "canonical_name": "Gauze pads (4x4)",
+      "norm_key": "gauze pads (4x4)",
+      "raw_aliases": [
+        "Gauze pads (4x4)"
+      ],
+      "consumable": true,
+      "iss_qty_available": 50.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "consumable_supply",
+      "unit_mass_g": 4.0,
+      "unit_volume_cm3": 12.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "heimlich_maneuver": {
+      "resource_id": "heimlich_maneuver",
+      "canonical_name": "Heimlich maneuver",
+      "norm_key": "heimlich maneuver",
+      "raw_aliases": [
+        "Heimlich maneuver"
+      ],
+      "consumable": false,
+      "iss_qty_available": 1.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "airway_trauma_hardware",
+      "unit_mass_g": 1.0,
+      "unit_volume_cm3": 1.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "hemostats": {
+      "resource_id": "hemostats",
+      "canonical_name": "Hemostats",
+      "norm_key": "hemostats",
+      "raw_aliases": [
+        "Hemostats"
+      ],
+      "consumable": false,
+      "iss_qty_available": 1.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "airway_trauma_hardware",
+      "unit_mass_g": 34.0,
+      "unit_volume_cm3": 44.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "hot_and_cold_pad": {
+      "resource_id": "hot_and_cold_pad",
+      "canonical_name": "Hot and Cold Pad",
+      "norm_key": "hot and cold pad",
+      "raw_aliases": [
+        "Hot and Cold Pad"
+      ],
+      "consumable": false,
+      "iss_qty_available": 1.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "airway_trauma_hardware",
+      "unit_mass_g": 165.0,
+      "unit_volume_cm3": 220.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "imodium_loperamide_hcl_2_mg_tablet": {
+      "resource_id": "imodium_loperamide_hcl_2_mg_tablet",
+      "canonical_name": "Imodium (loperamide HCL) 2 mg tablet",
+      "norm_key": "imodium (loperamide hcl) 2 mg tablet",
+      "raw_aliases": [
+        "Imodium (loperamide HCL) 2 mg tablet"
+      ],
+      "consumable": true,
+      "iss_qty_available": 40.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "medication_oral",
+      "unit_mass_g": 0.9,
+      "unit_volume_cm3": 1.4,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": true,
+        "pack": "Convenience Pack",
+        "drug_class": "Antidiarrheal",
+        "medication_name_2023": "Loperamide (Imodium) 2 mg Tablet",
+        "shelf_life_min_months": 36,
+        "shelf_life_max_months": 60,
+        "status_vs_imm2020": "matched",
+        "updated_note": ""
+      }
+    },
+    "intraosseous_device_starter_kit": {
+      "resource_id": "intraosseous_device_starter_kit",
+      "canonical_name": "Intraosseous Device Starter Kit",
+      "norm_key": "intraosseous device starter kit",
+      "raw_aliases": [
+        "Intraosseous Device Starter Kit"
+      ],
+      "consumable": true,
+      "iss_qty_available": 1.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "airway_trauma_hardware",
+      "unit_mass_g": 130.0,
+      "unit_volume_cm3": 210.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "intraosseous_injection_device": {
+      "resource_id": "intraosseous_injection_device",
+      "canonical_name": "Intraosseous Injection device",
+      "norm_key": "intraosseous injection device",
+      "raw_aliases": [
+        "Intraosseous Injection device"
+      ],
+      "consumable": true,
+      "iss_qty_available": 2.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "airway_trauma_hardware",
+      "unit_mass_g": 105.0,
+      "unit_volume_cm3": 175.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "iodine_swab_stick": {
+      "resource_id": "iodine_swab_stick",
+      "canonical_name": "Iodine Swab Stick",
+      "norm_key": "iodine swab stick",
+      "raw_aliases": [
+        "Iodine Swab Stick"
+      ],
+      "consumable": true,
+      "iss_qty_available": 14.0,
+      "therapeutic_class": "sterile_topical_prep",
+      "alternative_resource_ids": [
+        "bzk_wipes"
+      ],
+      "category": "consumable_supply",
+      "unit_mass_g": 2.4,
+      "unit_volume_cm3": 4.8,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "iv_administration_set": {
+      "resource_id": "iv_administration_set",
+      "canonical_name": "IV administration set",
+      "norm_key": "iv administration set",
+      "raw_aliases": [
+        "IV administration set"
+      ],
+      "consumable": true,
+      "iss_qty_available": 3.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "iv_fluid_supply",
+      "unit_mass_g": 58.0,
+      "unit_volume_cm3": 110.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "iv_cap": {
+      "resource_id": "iv_cap",
+      "canonical_name": "IV Cap",
+      "norm_key": "iv cap",
+      "raw_aliases": [
+        "IV Cap"
+      ],
+      "consumable": true,
+      "iss_qty_available": 5.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "iv_fluid_supply",
+      "unit_mass_g": 4.0,
+      "unit_volume_cm3": 7.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "iv_catheter_14g": {
+      "resource_id": "iv_catheter_14g",
+      "canonical_name": "IV Catheter (14G)",
+      "norm_key": "iv catheter (14g)",
+      "raw_aliases": [
+        "IV Catheter (14G)"
+      ],
+      "consumable": true,
+      "iss_qty_available": 2.0,
+      "therapeutic_class": "iv_catheter",
+      "alternative_resource_ids": [
+        "iv_catheter_18g_20g_or_22g"
+      ],
+      "category": "iv_fluid_supply",
+      "unit_mass_g": 8.0,
+      "unit_volume_cm3": 15.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "iv_catheter_18g_20g_or_22g": {
+      "resource_id": "iv_catheter_18g_20g_or_22g",
+      "canonical_name": "IV Catheter (18G, 20G, or 22G)",
+      "norm_key": "iv catheter (18g, 20g, or 22g)",
+      "raw_aliases": [
+        "IV Catheter (18G, 20G, or 22G)"
+      ],
+      "consumable": true,
+      "iss_qty_available": 14.0,
+      "therapeutic_class": "iv_catheter",
+      "alternative_resource_ids": [
+        "iv_catheter_14g"
+      ],
+      "category": "iv_fluid_supply",
+      "unit_mass_g": 7.5,
+      "unit_volume_cm3": 14.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "iv_fluid_1l_1000ml": {
+      "resource_id": "iv_fluid_1l_1000ml",
+      "canonical_name": "IV Fluid 1L (1000mL)",
+      "norm_key": "iv fluid 1l (1000ml)",
+      "raw_aliases": [
+        "IV Fluid 1L (1000mL)"
+      ],
+      "consumable": true,
+      "iss_qty_available": 5.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "iv_fluid_supply",
+      "unit_mass_g": 1030.0,
+      "unit_volume_cm3": 1080.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "iv_fluid_air_filter": {
+      "resource_id": "iv_fluid_air_filter",
+      "canonical_name": "IV Fluid Air Filter",
+      "norm_key": "iv fluid air filter",
+      "raw_aliases": [
+        "IV Fluid Air Filter"
+      ],
+      "consumable": true,
+      "iss_qty_available": 3.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "iv_fluid_supply",
+      "unit_mass_g": 20.0,
+      "unit_volume_cm3": 38.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "iv_pressure_infuser": {
+      "resource_id": "iv_pressure_infuser",
+      "canonical_name": "IV pressure infuser",
+      "norm_key": "iv pressure infuser",
+      "raw_aliases": [
+        "IV pressure infuser"
+      ],
+      "consumable": false,
+      "iss_qty_available": 1.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "airway_trauma_hardware",
+      "unit_mass_g": 135.0,
+      "unit_volume_cm3": 230.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "ketamine_50_mg_ml_10_ml_multi": {
+      "resource_id": "ketamine_50_mg_ml_10_ml_multi",
+      "canonical_name": "Ketamine 50 mg/mL, 10 mL multi",
+      "norm_key": "ketamine 50 mg/ml, 10 ml multi",
+      "raw_aliases": [
+        "Ketamine 50 mg/mL, 10 mL multi"
+      ],
+      "consumable": true,
+      "iss_qty_available": 6.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "consumable_supply",
+      "unit_mass_g": 10.0,
+      "unit_volume_cm3": 22.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "ketamine_50_mg_ml_10_ml_multi_dose_vial": {
+      "resource_id": "ketamine_50_mg_ml_10_ml_multi_dose_vial",
+      "canonical_name": "Ketamine 50 mg/mL, 10 mL multi dose vial",
+      "norm_key": "ketamine 50 mg/ml, 10 ml multi dose vial",
+      "raw_aliases": [
+        "Ketamine 50 mg/mL, 10 mL multi\ndose vial"
+      ],
+      "consumable": true,
+      "iss_qty_available": 6.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "medication_injectable",
+      "unit_mass_g": 24.0,
+      "unit_volume_cm3": 38.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": true,
+        "pack": "Topical & Injectable Pack",
+        "drug_class": "Intubation",
+        "medication_name_2023": "Ketamine (Ketalar) 50 mg/mL, 10 mL Multi-Dose Vial",
+        "shelf_life_min_months": 30,
+        "shelf_life_max_months": 60,
+        "status_vs_imm2020": "matched",
+        "updated_note": ""
+      }
+    },
+    "king_supraglottic_airway_sga_tube_size_3_size_4": {
+      "resource_id": "king_supraglottic_airway_sga_tube_size_3_size_4",
+      "canonical_name": "King Supraglottic Airway (SGA) Tube (size 3/size 4)",
+      "norm_key": "king supraglottic airway (sga) tube (size 3/size 4)",
+      "raw_aliases": [
+        "King Supraglottic Airway (SGA)\nTube (size 3/size 4)"
+      ],
+      "consumable": true,
+      "iss_qty_available": 2.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "airway_trauma_hardware",
+      "unit_mass_g": 80.0,
+      "unit_volume_cm3": 195.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "king_supraglottic_airway_sga_tube_size_3_size_4_dose_vial": {
+      "resource_id": "king_supraglottic_airway_sga_tube_size_3_size_4_dose_vial",
+      "canonical_name": "King Supraglottic Airway (SGA) Tube (size 3/size 4) dose vial",
+      "norm_key": "king supraglottic airway (sga) tube (size 3/size 4) dose vial",
+      "raw_aliases": [
+        "King Supraglottic Airway (SGA)\nTube (size 3/size 4)\ndose vial"
+      ],
+      "consumable": true,
+      "iss_qty_available": 2.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "airway_trauma_hardware",
+      "unit_mass_g": 80.0,
+      "unit_volume_cm3": 195.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "laryngoscope_blade": {
+      "resource_id": "laryngoscope_blade",
+      "canonical_name": "Laryngoscope (blade)",
+      "norm_key": "laryngoscope (blade)",
+      "raw_aliases": [
+        "Laryngoscope (blade)"
+      ],
+      "consumable": false,
+      "iss_qty_available": 1.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "airway_trauma_hardware",
+      "unit_mass_g": 105.0,
+      "unit_volume_cm3": 145.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "laryngoscope_handle": {
+      "resource_id": "laryngoscope_handle",
+      "canonical_name": "Laryngoscope handle",
+      "norm_key": "laryngoscope handle",
+      "raw_aliases": [
+        " Laryngoscope handle",
+        "Laryngoscope handle"
+      ],
+      "consumable": false,
+      "iss_qty_available": 1.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "airway_trauma_hardware",
+      "unit_mass_g": 155.0,
+      "unit_volume_cm3": 205.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "levaquin_levofloxacin_500mg": {
+      "resource_id": "levaquin_levofloxacin_500mg",
+      "canonical_name": "Levaquin (levofloxacin) 500mg",
+      "norm_key": "levaquin (levofloxacin) 500mg",
+      "raw_aliases": [
+        "Levaquin (levofloxacin) 500mg"
+      ],
+      "consumable": true,
+      "iss_qty_available": 50.0,
+      "therapeutic_class": "broad_spectrum_oral_abx",
+      "alternative_resource_ids": [
+        "bactrim_ds_sulfamethoxazole_trimethoprim_800_mg_160_mg_tablet",
+        "amoxicillin_500_mg_capsule",
+        "cleocin_clindamycin_300mg",
+        "zithromax_azithromycin_250_mg"
+      ],
+      "category": "medication_oral",
+      "unit_mass_g": 1.5,
+      "unit_volume_cm3": 2.1,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": true,
+        "pack": "Oral Pack",
+        "drug_class": "Antibiotic",
+        "medication_name_2023": "Levofloxacin (Levaquin) 500 mg Tablet",
+        "shelf_life_min_months": 36,
+        "shelf_life_max_months": 36,
+        "status_vs_imm2020": "matched",
+        "updated_note": ""
+      }
+    },
+    "levetiracetram_keppra_500mg": {
+      "resource_id": "levetiracetram_keppra_500mg",
+      "canonical_name": "Levetiracetram (Keppra) 500mg",
+      "norm_key": "levetiracetram (keppra) 500mg",
+      "raw_aliases": [
+        "Levetiracetram (Keppra) 500mg"
+      ],
+      "consumable": true,
+      "iss_qty_available": 30.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "medication_oral",
+      "unit_mass_g": 1.5,
+      "unit_volume_cm3": 2.1,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": true,
+        "pack": "Oral Pack",
+        "drug_class": "Antiseizure",
+        "medication_name_2023": "Levetiracetam (Keppra) 500 mg Tablet",
+        "shelf_life_min_months": 17,
+        "shelf_life_max_months": 48,
+        "status_vs_imm2020": "matched",
+        "updated_note": "Replaced Dilantin (phenytoin) from 2018 Orion kits"
+      }
+    },
+    "lidocaine_xylocaine_plain_1_10ml_multi_dose_vial": {
+      "resource_id": "lidocaine_xylocaine_plain_1_10ml_multi_dose_vial",
+      "canonical_name": "Lidocaine (Xylocaine) plain 1%, 10mL multi dose vial",
+      "norm_key": "lidocaine (xylocaine) plain 1%, 10ml multi dose vial",
+      "raw_aliases": [
+        "Lidocaine (Xylocaine) plain 1%,\n10mL multi dose vial",
+        "Lidocaine (Xylocaine) plain 1%, 10mL multi dose vial",
+        "Lidocaine (Xylocaine) plain 1%, 10mL multi dose vial "
+      ],
+      "consumable": true,
+      "iss_qty_available": 3.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "medication_injectable",
+      "unit_mass_g": 15.0,
+      "unit_volume_cm3": 24.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": true,
+        "pack": "Topical & Injectable Pack",
+        "drug_class": "Anesthetic Local",
+        "medication_name_2023": "Lidocaine (Xylocaine) 1%, 10 mL Multi-Dose Vial",
+        "shelf_life_min_months": 14,
+        "shelf_life_max_months": 48,
+        "status_vs_imm2020": "matched",
+        "updated_note": ""
+      }
+    },
+    "lidocaine_jelly_2_30ml_tube": {
+      "resource_id": "lidocaine_jelly_2_30ml_tube",
+      "canonical_name": "Lidocaine Jelly 2% 30mL Tube",
+      "norm_key": "lidocaine jelly 2% 30ml tube",
+      "raw_aliases": [
+        "Lidocaine Jelly 2% 30mL Tube"
+      ],
+      "consumable": true,
+      "iss_qty_available": 3.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "medication_topical_ophthalmic",
+      "unit_mass_g": 38.0,
+      "unit_volume_cm3": 52.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": true,
+        "pack": "Topical & Injectable Pack",
+        "drug_class": "Anesthetic Urinary",
+        "medication_name_2023": "Lidocaine Jelly 2%, 30 mL Tube",
+        "shelf_life_min_months": 24,
+        "shelf_life_max_months": 24,
+        "status_vs_imm2020": "matched",
+        "updated_note": "24m max expiry"
+      }
+    },
+    "lidocaine_w_epinephrine_xylocaine_2_2_ml_units_1_100_000_epi_20_ml_multi_dose_vials": {
+      "resource_id": "lidocaine_w_epinephrine_xylocaine_2_2_ml_units_1_100_000_epi_20_ml_multi_dose_vials",
+      "canonical_name": "Lidocaine w/ Epinephrine (Xylocaine) 2 %, 2-mL units 1:100,000 epi, 20 mL. Multi dose vials",
+      "norm_key": "lidocaine w/ epinephrine (xylocaine) 2 %, 2-ml units 1:100,000 epi, 20 ml. multi dose vials",
+      "raw_aliases": [
+        "Lidocaine w/ Epinephrine\n(Xylocaine) 2 %, 2-mL units\n1:100,000 epi, 20 mL. Multi dose\nvials.",
+        "Lidocaine w/ Epinephrine (Xylocaine) 2 %, 2-mL units 1:100,000 epi, 20 mL. Multi dose vials."
+      ],
+      "consumable": true,
+      "iss_qty_available": 2.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "medication_injectable",
+      "unit_mass_g": 24.0,
+      "unit_volume_cm3": 38.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": true,
+        "pack": "Topical & Injectable Pack",
+        "drug_class": "Anesthetic Local",
+        "medication_name_2023": "Lidocaine & Epinephrine 2% (1:100,000), 20 mL MDV",
+        "shelf_life_min_months": 18,
+        "shelf_life_max_months": 24,
+        "status_vs_imm2020": "matched",
+        "updated_note": "24m max expiry"
+      }
+    },
+    "lopressor_metoprolol_50_mg": {
+      "resource_id": "lopressor_metoprolol_50_mg",
+      "canonical_name": "Lopressor (Metoprolol) 50 mg",
+      "norm_key": "lopressor (metoprolol) 50 mg",
+      "raw_aliases": [
+        "Lopressor (Metoprolol) 50 mg"
+      ],
+      "consumable": true,
+      "iss_qty_available": 60.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "medication_oral",
+      "unit_mass_g": 0.9,
+      "unit_volume_cm3": 1.4,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": true,
+        "pack": "Vascular Contingency Pack",
+        "drug_class": "Antihypertensive",
+        "medication_name_2023": "Metoprolol (Lopressor) 50 mg Tablet",
+        "shelf_life_min_months": 24,
+        "shelf_life_max_months": 36,
+        "status_vs_imm2020": "matched",
+        "updated_note": ""
+      }
+    },
+    "lotrimin_af_cream_clotrimazole_1_30gm_tube": {
+      "resource_id": "lotrimin_af_cream_clotrimazole_1_30gm_tube",
+      "canonical_name": "Lotrimin AF cream (Clotrimazole) 1%, 30gm tube",
+      "norm_key": "lotrimin af cream (clotrimazole) 1%, 30gm tube",
+      "raw_aliases": [
+        "Lotrimin AF cream (Clotrimazole) 1%, 30gm tube "
+      ],
+      "consumable": true,
+      "iss_qty_available": 2.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "medication_topical_ophthalmic",
+      "unit_mass_g": 38.0,
+      "unit_volume_cm3": 52.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": true,
+        "pack": "Topical & Injectable Pack",
+        "drug_class": "Antifungal",
+        "medication_name_2023": "Clotrimazole (Lotrimin) 1%, 30 g Tube",
+        "shelf_life_min_months": 12,
+        "shelf_life_max_months": 48,
+        "status_vs_imm2020": "matched",
+        "updated_note": ""
+      }
+    },
+    "maximum_absorbency_garment_mag": {
+      "resource_id": "maximum_absorbency_garment_mag",
+      "canonical_name": "Maximum Absorbency Garment (MAG)",
+      "norm_key": "maximum absorbency garment (mag)",
+      "raw_aliases": [
+        "Maximum Absorbency Garment (MAG) "
+      ],
+      "consumable": true,
+      "iss_qty_available": 1.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "consumable_supply",
+      "unit_mass_g": 135.0,
+      "unit_volume_cm3": 320.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "medical_tape": {
+      "resource_id": "medical_tape",
+      "canonical_name": "Medical Tape",
+      "norm_key": "medical tape",
+      "raw_aliases": [
+        "Medical Tape",
+        "Medical tape"
+      ],
+      "consumable": true,
+      "iss_qty_available": 5.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "consumable_supply",
+      "unit_mass_g": 32.0,
+      "unit_volume_cm3": 58.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "medroxyprogesterone_provera_10_mg": {
+      "resource_id": "medroxyprogesterone_provera_10_mg",
+      "canonical_name": "Medroxyprogesterone (Provera) 10 mg",
+      "norm_key": "medroxyprogesterone (provera) 10 mg",
+      "raw_aliases": [
+        "Medroxyprogesterone (Provera) 10 mg"
+      ],
+      "consumable": true,
+      "iss_qty_available": 100.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "medication_oral",
+      "unit_mass_g": 0.9,
+      "unit_volume_cm3": 1.4,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": true,
+        "pack": "Oral Pack",
+        "drug_class": "Hormone",
+        "medication_name_2023": "Medroxyprogesterone (Provera) 10 mg Tablet",
+        "shelf_life_min_months": 36,
+        "shelf_life_max_months": 60,
+        "status_vs_imm2020": "matched",
+        "updated_note": ""
+      }
+    },
+    "motrin_ibuprofen_400mg": {
+      "resource_id": "motrin_ibuprofen_400mg",
+      "canonical_name": "Motrin (Ibuprofen) 400mg",
+      "norm_key": "motrin (ibuprofen) 400mg",
+      "raw_aliases": [
+        "Motrin (Ibuprofen) 400mg"
+      ],
+      "consumable": true,
+      "iss_qty_available": 500.0,
+      "therapeutic_class": "oral_analgesic_mild_mod",
+      "alternative_resource_ids": [
+        "tylenol_acetaminophen_325_mg"
+      ],
+      "category": "medication_oral",
+      "unit_mass_g": 0.9,
+      "unit_volume_cm3": 1.4,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": true,
+        "pack": "Convenience Pack",
+        "drug_class": "Pain Reliever",
+        "medication_name_2023": "Ibuprofen (Motrin) 400 mg Tablet",
+        "shelf_life_min_months": 24,
+        "shelf_life_max_months": 36,
+        "status_vs_imm2020": "matched",
+        "updated_note": ""
+      }
+    },
+    "moxifloxacin_avelox_0_5_3ml_bottle": {
+      "resource_id": "moxifloxacin_avelox_0_5_3ml_bottle",
+      "canonical_name": "Moxifloxacin (Avelox) 0.5%, 3ml bottle",
+      "norm_key": "moxifloxacin (avelox) 0.5%, 3ml bottle",
+      "raw_aliases": [
+        "Moxifloxacin (Avelox) 0.5%, 3ml\nbottle"
+      ],
+      "consumable": true,
+      "iss_qty_available": 4.0,
+      "therapeutic_class": "ophthalmic_antibiotic",
+      "alternative_resource_ids": [
+        "erythromycin_ointment_0_5_3_5_gm_tube"
+      ],
+      "category": "medication_topical_ophthalmic",
+      "unit_mass_g": 14.0,
+      "unit_volume_cm3": 22.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": true,
+        "pack": "Topical & Injectable Pack",
+        "drug_class": "Antibiotic",
+        "medication_name_2023": "Moxifloxacin (Vigamox) 0.5%, 3 mL Bottle",
+        "shelf_life_min_months": 24,
+        "shelf_life_max_months": 36,
+        "status_vs_imm2020": "matched",
+        "updated_note": ""
+      }
+    },
+    "mupirocin_bactroban_2_22_gm_tube": {
+      "resource_id": "mupirocin_bactroban_2_22_gm_tube",
+      "canonical_name": "Mupirocin (Bactroban) 2%, 22 gm tube",
+      "norm_key": "mupirocin (bactroban) 2%, 22 gm tube",
+      "raw_aliases": [
+        "Mupirocin (Bactroban) 2%, 22 gm tube",
+        "Mupirocin (Bactroban) 2%, 22 gm tube "
+      ],
+      "consumable": true,
+      "iss_qty_available": 2.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "medication_topical_ophthalmic",
+      "unit_mass_g": 38.0,
+      "unit_volume_cm3": 52.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": true,
+        "pack": "Topical & Injectable Pack",
+        "drug_class": "Antibiotic",
+        "medication_name_2023": "Mupirocin (Bactroban) 2%, 22 g Tube",
+        "shelf_life_min_months": 18,
+        "shelf_life_max_months": 36,
+        "status_vs_imm2020": "matched",
+        "updated_note": ""
+      }
+    },
+    "naloxone_narcan_1mg_ml_2ml": {
+      "resource_id": "naloxone_narcan_1mg_ml_2ml",
+      "canonical_name": "Naloxone (Narcan) 1mg/mL, 2mL",
+      "norm_key": "naloxone (narcan) 1mg/ml, 2ml",
+      "raw_aliases": [
+        "Naloxone (Narcan) 1mg/mL, 2mL"
+      ],
+      "consumable": true,
+      "iss_qty_available": 2.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "consumable_supply",
+      "unit_mass_g": 10.0,
+      "unit_volume_cm3": 22.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": true,
+        "pack": "Emergency Pack",
+        "drug_class": "Overdose",
+        "medication_name_2023": "Naloxone (Narcan) 1 mg/mL, 2 mL Syringe",
+        "shelf_life_min_months": 24,
+        "shelf_life_max_months": 36,
+        "status_vs_imm2020": "matched",
+        "updated_note": ""
+      }
+    },
+    "nasal_airway_6mm_7mm": {
+      "resource_id": "nasal_airway_6mm_7mm",
+      "canonical_name": "Nasal Airway (6mm, 7mm)",
+      "norm_key": "nasal airway (6mm, 7mm)",
+      "raw_aliases": [
+        "Nasal Airway (6mm, 7mm)"
+      ],
+      "consumable": false,
+      "iss_qty_available": 2.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "airway_trauma_hardware",
+      "unit_mass_g": 26.0,
+      "unit_volume_cm3": 52.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "nasal_packing_posterior_nasal_packing": {
+      "resource_id": "nasal_packing_posterior_nasal_packing",
+      "canonical_name": "Nasal Packing (posterior nasal packing)",
+      "norm_key": "nasal packing (posterior nasal packing)",
+      "raw_aliases": [
+        "Nasal Packing (posterior nasal packing) "
+      ],
+      "consumable": true,
+      "iss_qty_available": 10.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "consumable_supply",
+      "unit_mass_g": 8.0,
+      "unit_volume_cm3": 18.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "needle_23g": {
+      "resource_id": "needle_23g",
+      "canonical_name": "Needle (23G)",
+      "norm_key": "needle (23g)",
+      "raw_aliases": [
+        "Needle (23G)"
+      ],
+      "consumable": true,
+      "iss_qty_available": 20.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "consumable_supply",
+      "unit_mass_g": 3.0,
+      "unit_volume_cm3": 7.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "needle_25g": {
+      "resource_id": "needle_25g",
+      "canonical_name": "Needle [25G]",
+      "norm_key": "needle [25g]",
+      "raw_aliases": [
+        "Needle [25G]",
+        "Needle [25g]"
+      ],
+      "consumable": true,
+      "iss_qty_available": 4.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "consumable_supply",
+      "unit_mass_g": 3.0,
+      "unit_volume_cm3": 7.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "needle_driver_aa": {
+      "resource_id": "needle_driver_aa",
+      "canonical_name": "Needle Driver (AA)",
+      "norm_key": "needle driver (aa)",
+      "raw_aliases": [
+        "Needle Driver (AA)"
+      ],
+      "consumable": false,
+      "iss_qty_available": 1.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "airway_trauma_hardware",
+      "unit_mass_g": 38.0,
+      "unit_volume_cm3": 48.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "nitrile_gloves_large_medium_and_small_pair": {
+      "resource_id": "nitrile_gloves_large_medium_and_small_pair",
+      "canonical_name": "Nitrile gloves (large, medium, and small) (pair)",
+      "norm_key": "nitrile gloves (large, medium, and small) (pair)",
+      "raw_aliases": [
+        "Nitrile gloves (large, medium, and small) (pair)",
+        "Nitrile gloves (large, medium, and small) (pair) ",
+        "Nitrile gloves (large, medium, and small) (pair) \n"
+      ],
+      "consumable": true,
+      "iss_qty_available": 30.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "consumable_supply",
+      "unit_mass_g": 16.0,
+      "unit_volume_cm3": 36.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "nitroglycerin_tablet_0_4mg": {
+      "resource_id": "nitroglycerin_tablet_0_4mg",
+      "canonical_name": "Nitroglycerin tablet 0.4mg",
+      "norm_key": "nitroglycerin tablet 0.4mg",
+      "raw_aliases": [
+        "Nitroglycerin tablet 0.4mg"
+      ],
+      "consumable": true,
+      "iss_qty_available": 25.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "medication_oral",
+      "unit_mass_g": 0.9,
+      "unit_volume_cm3": 1.4,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": true,
+        "pack": "Oral Pack",
+        "drug_class": "Cardiac",
+        "medication_name_2023": "Nitroglycerin (Nitrostat) 0.4 mg Tablet",
+        "shelf_life_min_months": 24,
+        "shelf_life_max_months": 24,
+        "status_vs_imm2020": "matched",
+        "updated_note": "Volatile SL nitrate: 24m max expiry"
+      }
+    },
+    "nonstick_bandage_telfa_pads": {
+      "resource_id": "nonstick_bandage_telfa_pads",
+      "canonical_name": "Nonstick Bandage (Telfa pads)",
+      "norm_key": "nonstick bandage (telfa pads)",
+      "raw_aliases": [
+        "Nonstick Bandage (Telfa pads)"
+      ],
+      "consumable": true,
+      "iss_qty_available": 20.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "consumable_supply",
+      "unit_mass_g": 2.5,
+      "unit_volume_cm3": 7.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "norethindrone_and_ethinyl_estradiol_orthonovum": {
+      "resource_id": "norethindrone_and_ethinyl_estradiol_orthonovum",
+      "canonical_name": "Norethindrone and Ethinyl Estradiol (OrthoNovum)",
+      "norm_key": "norethindrone and ethinyl estradiol (orthonovum)",
+      "raw_aliases": [
+        "Norethindrone and Ethinyl Estradiol (OrthoNovum)"
+      ],
+      "consumable": true,
+      "iss_qty_available": 105.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "medication_oral",
+      "unit_mass_g": 1.5,
+      "unit_volume_cm3": 2.1,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": true,
+        "pack": "Oral Pack",
+        "drug_class": "Hormone",
+        "medication_name_2023": "Norethindrone and Ethinyl Estradiol (Ortho Novum) 1 mg/0.035 mg Pack",
+        "shelf_life_min_months": 36,
+        "shelf_life_max_months": 60,
+        "status_vs_imm2020": "matched",
+        "updated_note": ""
+      }
+    },
+    "nylon_suture_2_0": {
+      "resource_id": "nylon_suture_2_0",
+      "canonical_name": "Nylon Suture 2.0",
+      "norm_key": "nylon suture 2.0",
+      "raw_aliases": [
+        "Nylon Suture 2.0"
+      ],
+      "consumable": true,
+      "iss_qty_available": 2.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "consumable_supply",
+      "unit_mass_g": 5.5,
+      "unit_volume_cm3": 14.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "nylon_suture_5_0": {
+      "resource_id": "nylon_suture_5_0",
+      "canonical_name": "Nylon Suture 5.0",
+      "norm_key": "nylon suture 5.0",
+      "raw_aliases": [
+        "Nylon Suture 5.0"
+      ],
+      "consumable": true,
+      "iss_qty_available": 2.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "consumable_supply",
+      "unit_mass_g": 5.5,
+      "unit_volume_cm3": 14.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "oral_airway": {
+      "resource_id": "oral_airway",
+      "canonical_name": "Oral Airway",
+      "norm_key": "oral airway",
+      "raw_aliases": [
+        "Oral Airway"
+      ],
+      "consumable": false,
+      "iss_qty_available": 2.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "airway_trauma_hardware",
+      "unit_mass_g": 22.0,
+      "unit_volume_cm3": 48.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "otoscope_head_handle_and_usb_cable": {
+      "resource_id": "otoscope_head_handle_and_usb_cable",
+      "canonical_name": "Otoscope (Head, Handle, and USB cable)",
+      "norm_key": "otoscope (head, handle, and usb cable)",
+      "raw_aliases": [
+        "Otoscope (Head, Handle, and\nUSB cable)",
+        "Otoscope (Head, Handle, and USB cable)",
+        "Otoscope (Head, Handle, and USB cable) "
+      ],
+      "consumable": false,
+      "iss_qty_available": 1.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "diagnostic_device",
+      "unit_mass_g": 185.0,
+      "unit_volume_cm3": 260.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "pack_of_12_ecg_electrodes": {
+      "resource_id": "pack_of_12_ecg_electrodes",
+      "canonical_name": "Pack of 12 ECG electrodes",
+      "norm_key": "pack of 12 ecg electrodes",
+      "raw_aliases": [
+        "Pack of 12 ECG electrodes"
+      ],
+      "consumable": true,
+      "iss_qty_available": 5.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "consumable_supply",
+      "unit_mass_g": 22.0,
+      "unit_volume_cm3": 44.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "peep_valve": {
+      "resource_id": "peep_valve",
+      "canonical_name": "PEEP Valve",
+      "norm_key": "peep valve",
+      "raw_aliases": [
+        "PEEP Valve"
+      ],
+      "consumable": false,
+      "iss_qty_available": 1.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "airway_trauma_hardware",
+      "unit_mass_g": 38.0,
+      "unit_volume_cm3": 75.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "penlight": {
+      "resource_id": "penlight",
+      "canonical_name": "Penlight",
+      "norm_key": "penlight",
+      "raw_aliases": [
+        "Penlight"
+      ],
+      "consumable": false,
+      "iss_qty_available": 2.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "diagnostic_device",
+      "unit_mass_g": 32.0,
+      "unit_volume_cm3": 45.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "penlight_blue_filter": {
+      "resource_id": "penlight_blue_filter",
+      "canonical_name": "Penlight Blue Filter",
+      "norm_key": "penlight blue filter",
+      "raw_aliases": [
+        "Penlight Blue Filter"
+      ],
+      "consumable": false,
+      "iss_qty_available": 2.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "diagnostic_device",
+      "unit_mass_g": 10.0,
+      "unit_volume_cm3": 18.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "pepto_bismol_262mg_chewable_tabs": {
+      "resource_id": "pepto_bismol_262mg_chewable_tabs",
+      "canonical_name": "Pepto-Bismol 262mg chewable tabs",
+      "norm_key": "pepto-bismol 262mg chewable tabs",
+      "raw_aliases": [
+        "Pepto-Bismol 262mg chewable tabs \n"
+      ],
+      "consumable": true,
+      "iss_qty_available": 80.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "medication_oral",
+      "unit_mass_g": 0.9,
+      "unit_volume_cm3": 1.4,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": true,
+        "pack": "Oral Pack",
+        "drug_class": "Stomach",
+        "medication_name_2023": "Bismuth Subsalicylate (Pepto Bismol) 262 mg Chewable",
+        "shelf_life_min_months": 36,
+        "shelf_life_max_months": 36,
+        "status_vs_imm2020": "matched",
+        "updated_note": ""
+      }
+    },
+    "phenergan_promethazine_tablet_25_mg": {
+      "resource_id": "phenergan_promethazine_tablet_25_mg",
+      "canonical_name": "Phenergan (Promethazine tablet) 25 mg",
+      "norm_key": "phenergan (promethazine tablet) 25 mg",
+      "raw_aliases": [
+        "Phenergan (Promethazine tablet) 25 mg",
+        "Phenergan (Promethazine tablet) 25 mg "
+      ],
+      "consumable": true,
+      "iss_qty_available": 100.0,
+      "therapeutic_class": "antiemetic",
+      "alternative_resource_ids": [
+        "zofran_ondansetron_8_mg_tablet",
+        "promethazine_phenergan_25mg_ml_1_ml_injectable"
+      ],
+      "category": "medication_oral",
+      "unit_mass_g": 0.9,
+      "unit_volume_cm3": 1.4,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": true,
+        "pack": "Oral Pack",
+        "drug_class": "Motion Sickness",
+        "medication_name_2023": "Promethazine (Phenergan) 25 mg Tablet",
+        "shelf_life_min_months": 24,
+        "shelf_life_max_months": 60,
+        "status_vs_imm2020": "matched",
+        "updated_note": ""
+      }
+    },
+    "prednisone_20_mg": {
+      "resource_id": "prednisone_20_mg",
+      "canonical_name": "Prednisone 20 mg",
+      "norm_key": "prednisone 20 mg",
+      "raw_aliases": [
+        "Prednisone 20 mg"
+      ],
+      "consumable": true,
+      "iss_qty_available": 40.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "medication_oral",
+      "unit_mass_g": 0.9,
+      "unit_volume_cm3": 1.4,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": true,
+        "pack": "Oral Pack",
+        "drug_class": "Steroid",
+        "medication_name_2023": "Prednisone (Deltasone) 10 mg Tablet",
+        "shelf_life_min_months": 24,
+        "shelf_life_max_months": 24,
+        "status_vs_imm2020": "strength_updated",
+        "updated_note": "10 mg scored tabs vs 20 mg IMM baseline; 24m max expiry"
+      }
+    },
+    "prilosec_20mg": {
+      "resource_id": "prilosec_20mg",
+      "canonical_name": "Prilosec 20mg",
+      "norm_key": "prilosec 20mg",
+      "raw_aliases": [
+        "Prilosec 20mg"
+      ],
+      "consumable": true,
+      "iss_qty_available": 90.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "medication_oral",
+      "unit_mass_g": 0.9,
+      "unit_volume_cm3": 1.4,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": true,
+        "pack": "Oral Pack",
+        "drug_class": "Stomach",
+        "medication_name_2023": "Omeprazole (Prilosec) 20 mg Capsule",
+        "shelf_life_min_months": 12,
+        "shelf_life_max_months": 36,
+        "status_vs_imm2020": "matched",
+        "updated_note": ""
+      }
+    },
+    "promethazine_phenergan_25mg_ml_1_ml_injectable": {
+      "resource_id": "promethazine_phenergan_25mg_ml_1_ml_injectable",
+      "canonical_name": "Promethazine (Phenergan) 25mg/mL 1 mL injectable",
+      "norm_key": "promethazine (phenergan) 25mg/ml 1 ml injectable",
+      "raw_aliases": [
+        "Promethazine (Phenergan) 25mg/mL 1 mL injectable"
+      ],
+      "consumable": true,
+      "iss_qty_available": 24.0,
+      "therapeutic_class": "antiemetic",
+      "alternative_resource_ids": [
+        "zofran_ondansetron_8_mg_tablet",
+        "phenergan_promethazine_tablet_25_mg"
+      ],
+      "category": "medication_injectable",
+      "unit_mass_g": 15.0,
+      "unit_volume_cm3": 24.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": true,
+        "pack": "Topical & Injectable Pack",
+        "drug_class": "Motion Sickness",
+        "medication_name_2023": "Promethazine (Phenergan) 25 mg/mL, 1 mL Single-Dose Vial",
+        "shelf_life_min_months": 24,
+        "shelf_life_max_months": 60,
+        "status_vs_imm2020": "matched",
+        "updated_note": ""
+      }
+    },
+    "proparacaine_eye_drops_0_5_15ml_bottle": {
+      "resource_id": "proparacaine_eye_drops_0_5_15ml_bottle",
+      "canonical_name": "Proparacaine eye drops 0.5%, 15mL bottle",
+      "norm_key": "proparacaine eye drops 0.5%, 15ml bottle",
+      "raw_aliases": [
+        "Proparacaine eye drops 0.5%,\n15mL bottle"
+      ],
+      "consumable": false,
+      "iss_qty_available": 1.0,
+      "therapeutic_class": "ophthalmic_anesthetic",
+      "alternative_resource_ids": [],
+      "category": "medication_topical_ophthalmic",
+      "unit_mass_g": 22.0,
+      "unit_volume_cm3": 32.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": true,
+        "pack": "Topical & Injectable Pack",
+        "drug_class": "Anesthetic Eye",
+        "medication_name_2023": "Tetracaine 0.5%, 15 mL Bottle",
+        "shelf_life_min_months": 18,
+        "shelf_life_max_months": 30,
+        "status_vs_imm2020": "substituted_in_2023",
+        "updated_note": "Tetracaine vs legacy Proparacaine ophthalmic drops"
+      }
+    },
+    "psychotherapy": {
+      "resource_id": "psychotherapy",
+      "canonical_name": "Psychotherapy",
+      "norm_key": "psychotherapy",
+      "raw_aliases": [
+        "Psychotherapy"
+      ],
+      "consumable": false,
+      "iss_qty_available": 1.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "diagnostic_device",
+      "unit_mass_g": 1.0,
+      "unit_volume_cm3": 1.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "refresh_artificial_tears_carboxymethylcellulose_0_5_0_4ml_bottle": {
+      "resource_id": "refresh_artificial_tears_carboxymethylcellulose_0_5_0_4ml_bottle",
+      "canonical_name": "Refresh artificial tears (Carboxymethylcellulose) 0.5%, 0.4mL bottle",
+      "norm_key": "refresh artificial tears (carboxymethylcellulose) 0.5%, 0.4ml bottle",
+      "raw_aliases": [
+        "Refresh artificial tears\n(Carboxymethylcellulose) 0.5%,\n0.4mL bottle"
+      ],
+      "consumable": true,
+      "iss_qty_available": 40.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "medication_topical_ophthalmic",
+      "unit_mass_g": 1.5,
+      "unit_volume_cm3": 2.8,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": true,
+        "pack": "Convenience Pack",
+        "drug_class": "Lubricant",
+        "medication_name_2023": "Carboxymethylcellulose Sodium (Refresh Plus) 0.5%, 0.4 mL unit dose pack",
+        "shelf_life_min_months": 18,
+        "shelf_life_max_months": 18,
+        "status_vs_imm2020": "matched",
+        "updated_note": "Shortest documented max shelf-life in formulary (18 months)"
+      }
+    },
+    "rocephin_ceftriaxone_1_gm": {
+      "resource_id": "rocephin_ceftriaxone_1_gm",
+      "canonical_name": "Rocephin (Ceftriaxone) 1 GM",
+      "norm_key": "rocephin (ceftriaxone) 1 gm",
+      "raw_aliases": [
+        "Rocephin (Ceftriaxone) 1 GM"
+      ],
+      "consumable": true,
+      "iss_qty_available": 3.0,
+      "therapeutic_class": "parenteral_broad_abx",
+      "alternative_resource_ids": [
+        "ertapenem_1gm"
+      ],
+      "category": "medication_injectable",
+      "unit_mass_g": 26.0,
+      "unit_volume_cm3": 40.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": true,
+        "pack": "Topical & Injectable Pack",
+        "drug_class": "Antibiotic",
+        "medication_name_2023": "Ceftriaxone (Rocephin) 1 g Single-Dose Vial",
+        "shelf_life_min_months": 24,
+        "shelf_life_max_months": 36,
+        "status_vs_imm2020": "matched",
+        "updated_note": ""
+      }
+    },
+    "saline_nose_spray_22ml_bottle": {
+      "resource_id": "saline_nose_spray_22ml_bottle",
+      "canonical_name": "Saline Nose Spray 22mL bottle",
+      "norm_key": "saline nose spray 22ml bottle",
+      "raw_aliases": [
+        "Saline Nose Spray 22mL bottle"
+      ],
+      "consumable": true,
+      "iss_qty_available": 1.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "medication_topical_ophthalmic",
+      "unit_mass_g": 22.0,
+      "unit_volume_cm3": 32.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": true,
+        "pack": "Convenience Pack",
+        "drug_class": "Lubricant",
+        "medication_name_2023": "Sodium Chloride (AYR Saline) 0.9%, 22 mL Bottle",
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "matched",
+        "updated_note": ""
+      }
+    },
+    "sam_splint_leg_arm_splint": {
+      "resource_id": "sam_splint_leg_arm_splint",
+      "canonical_name": "SAM splint - Leg/Arm Splint",
+      "norm_key": "sam splint - leg/arm splint",
+      "raw_aliases": [
+        "SAM splint - Leg/Arm Splint"
+      ],
+      "consumable": false,
+      "iss_qty_available": 1.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "airway_trauma_hardware",
+      "unit_mass_g": 125.0,
+      "unit_volume_cm3": 260.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "scalpel_11_scalpel_blade_handle": {
+      "resource_id": "scalpel_11_scalpel_blade_handle",
+      "canonical_name": "Scalpel #11 (scalpel blade & handle)",
+      "norm_key": "scalpel #11 (scalpel blade & handle)",
+      "raw_aliases": [
+        "Scalpel #11 (scalpel blade &\nhandle)"
+      ],
+      "consumable": false,
+      "iss_qty_available": 2.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "airway_trauma_hardware",
+      "unit_mass_g": 24.0,
+      "unit_volume_cm3": 32.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "scissors_trauma": {
+      "resource_id": "scissors_trauma",
+      "canonical_name": "Scissors - Trauma",
+      "norm_key": "scissors - trauma",
+      "raw_aliases": [
+        "Scissors - Trauma"
+      ],
+      "consumable": false,
+      "iss_qty_available": 1.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "airway_trauma_hardware",
+      "unit_mass_g": 52.0,
+      "unit_volume_cm3": 82.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "sga_cue_card": {
+      "resource_id": "sga_cue_card",
+      "canonical_name": "SGA Cue Card",
+      "norm_key": "sga cue card",
+      "raw_aliases": [
+        "SGA Cue Card"
+      ],
+      "consumable": false,
+      "iss_qty_available": 1.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "airway_trauma_hardware",
+      "unit_mass_g": 10.0,
+      "unit_volume_cm3": 14.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "sharps_container": {
+      "resource_id": "sharps_container",
+      "canonical_name": "Sharps container",
+      "norm_key": "sharps container",
+      "raw_aliases": [
+        "Sharps container"
+      ],
+      "consumable": false,
+      "iss_qty_available": 40.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "consumable_supply",
+      "unit_mass_g": 130.0,
+      "unit_volume_cm3": 360.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "silver_nitrate_stick_75_25": {
+      "resource_id": "silver_nitrate_stick_75_25",
+      "canonical_name": "Silver nitrate stick 75%/25%",
+      "norm_key": "silver nitrate stick 75%/25%",
+      "raw_aliases": [
+        "Silver nitrate stick 75%/25%"
+      ],
+      "consumable": true,
+      "iss_qty_available": 10.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "consumable_supply",
+      "unit_mass_g": 10.0,
+      "unit_volume_cm3": 22.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": true,
+        "pack": "Topical & Injectable Pack",
+        "drug_class": "Wound Repair",
+        "medication_name_2023": "Silver Nitrate 75%/25% Cautery Stick",
+        "shelf_life_min_months": 60,
+        "shelf_life_max_months": 60,
+        "status_vs_imm2020": "matched",
+        "updated_note": ""
+      }
+    },
+    "skin_staple_remover": {
+      "resource_id": "skin_staple_remover",
+      "canonical_name": "Skin Staple Remover",
+      "norm_key": "skin staple remover",
+      "raw_aliases": [
+        "Skin Staple Remover"
+      ],
+      "consumable": false,
+      "iss_qty_available": 1.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "airway_trauma_hardware",
+      "unit_mass_g": 26.0,
+      "unit_volume_cm3": 36.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "skin_stapler": {
+      "resource_id": "skin_stapler",
+      "canonical_name": "Skin stapler",
+      "norm_key": "skin stapler",
+      "raw_aliases": [
+        "Skin stapler"
+      ],
+      "consumable": true,
+      "iss_qty_available": 2.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "airway_trauma_hardware",
+      "unit_mass_g": 62.0,
+      "unit_volume_cm3": 115.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "smooth_forceps": {
+      "resource_id": "smooth_forceps",
+      "canonical_name": "Smooth Forceps",
+      "norm_key": "smooth forceps",
+      "raw_aliases": [
+        "Smooth Forceps"
+      ],
+      "consumable": false,
+      "iss_qty_available": 1.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "airway_trauma_hardware",
+      "unit_mass_g": 28.0,
+      "unit_volume_cm3": 36.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "space_anticipation_glasses": {
+      "resource_id": "space_anticipation_glasses",
+      "canonical_name": "Space anticipation glasses",
+      "norm_key": "space anticipation glasses",
+      "raw_aliases": [
+        "Space anticipation glasses"
+      ],
+      "consumable": false,
+      "iss_qty_available": 6.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "diagnostic_device",
+      "unit_mass_g": 42.0,
+      "unit_volume_cm3": 110.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "space_station_eye_wash": {
+      "resource_id": "space_station_eye_wash",
+      "canonical_name": "Space station eye wash",
+      "norm_key": "space station eye wash",
+      "raw_aliases": [
+        "Space station eye wash"
+      ],
+      "consumable": false,
+      "iss_qty_available": 1.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "airway_trauma_hardware",
+      "unit_mass_g": 220.0,
+      "unit_volume_cm3": 310.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "sterile_gloves_large_medium_and_small_pair": {
+      "resource_id": "sterile_gloves_large_medium_and_small_pair",
+      "canonical_name": "Sterile gloves (large, medium, and small) (pair)",
+      "norm_key": "sterile gloves (large, medium, and small) (pair)",
+      "raw_aliases": [
+        "Sterile gloves (large, medium, and small) (pair)"
+      ],
+      "consumable": true,
+      "iss_qty_available": 6.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "consumable_supply",
+      "unit_mass_g": 16.0,
+      "unit_volume_cm3": 36.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "sterile_water_10_ml_vial": {
+      "resource_id": "sterile_water_10_ml_vial",
+      "canonical_name": "Sterile water 10 mL vial",
+      "norm_key": "sterile water 10 ml vial",
+      "raw_aliases": [
+        "Sterile water 10 mL vial"
+      ],
+      "consumable": false,
+      "iss_qty_available": 2.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "medication_injectable",
+      "unit_mass_g": 24.0,
+      "unit_volume_cm3": 38.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": true,
+        "pack": "Topical & Injectable Pack",
+        "drug_class": "Diluent",
+        "medication_name_2023": "Sterile Water for Injection, 10 mL Single-Dose Vial",
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "matched",
+        "updated_note": "Excluded diluent (paired with Ziprasidone)"
+      }
+    },
+    "stethoscope": {
+      "resource_id": "stethoscope",
+      "canonical_name": "Stethoscope",
+      "norm_key": "stethoscope",
+      "raw_aliases": [
+        "Stethoscope"
+      ],
+      "consumable": false,
+      "iss_qty_available": 2.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "diagnostic_device",
+      "unit_mass_g": 135.0,
+      "unit_volume_cm3": 210.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "suction_cartridge": {
+      "resource_id": "suction_cartridge",
+      "canonical_name": "Suction Cartridge",
+      "norm_key": "suction cartridge",
+      "raw_aliases": [
+        "Suction Cartridge"
+      ],
+      "consumable": false,
+      "iss_qty_available": 1.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "airway_trauma_hardware",
+      "unit_mass_g": 110.0,
+      "unit_volume_cm3": 220.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "suction_device": {
+      "resource_id": "suction_device",
+      "canonical_name": "Suction device",
+      "norm_key": "suction device",
+      "raw_aliases": [
+        "Suction device"
+      ],
+      "consumable": false,
+      "iss_qty_available": 1.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "airway_trauma_hardware",
+      "unit_mass_g": 320.0,
+      "unit_volume_cm3": 480.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "suction_device_collection_bag": {
+      "resource_id": "suction_device_collection_bag",
+      "canonical_name": "Suction device collection bag",
+      "norm_key": "suction device collection bag",
+      "raw_aliases": [
+        "Suction device collection bag"
+      ],
+      "consumable": true,
+      "iss_qty_available": 2.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "consumable_supply",
+      "unit_mass_g": 32.0,
+      "unit_volume_cm3": 58.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "suction_device_syringe": {
+      "resource_id": "suction_device_syringe",
+      "canonical_name": "Suction device syringe",
+      "norm_key": "suction device syringe",
+      "raw_aliases": [
+        "Suction device syringe"
+      ],
+      "consumable": false,
+      "iss_qty_available": 1.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "airway_trauma_hardware",
+      "unit_mass_g": 85.0,
+      "unit_volume_cm3": 170.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "suction_tip_mouth_curette": {
+      "resource_id": "suction_tip_mouth_curette",
+      "canonical_name": "Suction tip - mouth (curette)",
+      "norm_key": "suction tip - mouth (curette)",
+      "raw_aliases": [
+        "Suction tip - mouth (curette)"
+      ],
+      "consumable": false,
+      "iss_qty_available": 1.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "airway_trauma_hardware",
+      "unit_mass_g": 22.0,
+      "unit_volume_cm3": 38.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "suction_tubing_endotracheal_tube": {
+      "resource_id": "suction_tubing_endotracheal_tube",
+      "canonical_name": "Suction Tubing - Endotracheal Tube",
+      "norm_key": "suction tubing - endotracheal tube",
+      "raw_aliases": [
+        "Suction Tubing - Endotracheal Tube"
+      ],
+      "consumable": true,
+      "iss_qty_available": 1.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "airway_trauma_hardware",
+      "unit_mass_g": 42.0,
+      "unit_volume_cm3": 95.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "suction_tubing_gastric_tube": {
+      "resource_id": "suction_tubing_gastric_tube",
+      "canonical_name": "Suction Tubing - Gastric Tube",
+      "norm_key": "suction tubing - gastric tube",
+      "raw_aliases": [
+        "\nSuction Tubing - Gastric Tube",
+        "Suction Tubing - Gastric Tube"
+      ],
+      "consumable": true,
+      "iss_qty_available": 1.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "airway_trauma_hardware",
+      "unit_mass_g": 50.0,
+      "unit_volume_cm3": 110.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "sudafed_12_hour_pseudoephedrine_120_mg": {
+      "resource_id": "sudafed_12_hour_pseudoephedrine_120_mg",
+      "canonical_name": "Sudafed 12 Hour (Pseudoephedrine) 120 mg",
+      "norm_key": "sudafed 12 hour (pseudoephedrine) 120 mg",
+      "raw_aliases": [
+        "Sudafed 12 Hour\n(Pseudoephedrine) 120 mg",
+        "Sudafed 12 Hour \n(Pseudoephedrine) 120 mg"
+      ],
+      "consumable": true,
+      "iss_qty_available": 125.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "medication_oral",
+      "unit_mass_g": 0.9,
+      "unit_volume_cm3": 1.4,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": true,
+        "pack": "Convenience Pack",
+        "drug_class": "Decongestant",
+        "medication_name_2023": "Pseudoephedrine (Sudafed 12 hour) 120 mg Tablet",
+        "shelf_life_min_months": 36,
+        "shelf_life_max_months": 36,
+        "status_vs_imm2020": "matched",
+        "updated_note": ""
+      }
+    },
+    "surgical_lubricant": {
+      "resource_id": "surgical_lubricant",
+      "canonical_name": "Surgical Lubricant",
+      "norm_key": "surgical lubricant",
+      "raw_aliases": [
+        "Surgical Lubricant"
+      ],
+      "consumable": true,
+      "iss_qty_available": 6.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "consumable_supply",
+      "unit_mass_g": 10.0,
+      "unit_volume_cm3": 22.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "suture_scissors_bb": {
+      "resource_id": "suture_scissors_bb",
+      "canonical_name": "Suture Scissors (BB)",
+      "norm_key": "suture scissors (bb)",
+      "raw_aliases": [
+        "Suture Scissors (BB)"
+      ],
+      "consumable": false,
+      "iss_qty_available": 1.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "airway_trauma_hardware",
+      "unit_mass_g": 32.0,
+      "unit_volume_cm3": 42.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "syringe_10cc": {
+      "resource_id": "syringe_10cc",
+      "canonical_name": "Syringe (10cc)",
+      "norm_key": "syringe (10cc)",
+      "raw_aliases": [
+        "Syringe (10cc)"
+      ],
+      "consumable": true,
+      "iss_qty_available": 6.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "consumable_supply",
+      "unit_mass_g": 12.0,
+      "unit_volume_cm3": 32.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "syringe_35cc": {
+      "resource_id": "syringe_35cc",
+      "canonical_name": "Syringe (35cc)",
+      "norm_key": "syringe (35cc)",
+      "raw_aliases": [
+        "Syringe (35cc)"
+      ],
+      "consumable": true,
+      "iss_qty_available": 1.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "consumable_supply",
+      "unit_mass_g": 28.0,
+      "unit_volume_cm3": 88.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "syringe_3cc": {
+      "resource_id": "syringe_3cc",
+      "canonical_name": "Syringe (3cc)",
+      "norm_key": "syringe (3cc)",
+      "raw_aliases": [
+        "Syringe (3cc)"
+      ],
+      "consumable": true,
+      "iss_qty_available": 20.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "medication_injectable",
+      "unit_mass_g": 15.0,
+      "unit_volume_cm3": 24.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "not_listed_2023_iss",
+        "updated_note": ""
+      }
+    },
+    "syringe_60ml": {
+      "resource_id": "syringe_60ml",
+      "canonical_name": "Syringe (60mL)",
+      "norm_key": "syringe (60ml)",
+      "raw_aliases": [
+        "Syringe (60mL)"
+      ],
+      "consumable": true,
+      "iss_qty_available": 1.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "consumable_supply",
+      "unit_mass_g": 28.0,
+      "unit_volume_cm3": 88.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "t_adapter": {
+      "resource_id": "t_adapter",
+      "canonical_name": "T-adapter",
+      "norm_key": "t-adapter",
+      "raw_aliases": [
+        "T-adapter"
+      ],
+      "consumable": false,
+      "iss_qty_available": 1.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "consumable_supply",
+      "unit_mass_g": 10.0,
+      "unit_volume_cm3": 22.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "tamsulosin_flomax_0_4mg_tablet": {
+      "resource_id": "tamsulosin_flomax_0_4mg_tablet",
+      "canonical_name": "Tamsulosin (Flomax) 0.4mg tablet",
+      "norm_key": "tamsulosin (flomax) 0.4mg tablet",
+      "raw_aliases": [
+        "Tamsulosin (Flomax) 0.4mg\ntablet"
+      ],
+      "consumable": true,
+      "iss_qty_available": 30.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "medication_oral",
+      "unit_mass_g": 0.9,
+      "unit_volume_cm3": 1.4,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": true,
+        "pack": "Oral Pack",
+        "drug_class": "Urinary",
+        "medication_name_2023": "Tamsulosin (Flomax) 0.4 mg Capsule",
+        "shelf_life_min_months": 24,
+        "shelf_life_max_months": 36,
+        "status_vs_imm2020": "matched",
+        "updated_note": ""
+      }
+    },
+    "tblood_oximeter": {
+      "resource_id": "tblood_oximeter",
+      "canonical_name": "tBlood Oximeter",
+      "norm_key": "tblood oximeter",
+      "raw_aliases": [
+        "tBlood Oximeter"
+      ],
+      "consumable": false,
+      "iss_qty_available": 1.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "diagnostic_device",
+      "unit_mass_g": 68.0,
+      "unit_volume_cm3": 105.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "thermometer": {
+      "resource_id": "thermometer",
+      "canonical_name": "Thermometer",
+      "norm_key": "thermometer",
+      "raw_aliases": [
+        "Thermometer"
+      ],
+      "consumable": false,
+      "iss_qty_available": 1.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "diagnostic_device",
+      "unit_mass_g": 45.0,
+      "unit_volume_cm3": 70.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "tongue_depressor": {
+      "resource_id": "tongue_depressor",
+      "canonical_name": "Tongue depressor",
+      "norm_key": "tongue depressor",
+      "raw_aliases": [
+        "Tongue depressor"
+      ],
+      "consumable": true,
+      "iss_qty_available": 20.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "consumable_supply",
+      "unit_mass_g": 1.8,
+      "unit_volume_cm3": 4.2,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "tonometer": {
+      "resource_id": "tonometer",
+      "canonical_name": "Tonometer",
+      "norm_key": "tonometer",
+      "raw_aliases": [
+        "Tonometer"
+      ],
+      "consumable": false,
+      "iss_qty_available": 1.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "diagnostic_device",
+      "unit_mass_g": 220.0,
+      "unit_volume_cm3": 350.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "tonometer_tip_cover": {
+      "resource_id": "tonometer_tip_cover",
+      "canonical_name": "Tonometer tip cover",
+      "norm_key": "tonometer tip cover",
+      "raw_aliases": [
+        "Tonometer tip cover"
+      ],
+      "consumable": true,
+      "iss_qty_available": 150.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "consumable_supply",
+      "unit_mass_g": 1.8,
+      "unit_volume_cm3": 4.2,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "toothed_forceps_ee": {
+      "resource_id": "toothed_forceps_ee",
+      "canonical_name": "Toothed Forceps (EE)",
+      "norm_key": "toothed forceps (ee)",
+      "raw_aliases": [
+        "Toothed Forceps (EE)"
+      ],
+      "consumable": false,
+      "iss_qty_available": 1.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "airway_trauma_hardware",
+      "unit_mass_g": 30.0,
+      "unit_volume_cm3": 38.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "toradol_ketorolac_30mg_ml_2ml_single_dose_vial": {
+      "resource_id": "toradol_ketorolac_30mg_ml_2ml_single_dose_vial",
+      "canonical_name": "Toradol (Ketorolac) 30mg/mL, 2mL single dose vial",
+      "norm_key": "toradol (ketorolac) 30mg/ml, 2ml single dose vial",
+      "raw_aliases": [
+        "Toradol (Ketorolac) 30mg/mL, 2mL single dose vial"
+      ],
+      "consumable": true,
+      "iss_qty_available": 3.0,
+      "therapeutic_class": "opioid_analgesic",
+      "alternative_resource_ids": [
+        "vicodin_hp_hydrocodone_acetaminophen_hp_10_mg_660_mg",
+        "dilaudid_hydromorphone_2mg_ml_1ml_syringe"
+      ],
+      "category": "medication_injectable",
+      "unit_mass_g": 15.0,
+      "unit_volume_cm3": 24.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": true,
+        "pack": "Topical & Injectable Pack",
+        "drug_class": "Pain Reliever",
+        "medication_name_2023": "Ketorolac (Toradol) 30 mg/mL, 2 mL Single-Dose Vial",
+        "shelf_life_min_months": 24,
+        "shelf_life_max_months": 36,
+        "status_vs_imm2020": "matched",
+        "updated_note": ""
+      }
+    },
+    "tourniquet": {
+      "resource_id": "tourniquet",
+      "canonical_name": "Tourniquet",
+      "norm_key": "tourniquet",
+      "raw_aliases": [
+        "Tourniquet"
+      ],
+      "consumable": false,
+      "iss_qty_available": 1.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "airway_trauma_hardware",
+      "unit_mass_g": 78.0,
+      "unit_volume_cm3": 130.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "tropicamide_1": {
+      "resource_id": "tropicamide_1",
+      "canonical_name": "Tropicamide 1%",
+      "norm_key": "tropicamide 1%",
+      "raw_aliases": [
+        "Tropicamide 1%"
+      ],
+      "consumable": true,
+      "iss_qty_available": 2.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "medication_topical_ophthalmic",
+      "unit_mass_g": 14.0,
+      "unit_volume_cm3": 22.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": true,
+        "pack": "Topical & Injectable Pack",
+        "drug_class": "Eye",
+        "medication_name_2023": "Tropicamide (Mydriacyl) 1%, 15 mL Bottle",
+        "shelf_life_min_months": 15,
+        "shelf_life_max_months": 36,
+        "status_vs_imm2020": "matched",
+        "updated_note": ""
+      }
+    },
+    "tylenol_acetaminophen_325_mg": {
+      "resource_id": "tylenol_acetaminophen_325_mg",
+      "canonical_name": "Tylenol (Acetaminophen) 325 mg",
+      "norm_key": "tylenol (acetaminophen) 325 mg",
+      "raw_aliases": [
+        "Tylenol (Acetaminophen) 325 mg"
+      ],
+      "consumable": true,
+      "iss_qty_available": 150.0,
+      "therapeutic_class": "oral_analgesic_mild_mod",
+      "alternative_resource_ids": [
+        "motrin_ibuprofen_400mg"
+      ],
+      "category": "medication_oral",
+      "unit_mass_g": 0.9,
+      "unit_volume_cm3": 1.4,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": true,
+        "pack": "Convenience Pack",
+        "drug_class": "Pain Reliever",
+        "medication_name_2023": "Acetaminophen (Tylenol) 325 mg Tablet",
+        "shelf_life_min_months": 18,
+        "shelf_life_max_months": 60,
+        "status_vs_imm2020": "matched",
+        "updated_note": "Proxied to 500 mg tablet in non-US registries"
+      }
+    },
+    "ultrasound_gel": {
+      "resource_id": "ultrasound_gel",
+      "canonical_name": "Ultrasound gel",
+      "norm_key": "ultrasound gel",
+      "raw_aliases": [
+        "Ultrasound gel"
+      ],
+      "consumable": true,
+      "iss_qty_available": 17.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "consumable_supply",
+      "unit_mass_g": 36.0,
+      "unit_volume_cm3": 44.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "ultrasound_gel_2_packets": {
+      "resource_id": "ultrasound_gel_2_packets",
+      "canonical_name": "Ultrasound gel (2 packets)",
+      "norm_key": "ultrasound gel (2 packets)",
+      "raw_aliases": [
+        "Ultrasound gel (2 packets)"
+      ],
+      "consumable": true,
+      "iss_qty_available": 17.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "consumable_supply",
+      "unit_mass_g": 36.0,
+      "unit_volume_cm3": 44.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "ultrasound_machine": {
+      "resource_id": "ultrasound_machine",
+      "canonical_name": "Ultrasound machine",
+      "norm_key": "ultrasound machine",
+      "raw_aliases": [
+        "Ultrasound machine"
+      ],
+      "consumable": false,
+      "iss_qty_available": 1.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "diagnostic_device",
+      "unit_mass_g": 1180.0,
+      "unit_volume_cm3": 1850.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "urinary_collection_bag_leg_bag": {
+      "resource_id": "urinary_collection_bag_leg_bag",
+      "canonical_name": "Urinary Collection Bag (leg bag)",
+      "norm_key": "urinary collection bag (leg bag)",
+      "raw_aliases": [
+        "Urinary Collection Bag (leg bag)"
+      ],
+      "consumable": true,
+      "iss_qty_available": 250.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "consumable_supply",
+      "unit_mass_g": 52.0,
+      "unit_volume_cm3": 115.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "urine_catheter_foley": {
+      "resource_id": "urine_catheter_foley",
+      "canonical_name": "Urine Catheter Foley",
+      "norm_key": "urine catheter foley",
+      "raw_aliases": [
+        "Urine Catheter Foley"
+      ],
+      "consumable": true,
+      "iss_qty_available": 2.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "consumable_supply",
+      "unit_mass_g": 34.0,
+      "unit_volume_cm3": 75.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "urine_catheter_short": {
+      "resource_id": "urine_catheter_short",
+      "canonical_name": "Urine Catheter Short",
+      "norm_key": "urine catheter short",
+      "raw_aliases": [
+        "Urine Catheter Short"
+      ],
+      "consumable": true,
+      "iss_qty_available": 10.0,
+      "therapeutic_class": "urinary_catheter",
+      "alternative_resource_ids": [
+        "urine_catheter_straight"
+      ],
+      "category": "consumable_supply",
+      "unit_mass_g": 20.0,
+      "unit_volume_cm3": 52.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "urine_catheter_straight": {
+      "resource_id": "urine_catheter_straight",
+      "canonical_name": "Urine Catheter Straight",
+      "norm_key": "urine catheter straight",
+      "raw_aliases": [
+        "Urine Catheter Straight"
+      ],
+      "consumable": true,
+      "iss_qty_available": 2.0,
+      "therapeutic_class": "urinary_catheter",
+      "alternative_resource_ids": [
+        "urine_catheter_short"
+      ],
+      "category": "consumable_supply",
+      "unit_mass_g": 20.0,
+      "unit_volume_cm3": 52.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "urine_chemstrips": {
+      "resource_id": "urine_chemstrips",
+      "canonical_name": "Urine chemstrips",
+      "norm_key": "urine chemstrips",
+      "raw_aliases": [
+        "Urine chemstrips"
+      ],
+      "consumable": true,
+      "iss_qty_available": 10.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "consumable_supply",
+      "unit_mass_g": 2.5,
+      "unit_volume_cm3": 7.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "urine_color_chart": {
+      "resource_id": "urine_color_chart",
+      "canonical_name": "Urine Color Chart",
+      "norm_key": "urine color chart",
+      "raw_aliases": [
+        "Urine Color Chart"
+      ],
+      "consumable": false,
+      "iss_qty_available": 1.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "diagnostic_device",
+      "unit_mass_g": 8.0,
+      "unit_volume_cm3": 12.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "valacyclovir_1_gm_tablet": {
+      "resource_id": "valacyclovir_1_gm_tablet",
+      "canonical_name": "Valacyclovir 1 gm tablet",
+      "norm_key": "valacyclovir 1 gm tablet",
+      "raw_aliases": [
+        "Valacyclovir 1 gm tablet"
+      ],
+      "consumable": true,
+      "iss_qty_available": 60.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "medication_injectable",
+      "unit_mass_g": 15.0,
+      "unit_volume_cm3": 24.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": true,
+        "pack": "Oral Pack",
+        "drug_class": "Antiviral",
+        "medication_name_2023": "Valacyclovir (Valtrex) 1 g Tablet",
+        "shelf_life_min_months": 12,
+        "shelf_life_max_months": 36,
+        "status_vs_imm2020": "matched",
+        "updated_note": ""
+      }
+    },
+    "valium_diazepam_5_mg_ml_2_ml_syringe": {
+      "resource_id": "valium_diazepam_5_mg_ml_2_ml_syringe",
+      "canonical_name": "Valium (Diazepam) 5 mg/mL, 2 mL syringe",
+      "norm_key": "valium (diazepam) 5 mg/ml, 2 ml syringe",
+      "raw_aliases": [
+        "Valium (Diazepam) 5 mg/mL, 2 mL syringe",
+        "Valium (Diazepam) 5 mg/mL, 2 mL syringe ",
+        "Valium (Diazepam) 5 mg/mL, 2 mL syringe \n"
+      ],
+      "consumable": true,
+      "iss_qty_available": 2.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "medication_injectable",
+      "unit_mass_g": 15.0,
+      "unit_volume_cm3": 24.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": true,
+        "pack": "Topical & Injectable Pack",
+        "drug_class": "Behavioral Health",
+        "medication_name_2023": "Diazepam (Valium) 5 mg/mL, 2 mL Syringe",
+        "shelf_life_min_months": 24,
+        "shelf_life_max_months": 36,
+        "status_vs_imm2020": "matched",
+        "updated_note": ""
+      }
+    },
+    "variable_oxygen_system": {
+      "resource_id": "variable_oxygen_system",
+      "canonical_name": "Variable Oxygen System",
+      "norm_key": "variable oxygen system",
+      "raw_aliases": [
+        "Variable Oxygen System"
+      ],
+      "consumable": false,
+      "iss_qty_available": 1.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "airway_trauma_hardware",
+      "unit_mass_g": 720.0,
+      "unit_volume_cm3": 1250.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "vicodin_hp_hydrocodone_acetaminophen_hp_10_mg_660_mg": {
+      "resource_id": "vicodin_hp_hydrocodone_acetaminophen_hp_10_mg_660_mg",
+      "canonical_name": "Vicodin HP (Hydrocodone/ Acetaminophen HP) 10 mg/660 mg",
+      "norm_key": "vicodin hp (hydrocodone/ acetaminophen hp) 10 mg/660 mg",
+      "raw_aliases": [
+        "Vicodin HP (Hydrocodone/ Acetaminophen HP) 10 mg/660 mg",
+        "Vicodin HP (Hydrocodone/ Acetaminophen HP) 10 mg/660 mg ",
+        "Vicodin HP (Hydrocodone/ Acetaminophen HP) 10 mg/660 mg \n"
+      ],
+      "consumable": true,
+      "iss_qty_available": 30.0,
+      "therapeutic_class": "opioid_analgesic",
+      "alternative_resource_ids": [
+        "dilaudid_hydromorphone_2mg_ml_1ml_syringe",
+        "toradol_ketorolac_30mg_ml_2ml_single_dose_vial"
+      ],
+      "category": "medication_oral",
+      "unit_mass_g": 0.9,
+      "unit_volume_cm3": 1.4,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": true,
+        "pack": "Oral Pack",
+        "drug_class": "Pain Reliever",
+        "medication_name_2023": "Hydrocodone/Acetaminophen (Vicodin HP) 10 mg/300 mg Tablet",
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "strength_updated",
+        "updated_note": "Updated from 10/660 mg in legacy IMM to 10/300 mg (FDA APAP limit)"
+      }
+    },
+    "vos_intubated_patient_hardware_ventilator_respirator": {
+      "resource_id": "vos_intubated_patient_hardware_ventilator_respirator",
+      "canonical_name": "VOS Intubated Patient Hardware (Ventilator/Respirator)",
+      "norm_key": "vos intubated patient hardware (ventilator/respirator)",
+      "raw_aliases": [
+        "VOS Intubated Patient Hardware\n(Ventilator/Respirator) ",
+        "VOS Intubated Patient Hardware (Ventilator/Respirator)",
+        "VOS Intubated Patient Hardware (Ventilator/Respirator) ",
+        "VOS Intubated Patient Hardware (Ventilator/Respirator) \n"
+      ],
+      "consumable": false,
+      "iss_qty_available": 1.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "airway_trauma_hardware",
+      "unit_mass_g": 1400.0,
+      "unit_volume_cm3": 2200.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "water": {
+      "resource_id": "water",
+      "canonical_name": "Water",
+      "norm_key": "water",
+      "raw_aliases": [
+        "Water"
+      ],
+      "consumable": false,
+      "iss_qty_available": 1.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "iv_fluid_supply",
+      "unit_mass_g": 240.0,
+      "unit_volume_cm3": 250.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    },
+    "zantac_ranitidine_150_mg": {
+      "resource_id": "zantac_ranitidine_150_mg",
+      "canonical_name": "Zantac (Ranitidine) 150 mg",
+      "norm_key": "zantac (ranitidine) 150 mg",
+      "raw_aliases": [
+        "Zantac (Ranitidine) 150 mg"
+      ],
+      "consumable": true,
+      "iss_qty_available": 60.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "medication_oral",
+      "unit_mass_g": 0.9,
+      "unit_volume_cm3": 1.4,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": true,
+        "pack": "Oral Pack",
+        "drug_class": "Stomach",
+        "medication_name_2023": "Famotidine (Pepcid) 20 mg Tablet",
+        "shelf_life_min_months": 12,
+        "shelf_life_max_months": 36,
+        "status_vs_imm2020": "substituted_in_2023",
+        "updated_note": "H2 blocker update: Famotidine replaced Ranitidine (Zantac) post-2020"
+      }
+    },
+    "ziprasidone_geodon_20mg_ml": {
+      "resource_id": "ziprasidone_geodon_20mg_ml",
+      "canonical_name": "Ziprasidone (Geodon 20mg/mL)",
+      "norm_key": "ziprasidone (geodon 20mg/ml)",
+      "raw_aliases": [
+        "Ziprasidone (Geodon 20mg/mL)"
+      ],
+      "consumable": true,
+      "iss_qty_available": 2.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "medication_injectable",
+      "unit_mass_g": 15.0,
+      "unit_volume_cm3": 24.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": true,
+        "pack": "Topical & Injectable Pack",
+        "drug_class": "Behavioral Health",
+        "medication_name_2023": "Ziprasidone (Geodon) 20 mg/mL, 1.2 mL Single-Dose Vial",
+        "shelf_life_min_months": 24,
+        "shelf_life_max_months": 24,
+        "status_vs_imm2020": "matched",
+        "updated_note": "24m max expiry"
+      }
+    },
+    "zithromax_azithromycin_250_mg": {
+      "resource_id": "zithromax_azithromycin_250_mg",
+      "canonical_name": "Zithromax (Azithromycin) 250 mg",
+      "norm_key": "zithromax (azithromycin) 250 mg",
+      "raw_aliases": [
+        "Zithromax (Azithromycin) 250 mg"
+      ],
+      "consumable": true,
+      "iss_qty_available": 18.0,
+      "therapeutic_class": "broad_spectrum_oral_abx",
+      "alternative_resource_ids": [
+        "bactrim_ds_sulfamethoxazole_trimethoprim_800_mg_160_mg_tablet",
+        "levaquin_levofloxacin_500mg",
+        "amoxicillin_500_mg_capsule",
+        "cleocin_clindamycin_300mg"
+      ],
+      "category": "medication_oral",
+      "unit_mass_g": 0.9,
+      "unit_volume_cm3": 1.4,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": true,
+        "pack": "Oral Pack",
+        "drug_class": "Antibiotic",
+        "medication_name_2023": "Azithromycin (Zithromax) 250 mg Tablet",
+        "shelf_life_min_months": 36,
+        "shelf_life_max_months": 60,
+        "status_vs_imm2020": "matched",
+        "updated_note": ""
+      }
+    },
+    "zofran_ondansetron_8_mg_tablet": {
+      "resource_id": "zofran_ondansetron_8_mg_tablet",
+      "canonical_name": "Zofran (Ondansetron) 8 mg tablet",
+      "norm_key": "zofran (ondansetron) 8 mg tablet",
+      "raw_aliases": [
+        "Zofran (Ondansetron) 8 mg tablet",
+        "Zofran (Ondansetron) 8 mg tablet "
+      ],
+      "consumable": true,
+      "iss_qty_available": 30.0,
+      "therapeutic_class": "antiemetic",
+      "alternative_resource_ids": [
+        "phenergan_promethazine_tablet_25_mg",
+        "promethazine_phenergan_25mg_ml_1_ml_injectable"
+      ],
+      "category": "medication_oral",
+      "unit_mass_g": 0.9,
+      "unit_volume_cm3": 1.4,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": true,
+        "pack": "Oral Pack",
+        "drug_class": "Motion Sickness",
+        "medication_name_2023": "Ondansetron (Zofran ODT) 8 mg Tablet",
+        "shelf_life_min_months": 24,
+        "shelf_life_max_months": 60,
+        "status_vs_imm2020": "matched",
+        "updated_note": ""
+      }
+    },
+    "zoloft_sertraline_50_mg": {
+      "resource_id": "zoloft_sertraline_50_mg",
+      "canonical_name": "Zoloft (Sertraline) 50 mg",
+      "norm_key": "zoloft (sertraline) 50 mg",
+      "raw_aliases": [
+        "Zoloft (Sertraline) 50 mg"
+      ],
+      "consumable": true,
+      "iss_qty_available": 60.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "medication_oral",
+      "unit_mass_g": 0.9,
+      "unit_volume_cm3": 1.4,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": true,
+        "pack": "Oral Pack",
+        "drug_class": "Behavioral Health",
+        "medication_name_2023": "Sertraline (Zoloft) 50 mg Tablet",
+        "shelf_life_min_months": 24,
+        "shelf_life_max_months": 60,
+        "status_vs_imm2020": "matched",
+        "updated_note": ""
+      }
+    },
+    "zolpidem_ambien_5mg_tablet": {
+      "resource_id": "zolpidem_ambien_5mg_tablet",
+      "canonical_name": "Zolpidem (Ambien) 5mg tablet",
+      "norm_key": "zolpidem (ambien) 5mg tablet",
+      "raw_aliases": [
+        "Zolpidem (Ambien) 5mg tablet"
+      ],
+      "consumable": true,
+      "iss_qty_available": 200.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "category": "medication_oral",
+      "unit_mass_g": 0.9,
+      "unit_volume_cm3": 1.4,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": true,
+        "pack": "Convenience Pack",
+        "drug_class": "Sleep",
+        "medication_name_2023": "Zolpidem (Ambien) 5 mg Tablet",
+        "shelf_life_min_months": 24,
+        "shelf_life_max_months": 36,
+        "status_vs_imm2020": "matched",
+        "updated_note": ""
+      }
+    },
+    "temporary_tooth_filling": {
+      "resource_id": "temporary_tooth_filling",
+      "canonical_name": "Temporary tooth filling",
+      "norm_key": "temporary tooth filling",
+      "raw_aliases": [
+        "TEMPORARY TOOTH FILLING"
+      ],
+      "consumable": true,
+      "iss_qty_available": 6.0,
+      "therapeutic_class": null,
+      "alternative_resource_ids": [],
+      "source": "reconstructed_from_S403",
+      "category": "dental_hardware",
+      "unit_mass_g": 16.0,
+      "unit_volume_cm3": 22.0,
+      "mass_vol_provenance": "estimated_calibrated_orion_s406_s417",
+      "formulary_2023": {
+        "in_2023_iss": false,
+        "pack": null,
+        "drug_class": null,
+        "medication_name_2023": null,
+        "shelf_life_min_months": null,
+        "shelf_life_max_months": null,
+        "status_vs_imm2020": "hardware_or_non_drug_supply",
+        "updated_note": ""
+      }
+    }
+  }
+}

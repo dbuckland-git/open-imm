@@ -1,0 +1,169 @@
+{
+  "imm100": {
+    "legacy_pdfs_parsed": 99,
+    "zero_parse_failures": true,
+    "reconstructed_100th_condition": "dental_filling_loss",
+    "missing_legacy_pdf_finding": "dental-filling-loss-cliff.pdf is absent from the public legacy CliFF PDF set, but appears in S-20180521-403 Tables 7-8 and Appendix B plus Ranking PDF (rate=0.005113/PY).",
+    "category_counts": {
+      "Injury/Trauma": 28,
+      "Medical": 63,
+      "Environmental": 9
+    },
+    "raw_resource_strings": 235,
+    "canonical_resources": 199,
+    "iss_qty_discrepancies_count": 10,
+    "iss_qty_discrepancies": [
+      {
+        "resource_id": "afrin_oxymetazoline_0_05_15ml_bottle",
+        "canonical_name": "Afrin (Oxymetazoline) 0.05% 15mL bottle",
+        "observed_iss_qtys": {
+          "10.0": 2,
+          "12.0": 1
+        },
+        "resolved_iss_qty": 10.0
+      },
+      {
+        "resource_id": "bacitracin_500_units_gm_28_gm_tube",
+        "canonical_name": "Bacitracin 500 units/gm. 28 gm tube",
+        "observed_iss_qtys": {
+          "1.0": 3,
+          "34.0": 2
+        },
+        "resolved_iss_qty": 1.0
+      },
+      {
+        "resource_id": "bandaid_strip",
+        "canonical_name": "Bandaid strip",
+        "observed_iss_qtys": {
+          "20.0": 4,
+          "10.0": 1
+        },
+        "resolved_iss_qty": 20.0
+      },
+      {
+        "resource_id": "dermabond_applicator_0_5ml",
+        "canonical_name": "Dermabond applicator 0.5mL",
+        "observed_iss_qtys": {
+          "4.0": 1,
+          "2.0": 1
+        },
+        "resolved_iss_qty": 4.0
+      },
+      {
+        "resource_id": "endotracheal_tube_7_0_8_0",
+        "canonical_name": "Endotracheal Tube 7.0/8.0",
+        "observed_iss_qtys": {
+          "4.0": 10,
+          "1.0": 1
+        },
+        "resolved_iss_qty": 4.0
+      },
+      {
+        "resource_id": "ketamine_50_mg_ml_10_ml_multi_dose_vial",
+        "canonical_name": "Ketamine 50 mg/mL, 10 mL multi dose vial",
+        "observed_iss_qtys": {
+          "6.0": 10,
+          "2.0": 1
+        },
+        "resolved_iss_qty": 6.0
+      },
+      {
+        "resource_id": "levaquin_levofloxacin_500mg",
+        "canonical_name": "Levaquin (levofloxacin) 500mg",
+        "observed_iss_qtys": {
+          "50.0": 2,
+          "30.0": 1
+        },
+        "resolved_iss_qty": 50.0
+      },
+      {
+        "resource_id": "motrin_ibuprofen_400mg",
+        "canonical_name": "Motrin (Ibuprofen) 400mg",
+        "observed_iss_qtys": {
+          "500.0": 16,
+          "400.0": 14
+        },
+        "resolved_iss_qty": 500.0
+      },
+      {
+        "resource_id": "sudafed_12_hour_pseudoephedrine_120_mg",
+        "canonical_name": "Sudafed 12 Hour (Pseudoephedrine) 120 mg",
+        "observed_iss_qtys": {
+          "100.0": 1,
+          "125.0": 2
+        },
+        "resolved_iss_qty": 125.0
+      },
+      {
+        "resource_id": "tylenol_acetaminophen_325_mg",
+        "canonical_name": "Tylenol (Acetaminophen) 325 mg",
+        "observed_iss_qtys": {
+          "150.0": 21,
+          "250.0": 11
+        },
+        "resolved_iss_qty": 150.0
+      }
+    ],
+    "consumable_discrepancies": [
+      {
+        "resource_id": "endotracheal_tube_7_0_8_0",
+        "canonical_name": "Endotracheal Tube 7.0/8.0",
+        "observed_consumable": {
+          "True": 10,
+          "False": 1
+        },
+        "resolved_consumable": true
+      },
+      {
+        "resource_id": "medical_tape",
+        "canonical_name": "Medical Tape",
+        "observed_consumable": {
+          "True": 36,
+          "False": 1
+        },
+        "resolved_consumable": true
+      }
+    ]
+  },
+  "impact119": {
+    "pdfs_parsed": 118,
+    "zero_parse_failures": true,
+    "timeline_table_matched": 117,
+    "pdf_only_complete": [
+      "eva-related-decompression-sickness-cliff-2023.pdf"
+    ],
+    "crosswalk_summary": {
+      "exact_slug": 30,
+      "split_or_renamed": 62,
+      "new_in_2023": 26
+    },
+    "new_in_2023_conditions": [
+      "bhp_adjustment_disorder",
+      "bhp_grief_reaction",
+      "burn_chemical_skin",
+      "cerumen_impaction",
+      "dust_exposure_lunar_eva_habitat",
+      "dust_exposure_lunar_surface_eva",
+      "ebullism",
+      "eva_related_dehydration",
+      "eva_related_hand_injury",
+      "eva_related_heat_illness",
+      "eva_related_shoulder_injury",
+      "eva_related_suit_contact_injury",
+      "fracture_arm",
+      "fracture_cervical_spine",
+      "fracture_hand",
+      "gravity_well_entry_motion_sickness",
+      "gravity_well_entry_sensorimotor_neurovestibular_disturbance",
+      "gravity_well_orthostatic_intolerance",
+      "neuropathy_central_impingement_related",
+      "pregnancy",
+      "pregnancy_risk",
+      "respiratory_failure",
+      "tendinopathy_enthesopathy_bursitis_over_use_injuries_lower_extremity",
+      "tendinopathy_enthesopathy_bursitis_over_use_injuries_upper_extremity",
+      "toxic_dermal_exposure",
+      "venous_thromboembolism"
+    ]
+  }
+}

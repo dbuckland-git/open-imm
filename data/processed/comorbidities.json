@@ -1,0 +1,1028 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "count": 18,
+    "total_condition_links": 64,
+    "categories": [
+      "Cardiovascular",
+      "Demographic/Age",
+      "Dental/Ophthalmic",
+      "Gastrointestinal",
+      "Musculoskeletal",
+      "Neurologic/Behavioral",
+      "Renal/Urologic",
+      "Respiratory"
+    ],
+    "description": "Structured Commercial Spaceflight Participant Comorbidity & Demographic Checklist for Open-IMM."
+  },
+  "comorbidities": [
+    {
+      "id": "age_50_59",
+      "name": "Age 50\u201359 Years (vs. NASA ~44 yr Baseline)",
+      "category": "Demographic/Age",
+      "description": "Applies age-stratified cardiovascular, urologic, GI, and ophthalmic risk elevation relative to NASA's ~44-year astronaut cohort (Hamilton 2005; Framingham/ARIC).",
+      "clinical_screening_note": "NASA active astronaut mean age ~44.5 +/- 5.6 yr; typical commercial Orbital/Suborbital tourists range 45\u201365.",
+      "nasa_attribute_flag": null,
+      "effects": [
+        {
+          "condition_id_imm100": "angina_myocardial_infarction",
+          "condition_id_impact119": "acute_coronary_syndrome",
+          "adjustment_type": "relative_risk_multiplier",
+          "value": 2.1,
+          "uncertainty_range": [
+            1.6,
+            2.8
+          ],
+          "citation": "Framingham / ACC-AHA Pooled Cohort Equations (age 55 vs 44)",
+          "evidence_tier": "Tier 2 - Epidemiological Cohort",
+          "notes": ""
+        },
+        {
+          "condition_id_imm100": "atrial_fibrillation_atrial_flutter",
+          "condition_id_impact119": "atrial_fibrillation_atrial_flutter",
+          "adjustment_type": "relative_risk_multiplier",
+          "value": 2.3,
+          "uncertainty_range": [
+            1.7,
+            3.1
+          ],
+          "citation": "Schnabel et al. 2009, Framingham AFib age hazard",
+          "evidence_tier": "Tier 2 - Epidemiological Cohort",
+          "notes": ""
+        },
+        {
+          "condition_id_imm100": "stroke_cerebrovascular_accident",
+          "condition_id_impact119": "cerebrovascular_accident",
+          "adjustment_type": "relative_risk_multiplier",
+          "value": 2.0,
+          "uncertainty_range": [
+            1.5,
+            2.7
+          ],
+          "citation": "Wolf et al. 1991 / AHA Heart & Stroke Statistics",
+          "evidence_tier": "Tier 2 - Epidemiological Cohort",
+          "notes": ""
+        },
+        {
+          "condition_id_imm100": "acute_diverticulitis",
+          "condition_id_impact119": "diverticulitis_acute",
+          "adjustment_type": "relative_risk_multiplier",
+          "value": 1.8,
+          "uncertainty_range": [
+            1.3,
+            2.4
+          ],
+          "citation": "Wheat & Strate 2016, Clin Gastroenterol Hepatol",
+          "evidence_tier": "Tier 2 - Epidemiological Cohort",
+          "notes": ""
+        },
+        {
+          "condition_id_imm100": "nephrolithiasis",
+          "condition_id_impact119": "nephrolithiasis",
+          "adjustment_type": "relative_risk_multiplier",
+          "value": 1.35,
+          "uncertainty_range": [
+            1.1,
+            1.6
+          ],
+          "citation": "Scales et al. 2012, NHANES kidney stone prevalence by decade",
+          "evidence_tier": "Tier 2 - Epidemiological Cohort",
+          "notes": ""
+        },
+        {
+          "condition_id_imm100": "acute_angle_closure_glaucoma",
+          "condition_id_impact119": "glaucoma_acute_angle_closure",
+          "adjustment_type": "relative_risk_multiplier",
+          "value": 2.2,
+          "uncertainty_range": [
+            1.5,
+            3.2
+          ],
+          "citation": "Day et al. 2012, AACG incidence rises exponentially >50y",
+          "evidence_tier": "Tier 2 - Epidemiological Cohort",
+          "notes": ""
+        },
+        {
+          "condition_id_imm100": "urinary_retention_space_adaptation",
+          "condition_id_impact119": "space_adaptation_urinary_retention",
+          "adjustment_type": "relative_risk_multiplier",
+          "value": 1.6,
+          "uncertainty_range": [
+            1.2,
+            2.1
+          ],
+          "citation": "Jacobsen et al. 1997, Olmsted County AUR age curve",
+          "evidence_tier": "Tier 2 - Epidemiological Cohort",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "id": "age_60_69",
+      "name": "Age 60\u201369 Years (Mature Commercial Passenger)",
+      "category": "Demographic/Age",
+      "description": "Models older commercial spaceflight participants (age 60\u201369) with substantially higher baseline cardiovascular, cerebrovascular, AFib, biliary, diverticular, and fracture incidence.",
+      "clinical_screening_note": "If selected alongside age_50_59 in a UI, age bracket should act cleanly or stack cautiously; reflects ~15\u201325 yr shift above NASA mean.",
+      "nasa_attribute_flag": null,
+      "effects": [
+        {
+          "condition_id_imm100": "angina_myocardial_infarction",
+          "condition_id_impact119": "acute_coronary_syndrome",
+          "adjustment_type": "relative_risk_multiplier",
+          "value": 4.2,
+          "uncertainty_range": [
+            3.0,
+            5.8
+          ],
+          "citation": "ACC/AHA ASCVD 10-yr risk scaling age 65 vs 44",
+          "evidence_tier": "Tier 2 - Epidemiological Cohort",
+          "notes": ""
+        },
+        {
+          "condition_id_imm100": "cardiogenic_shock_secondary_to_myocardial_infarction",
+          "condition_id_impact119": "shock_cardiogenic",
+          "adjustment_type": "relative_risk_multiplier",
+          "value": 4.2,
+          "uncertainty_range": [
+            3.0,
+            5.8
+          ],
+          "citation": "Proportional to AMI risk increase age 65 vs 44",
+          "evidence_tier": "Tier 2 - Epidemiological Cohort",
+          "notes": ""
+        },
+        {
+          "condition_id_imm100": "atrial_fibrillation_atrial_flutter",
+          "condition_id_impact119": "atrial_fibrillation_atrial_flutter",
+          "adjustment_type": "relative_risk_multiplier",
+          "value": 5.0,
+          "uncertainty_range": [
+            3.5,
+            7.0
+          ],
+          "citation": "FHS / Rotterdam Study AFib incidence 60-69 vs 40-49",
+          "evidence_tier": "Tier 2 - Epidemiological Cohort",
+          "notes": ""
+        },
+        {
+          "condition_id_imm100": "stroke_cerebrovascular_accident",
+          "condition_id_impact119": "cerebrovascular_accident",
+          "adjustment_type": "relative_risk_multiplier",
+          "value": 4.1,
+          "uncertainty_range": [
+            2.9,
+            5.6
+          ],
+          "citation": "AHA Stroke incidence doubling each decade >55",
+          "evidence_tier": "Tier 2 - Epidemiological Cohort",
+          "notes": ""
+        },
+        {
+          "condition_id_imm100": "acute_diverticulitis",
+          "condition_id_impact119": "diverticulitis_acute",
+          "adjustment_type": "relative_risk_multiplier",
+          "value": 3.1,
+          "uncertainty_range": [
+            2.2,
+            4.3
+          ],
+          "citation": "Bharucha et al. 2015, Rochester Epidemiology Project",
+          "evidence_tier": "Tier 2 - Epidemiological Cohort",
+          "notes": ""
+        },
+        {
+          "condition_id_imm100": "acute_cholecystitis_biliary_colic",
+          "condition_id_impact119": "cholelithiasis_biliary_colic_acute",
+          "adjustment_type": "relative_risk_multiplier",
+          "value": 1.8,
+          "uncertainty_range": [
+            1.3,
+            2.4
+          ],
+          "citation": "Everhart et al. 1999, NHANES gallbladder disease by age",
+          "evidence_tier": "Tier 2 - Epidemiological Cohort",
+          "notes": ""
+        },
+        {
+          "condition_id_imm100": "hip_proximal_femur_fracture",
+          "condition_id_impact119": "fracture_femur",
+          "adjustment_type": "relative_risk_multiplier",
+          "value": 3.0,
+          "uncertainty_range": [
+            2.0,
+            4.5
+          ],
+          "citation": "Burge et al. 2007, JBMR US fracture incidence by age",
+          "evidence_tier": "Tier 2 - Epidemiological Cohort",
+          "notes": ""
+        },
+        {
+          "condition_id_imm100": "wrist_fracture",
+          "condition_id_impact119": "fracture_wrist",
+          "adjustment_type": "relative_risk_multiplier",
+          "value": 1.9,
+          "uncertainty_range": [
+            1.4,
+            2.6
+          ],
+          "citation": "Owen et al. 1982 / Burge et al. 2007 distal radius rate",
+          "evidence_tier": "Tier 2 - Epidemiological Cohort",
+          "notes": ""
+        },
+        {
+          "condition_id_imm100": "acute_prostatitis",
+          "condition_id_impact119": "prostatitis_acute",
+          "adjustment_type": "relative_risk_multiplier",
+          "value": 1.8,
+          "uncertainty_range": [
+            1.3,
+            2.5
+          ],
+          "citation": "Clemens et al. 2005 (IMM CliFF source cohort age gradient)",
+          "evidence_tier": "Tier 2 - Epidemiological Cohort",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "id": "elevated_cac_1_99",
+      "name": "Elevated Coronary Artery Calcium (CAC 1\u201399)",
+      "category": "Cardiovascular",
+      "description": "Mild-to-moderate coronary plaque burden; maps directly to NASA IMM's native CAC>0 stratum on Sudden Cardiac Arrest (6.67x vs CAC=0) plus modest ACS risk elevation.",
+      "clinical_screening_note": "NASA MED Vol A flags CAC > 0 for Cardiology special consideration; commercial flyers frequently waive with CAC 1\u201399 and negative stress test.",
+      "nasa_attribute_flag": "cac",
+      "effects": [
+        {
+          "condition_id_imm100": "sudden_cardiac_arrest",
+          "condition_id_impact119": "sudden_cardiac_arrest",
+          "adjustment_type": "nasa_stratum",
+          "value": {
+            "cac": true
+          },
+          "uncertainty_range": null,
+          "citation": "NASA IMM SCA CliFF (Gillis DB 2012; 1.0E-4 vs 1.5E-5 / PY)",
+          "evidence_tier": "Tier 1 - NASA IMM Native Stratum",
+          "notes": ""
+        },
+        {
+          "condition_id_imm100": "angina_myocardial_infarction",
+          "condition_id_impact119": "acute_coronary_syndrome",
+          "adjustment_type": "relative_risk_multiplier",
+          "value": 2.2,
+          "uncertainty_range": [
+            1.6,
+            3.1
+          ],
+          "citation": "Detrano et al. 2008, MESA study NEJM (CAC 1-100 HR ~2.2-3.6 for CHD)",
+          "evidence_tier": "Tier 2 - Prospective Cohort (MESA)",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "id": "elevated_cac_100_plus",
+      "name": "Moderate-High Coronary Artery Calcium (CAC >= 100)",
+      "category": "Cardiovascular",
+      "description": "Significant coronary atherosclerosis typically disqualifying for career NASA astronauts but observed in screened commercial applicants; markedly elevates ACS, SCA, and AFib risks.",
+      "clinical_screening_note": "MESA shows HR ~7.7 for major coronary events at CAC 101\u2013300 and HR ~9.7 at CAC > 300 vs CAC=0.",
+      "nasa_attribute_flag": "cac",
+      "effects": [
+        {
+          "condition_id_imm100": "sudden_cardiac_arrest",
+          "condition_id_impact119": "sudden_cardiac_arrest",
+          "adjustment_type": "override_rate_per_py",
+          "value": 0.00075,
+          "uncertainty_range": [
+            0.0004,
+            0.0012
+          ],
+          "citation": "LaMonte et al. 2005 / Gillis 2012 (50% of ~1.5E-3 CHD rate for CAC>=100)",
+          "evidence_tier": "Tier 2 - Prospective Cohort",
+          "notes": ""
+        },
+        {
+          "condition_id_imm100": "angina_myocardial_infarction",
+          "condition_id_impact119": "acute_coronary_syndrome",
+          "adjustment_type": "relative_risk_multiplier",
+          "value": 5.5,
+          "uncertainty_range": [
+            3.8,
+            7.8
+          ],
+          "citation": "Detrano et al. 2008 MESA NEJM (CAC>=100 vs asymptomatic NASA baseline)",
+          "evidence_tier": "Tier 2 - Prospective Cohort (MESA)",
+          "notes": ""
+        },
+        {
+          "condition_id_imm100": "cardiogenic_shock_secondary_to_myocardial_infarction",
+          "condition_id_impact119": "shock_cardiogenic",
+          "adjustment_type": "relative_risk_multiplier",
+          "value": 5.5,
+          "uncertainty_range": [
+            3.8,
+            7.8
+          ],
+          "citation": "Proportional to AMI incidence increase under CAC>=100",
+          "evidence_tier": "Tier 2 - Prospective Cohort",
+          "notes": ""
+        },
+        {
+          "condition_id_imm100": "atrial_fibrillation_atrial_flutter",
+          "condition_id_impact119": "atrial_fibrillation_atrial_flutter",
+          "adjustment_type": "relative_risk_multiplier",
+          "value": 2.0,
+          "uncertainty_range": [
+            1.4,
+            2.8
+          ],
+          "citation": "O'Neal et al. 2014 MESA (CAC >= 100 AFib HR 1.8-2.1)",
+          "evidence_tier": "Tier 2 - Prospective Cohort (MESA)",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "id": "hypertension_controlled",
+      "name": "Controlled Essential Hypertension",
+      "category": "Cardiovascular",
+      "description": "Medically managed hypertension (~130\u2013140/80\u201390 mmHg); microgravity fluid shifts and medication gaps elevate HTN exacerbation, epistaxis, AFib, stroke, and ACS risk.",
+      "clinical_screening_note": "Note IMM-100 models hypertension exacerbation directly; IMPACT-119 tracks secondary cardiovascular & cerebrovascular sequelae.",
+      "nasa_attribute_flag": null,
+      "effects": [
+        {
+          "condition_id_imm100": "hypertension",
+          "condition_id_impact119": null,
+          "adjustment_type": "relative_risk_multiplier",
+          "value": 4.0,
+          "uncertainty_range": [
+            2.5,
+            6.0
+          ],
+          "citation": "Lawes et al. 2008 / ISS cardiovascular deconditioning & fluid-shift BP lability",
+          "evidence_tier": "Tier 2 - Clinical Meta-analysis",
+          "notes": ""
+        },
+        {
+          "condition_id_imm100": "stroke_cerebrovascular_accident",
+          "condition_id_impact119": "cerebrovascular_accident",
+          "adjustment_type": "relative_risk_multiplier",
+          "value": 2.2,
+          "uncertainty_range": [
+            1.7,
+            2.9
+          ],
+          "citation": "Lewington et al. 2002 Lancet (+20 mmHg SBP -> ~2x stroke mortality/events)",
+          "evidence_tier": "Tier 2 - Clinical Meta-analysis",
+          "notes": ""
+        },
+        {
+          "condition_id_imm100": "angina_myocardial_infarction",
+          "condition_id_impact119": "acute_coronary_syndrome",
+          "adjustment_type": "relative_risk_multiplier",
+          "value": 1.7,
+          "uncertainty_range": [
+            1.4,
+            2.1
+          ],
+          "citation": "Lewington et al. 2002 Lancet; INTERHEART HTN OR ~1.9",
+          "evidence_tier": "Tier 2 - Clinical Meta-analysis",
+          "notes": ""
+        },
+        {
+          "condition_id_imm100": "atrial_fibrillation_atrial_flutter",
+          "condition_id_impact119": "atrial_fibrillation_atrial_flutter",
+          "adjustment_type": "relative_risk_multiplier",
+          "value": 1.7,
+          "uncertainty_range": [
+            1.4,
+            2.1
+          ],
+          "citation": "Allan et al. / Framingham AFib risk score (treated HTN)",
+          "evidence_tier": "Tier 2 - Epidemiological Cohort",
+          "notes": ""
+        },
+        {
+          "condition_id_imm100": "nose_bleed_space_adaptation",
+          "condition_id_impact119": "epistaxis",
+          "adjustment_type": "relative_risk_multiplier",
+          "value": 1.6,
+          "uncertainty_range": [
+            1.2,
+            2.2
+          ],
+          "citation": "Abrich et al. 2014 epistaxis & systemic hypertension association",
+          "evidence_tier": "Tier 3 - Clinical Case-Control",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "id": "history_nephrolithiasis",
+      "name": "Prior History of Nephrolithiasis (Kidney Stones)",
+      "category": "Renal/Urologic",
+      "description": "Previous renal calculus strongly predicts in-flight recurrence, compounded by microgravity hypercalciuria, bone resorption, and lower urine volumes (~10% EVAC driver on ISS!).",
+      "clinical_screening_note": "5-year terrestrial recurrence ~35-50% (~0.08/PY vs ~0.004/PY NASA baseline -> ~10x RR conservatively capped for short pre-flight clearance).",
+      "nasa_attribute_flag": null,
+      "effects": [
+        {
+          "condition_id_imm100": "nephrolithiasis",
+          "condition_id_impact119": "nephrolithiasis",
+          "adjustment_type": "relative_risk_multiplier",
+          "value": 8.0,
+          "uncertainty_range": [
+            5.0,
+            12.0
+          ],
+          "citation": "Pietrow et al. 2003 / Rule et al. 2014 ROKS recurrence ~6-10%/yr vs ~0.004/PY spaceflight mean; Sibonga/Whitson microgravity stone risk",
+          "evidence_tier": "Tier 2 - Spaceflight/Clinical Evidence",
+          "notes": ""
+        },
+        {
+          "condition_id_imm100": "urinary_tract_infection",
+          "condition_id_impact119": "urinary_tract_infection",
+          "adjustment_type": "relative_risk_multiplier",
+          "value": 1.5,
+          "uncertainty_range": [
+            1.2,
+            2.0
+          ],
+          "citation": "Stasis & stone-associated bacteriuria secondary risk",
+          "evidence_tier": "Tier 3 - Clinical Association",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "id": "asymptomatic_gallstones",
+      "name": "Known Asymptomatic Cholelithiasis (Gallstones)",
+      "category": "Gastrointestinal",
+      "description": "Ultrasonographic gallstones carry ~1\u20134% annual progression to biliary colic or acute cholecystitis (~10\u201325x vs screened stone-free astronaut baseline) plus biliary pancreatitis risk.",
+      "clinical_screening_note": "Ultrasonography is routine in commercial high-tier flight physicals; prophylactic cholecystectomy is debated terrestrially.",
+      "nasa_attribute_flag": null,
+      "effects": [
+        {
+          "condition_id_imm100": "acute_cholecystitis_biliary_colic",
+          "condition_id_impact119": "cholelithiasis_biliary_colic_acute",
+          "adjustment_type": "override_rate_per_py",
+          "value": 0.015,
+          "uncertainty_range": [
+            0.008,
+            0.03
+          ],
+          "citation": "Gracie & Ransohoff 1982 / Shabanzadeh 2016: ~1-2%/yr symptomatic biliary transition in asymptomatic cholelithiasis",
+          "evidence_tier": "Tier 2 - Natural History Cohort",
+          "notes": ""
+        },
+        {
+          "condition_id_imm100": "acute_pancreatitis",
+          "condition_id_impact119": "pancreatitis_acute",
+          "adjustment_type": "relative_risk_multiplier",
+          "value": 3.5,
+          "uncertainty_range": [
+            2.0,
+            5.5
+          ],
+          "citation": "Yadav & Lowenfels 2013 Gastroenterology (biliary pancreatitis RR with gallstones)",
+          "evidence_tier": "Tier 2 - Epidemiological Cohort",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "id": "prior_abdominal_surgery",
+      "name": "Prior Abdominal Surgery (Adhesions Risk)",
+      "category": "Gastrointestinal",
+      "description": "Maps natively to NASA IMM's Small Bowel Obstruction gate (0.0048 events/PY vs 0.0 for unoperated crew per SCAR study post-op yrs 2-10).",
+      "clinical_screening_note": "History of laparotomy, appendectomy, or pelvic surgery triggers NASA IMM SBO module.",
+      "nasa_attribute_flag": "prior_abdominal_surgery",
+      "effects": [
+        {
+          "condition_id_imm100": "small_bowel_obstruction",
+          "condition_id_impact119": "small_bowel_obstruction",
+          "adjustment_type": "nasa_stratum",
+          "value": {
+            "prior_abdominal_surgery": true
+          },
+          "uncertainty_range": null,
+          "citation": "NASA IMM SBO CliFF (Parker et al. 2001 SCAR Study; 0.0048/PY)",
+          "evidence_tier": "Tier 1 - NASA IMM Native Stratum",
+          "notes": ""
+        },
+        {
+          "condition_id_imm100": "abdominal_wall_hernia",
+          "condition_id_impact119": "abdominal_wall_hernia",
+          "adjustment_type": "relative_risk_multiplier",
+          "value": 1.8,
+          "uncertainty_range": [
+            1.3,
+            2.5
+          ],
+          "citation": "Incisional/ventral hernia risk following prior laparotomy",
+          "evidence_tier": "Tier 2 - Surgical Cohort",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "id": "gerd_pud_history",
+      "name": "GERD / Peptic Ulcer Disease History",
+      "category": "Gastrointestinal",
+      "description": "Pre-existing reflux esophagitis or PUD history aggravated by loss of gravity-assisted esophageal clearance and microgravity fluid/motility changes.",
+      "clinical_screening_note": "Strongly increases on-orbit PPI/antacid consumption (Prilosec/Pepto-Bismol/famotidine).",
+      "nasa_attribute_flag": null,
+      "effects": [
+        {
+          "condition_id_imm100": "indigestion",
+          "condition_id_impact119": "gastritis_reflux_esophagitis",
+          "adjustment_type": "relative_risk_multiplier",
+          "value": 3.5,
+          "uncertainty_range": [
+            2.5,
+            5.0
+          ],
+          "citation": "El-Serag et al. 2014 Gut (symptomatic GERD flare & microgravity reflux impairment)",
+          "evidence_tier": "Tier 2 - Clinical Literature",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "id": "asthma_reactive_airway",
+      "name": "Mild Controlled Asthma / Reactive Airway",
+      "category": "Respiratory",
+      "description": "Sensitizes crewmembers to cabin particulates, mild mucosal edema, viral URI bronchospasm, and toxic/smoke inhalation exacerbations.",
+      "clinical_screening_note": "Moderate/severe persistent asthma is generally disqualifying; mild intermittent asthma may fly on commercial suborbital/LEO.",
+      "nasa_attribute_flag": null,
+      "effects": [
+        {
+          "condition_id_imm100": "respiratory_infection",
+          "condition_id_impact119": "respiratory_tract_infection_lower",
+          "adjustment_type": "relative_risk_multiplier",
+          "value": 1.8,
+          "uncertainty_range": [
+            1.3,
+            2.5
+          ],
+          "citation": "Busse et al. / viral URI exacerbation & lower tract symptom susceptibility",
+          "evidence_tier": "Tier 2 - Clinical Cohort",
+          "notes": ""
+        },
+        {
+          "condition_id_imm100": "allergic_reaction_mild_to_moderate",
+          "condition_id_impact119": "allergic_reaction_mild_to_moderate",
+          "adjustment_type": "relative_risk_multiplier",
+          "value": 2.0,
+          "uncertainty_range": [
+            1.5,
+            2.8
+          ],
+          "citation": "Atopic triad hyperreactivity in closed cabin environment",
+          "evidence_tier": "Tier 2 - Clinical Literature",
+          "notes": ""
+        },
+        {
+          "condition_id_imm100": "smoke_inhalation",
+          "condition_id_impact119": "toxic_inhalation_exposure_combustion_products",
+          "adjustment_type": "relative_risk_multiplier",
+          "value": 1.5,
+          "uncertainty_range": [
+            1.1,
+            2.0
+          ],
+          "citation": "Increased symptomatic bronchospasm susceptibility during combustion event",
+          "evidence_tier": "Tier 3 - Mechanistic/Expert",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "id": "migraine_history",
+      "name": "History of Migraine / Chronic Headaches",
+      "category": "Neurologic/Behavioral",
+      "description": "Elevated predisposition to microgravity cephalic fluid-shift headaches, CO2 sensitivity headaches, and prolonged inflight headaches.",
+      "clinical_screening_note": "Vein et al. 2009 showed even non-migraineurs experience space headaches; migraineurs have markedly higher recurrence.",
+      "nasa_attribute_flag": null,
+      "effects": [
+        {
+          "condition_id_imm100": "headache_late",
+          "condition_id_impact119": "headache",
+          "adjustment_type": "relative_risk_multiplier",
+          "value": 2.8,
+          "uncertainty_range": [
+            2.0,
+            4.0
+          ],
+          "citation": "Vein et al. 2009 Cephalalgia / Stovner et al. chronic headache recurrence",
+          "evidence_tier": "Tier 2 - Spaceflight/Neurology",
+          "notes": ""
+        },
+        {
+          "condition_id_imm100": "headache_space_adaptation",
+          "condition_id_impact119": "space_adaptation_headache",
+          "adjustment_type": "relative_risk_multiplier",
+          "value": 1.6,
+          "uncertainty_range": [
+            1.2,
+            2.1
+          ],
+          "citation": "Cephalic fluid-shift trigeminal sensitization",
+          "evidence_tier": "Tier 2 - Spaceflight Cohort",
+          "notes": ""
+        },
+        {
+          "condition_id_imm100": "headache_co2_induced",
+          "condition_id_impact119": "headache_co2_induced",
+          "adjustment_type": "relative_risk_multiplier",
+          "value": 1.8,
+          "uncertainty_range": [
+            1.3,
+            2.4
+          ],
+          "citation": "Law et al. 2014 Aviat Space Environ Med (ISS CO2 headache susceptibility)",
+          "evidence_tier": "Tier 2 - NASA Cohort",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "id": "anxiety_mood_history",
+      "name": "History of Anxiety / Mood Disorder (Stable on Therapy)",
+      "category": "Neurologic/Behavioral",
+      "description": "Commercial passengers without multi-year astronaut psychological resilience screening show higher rates of confinement anxiety, sleep disturbance, and mood relapse.",
+      "clinical_screening_note": "Impacts sedative/anxiolytic/antidepressant demand & behavioral support utilization.",
+      "nasa_attribute_flag": null,
+      "effects": [
+        {
+          "condition_id_imm100": "anxiety",
+          "condition_id_impact119": "bhp_anxiety",
+          "adjustment_type": "relative_risk_multiplier",
+          "value": 4.0,
+          "uncertainty_range": [
+            2.5,
+            6.5
+          ],
+          "citation": "Kessler et al. NCS-R generalized/panic recurrence under acute stressor/confinement",
+          "evidence_tier": "Tier 2 - Psychiatric Epidemiology",
+          "notes": ""
+        },
+        {
+          "condition_id_imm100": "depression",
+          "condition_id_impact119": "bhp_depression",
+          "adjustment_type": "relative_risk_multiplier",
+          "value": 3.5,
+          "uncertainty_range": [
+            2.0,
+            5.5
+          ],
+          "citation": "Kessler et al. / 12-mo MDD recurrence vs heavily screened NASA cohort",
+          "evidence_tier": "Tier 2 - Psychiatric Epidemiology",
+          "notes": ""
+        },
+        {
+          "condition_id_imm100": "sleep_disorder",
+          "condition_id_impact119": "bhp_sleep_disturbance",
+          "adjustment_type": "relative_risk_multiplier",
+          "value": 1.5,
+          "uncertainty_range": [
+            1.2,
+            1.9
+          ],
+          "citation": "Barger et al. 2014 Lancet Neurol (sleep deficiency & comorbid anxiety/mood)",
+          "evidence_tier": "Tier 2 - Clinical/Spaceflight",
+          "notes": ""
+        },
+        {
+          "condition_id_imm100": "behavioral_emergency",
+          "condition_id_impact119": "bhp_psychosis_secondary_to_depression",
+          "adjustment_type": "relative_risk_multiplier",
+          "value": 2.5,
+          "uncertainty_range": [
+            1.4,
+            4.0
+          ],
+          "citation": "Elevated decompensation risk in isolated confined extreme environment",
+          "evidence_tier": "Tier 3 - Analog Expert",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "id": "afib_history",
+      "name": "History of Paroxysmal Atrial Fibrillation",
+      "category": "Cardiovascular",
+      "description": "Prior paroxysmal AFib dramatically elevates recurrent arrhythmia under autonomic/atrial stretch shifts in microgravity, plus secondary cardioembolic stroke risk.",
+      "clinical_screening_note": "Typically requires rhythm control / ablation stability & anticoagulation management review before flight.",
+      "nasa_attribute_flag": null,
+      "effects": [
+        {
+          "condition_id_imm100": "atrial_fibrillation_atrial_flutter",
+          "condition_id_impact119": "atrial_fibrillation_atrial_flutter",
+          "adjustment_type": "override_rate_per_py",
+          "value": 0.15,
+          "uncertainty_range": [
+            0.08,
+            0.25
+          ],
+          "citation": "Kerr et al. 2005 / CARAF study: ~15-20%/yr symptomatic paroxysmal AFib recurrence",
+          "evidence_tier": "Tier 2 - Clinical Cardiology Cohort",
+          "notes": ""
+        },
+        {
+          "condition_id_imm100": "stroke_cerebrovascular_accident",
+          "condition_id_impact119": "cerebrovascular_accident",
+          "adjustment_type": "relative_risk_multiplier",
+          "value": 3.2,
+          "uncertainty_range": [
+            2.2,
+            4.8
+          ],
+          "citation": "Wolf et al. 1991 Framingham / CHA2DS2-VASc stroke RR with AFib",
+          "evidence_tier": "Tier 2 - Clinical Cardiology Cohort",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "id": "bph_prostatitis_history",
+      "name": "Benign Prostatic Hyperplasia (BPH) / Prostatitis History (Male)",
+      "category": "Renal/Urologic",
+      "description": "Urethral resistance elevates Space Adaptation urinary retention risk (where microgravity decreases bladder wall stretch cueing) plus acute prostatitis and UTI.",
+      "clinical_screening_note": "Male passenger risk factor; note NASA's acute urinary retention & S-417 Orion kit already depend heavily on urinary catheters/tamsulosin.",
+      "nasa_attribute_flag": null,
+      "effects": [
+        {
+          "condition_id_imm100": "urinary_retention_space_adaptation",
+          "condition_id_impact119": "space_adaptation_urinary_retention",
+          "adjustment_type": "relative_risk_multiplier",
+          "value": 3.8,
+          "uncertainty_range": [
+            2.5,
+            5.5
+          ],
+          "citation": "Jacobsen et al. 1997 (AUASI > 7 / prostate enlargement AUR RR ~3-4x) + spaceflight bladder atony",
+          "evidence_tier": "Tier 2 - Urologic Cohort",
+          "notes": ""
+        },
+        {
+          "condition_id_imm100": "acute_prostatitis",
+          "condition_id_impact119": "prostatitis_acute",
+          "adjustment_type": "relative_risk_multiplier",
+          "value": 4.0,
+          "uncertainty_range": [
+            2.5,
+            6.0
+          ],
+          "citation": "Clemens et al. 2005 / chronic prostatitis relapse rates",
+          "evidence_tier": "Tier 2 - Urologic Cohort",
+          "notes": ""
+        },
+        {
+          "condition_id_imm100": "urinary_tract_infection",
+          "condition_id_impact119": "urinary_tract_infection",
+          "adjustment_type": "relative_risk_multiplier",
+          "value": 2.0,
+          "uncertainty_range": [
+            1.4,
+            2.8
+          ],
+          "citation": "Incomplete bladder emptying post-void residual UTI risk",
+          "evidence_tier": "Tier 2 - Urologic Cohort",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "id": "dental_crowns_restorations",
+      "name": "Dental Crowns & Extensive Restorations",
+      "category": "Dental/Ophthalmic",
+      "description": "Maps natively to NASA IMM's Crowns=True stratum on Dental Crown Loss (0.00518/PY vs 0) and elevates filling debonding, secondary caries, and abscess risk.",
+      "clinical_screening_note": "NASA active crew undergo rigorous preflight dental clearance; paying tourists often carry older multi-surface restorations.",
+      "nasa_attribute_flag": "crowns",
+      "effects": [
+        {
+          "condition_id_imm100": "dental_crown_loss",
+          "condition_id_impact119": "dental_crown_loss",
+          "adjustment_type": "nasa_stratum",
+          "value": {
+            "crowns": true
+          },
+          "uncertainty_range": null,
+          "citation": "NASA IMM Dental Crown Loss CliFF (Richardson 2005; 0.00518/PY)",
+          "evidence_tier": "Tier 1 - NASA IMM Native Stratum",
+          "notes": ""
+        },
+        {
+          "condition_id_imm100": "dental_filling_loss",
+          "condition_id_impact119": "dental_filling_loss",
+          "adjustment_type": "relative_risk_multiplier",
+          "value": 3.0,
+          "uncertainty_range": [
+            2.0,
+            5.0
+          ],
+          "citation": "Extensive existing restorations elevate filling loss rate toward military analog (IMPACT-119 0.0718/PY)",
+          "evidence_tier": "Tier 2 - Military Analog",
+          "notes": ""
+        },
+        {
+          "condition_id_imm100": "dental_abscess",
+          "condition_id_impact119": "dental_abscess",
+          "adjustment_type": "relative_risk_multiplier",
+          "value": 1.8,
+          "uncertainty_range": [
+            1.3,
+            2.5
+          ],
+          "citation": "Deep restored teeth elevate periapical abscess risk vs pristine dentition",
+          "evidence_tier": "Tier 3 - Clinical Dental Literature",
+          "notes": ""
+        },
+        {
+          "condition_id_imm100": "dental_exposed_pulp",
+          "condition_id_impact119": "dental_fracture_exposed_pulp",
+          "adjustment_type": "relative_risk_multiplier",
+          "value": 1.6,
+          "uncertainty_range": [
+            1.2,
+            2.2
+          ],
+          "citation": "Cuspal fracture risk on endodontically restored teeth",
+          "evidence_tier": "Tier 3 - Clinical Dental Literature",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "id": "contact_lens_wearer",
+      "name": "In-Flight Soft Contact Lens Wearer",
+      "category": "Dental/Ophthalmic",
+      "description": "Maps natively to NASA IMM's Contacts=True stratum on Eye Corneal Ulcer (~6x higher rate than non-wearers in Processed In-flight model) and eye infections.",
+      "clinical_screening_note": "Microgravity debris + extended-wear hygiene challenges increase keratitis & conjunctivitis.",
+      "nasa_attribute_flag": "contacts",
+      "effects": [
+        {
+          "condition_id_imm100": "eye_corneal_ulcer",
+          "condition_id_impact119": "eye_irritation_corneal_abrasion_ulceration",
+          "adjustment_type": "nasa_stratum",
+          "value": {
+            "contacts": true
+          },
+          "uncertainty_range": null,
+          "citation": "NASA IMM Eye Corneal Ulcer CliFF (Processed In-flight: Gamma a=1.22, b=29.49 vs 9.18, 6243.87)",
+          "evidence_tier": "Tier 1 - NASA IMM Native Stratum",
+          "notes": ""
+        },
+        {
+          "condition_id_imm100": "eye_infection",
+          "condition_id_impact119": "eyelid_and_anterior_eye_infection",
+          "adjustment_type": "relative_risk_multiplier",
+          "value": 1.8,
+          "uncertainty_range": [
+            1.3,
+            2.5
+          ],
+          "citation": "Stapleton et al. 2008 Ophthalmology contact lens microbial keratitis/conjunctivitis risk",
+          "evidence_tier": "Tier 2 - Ophthalmic Cohort",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "id": "obesity_vte_risk",
+      "name": "Obesity (BMI >= 30) / Elevated VTE Risk",
+      "category": "Cardiovascular",
+      "description": "Models less-athletic commercial passengers with BMI >= 30: increases hypertension, GERD, gallstones, musculoskeletal sprains, and venous thromboembolism (VTE in IMPACT-119).",
+      "clinical_screening_note": "VTE is explicitly modeled in 2023 IMPACT-119 following ISS internal jugular vein thrombosis discoveries (Au\u00f1\u00f3n-Chancellor et al.).",
+      "nasa_attribute_flag": null,
+      "effects": [
+        {
+          "condition_id_imm100": "hypertension",
+          "condition_id_impact119": null,
+          "adjustment_type": "relative_risk_multiplier",
+          "value": 2.2,
+          "uncertainty_range": [
+            1.6,
+            3.0
+          ],
+          "citation": "Framingham BMI>=30 hypertension RR ~2-2.5",
+          "evidence_tier": "Tier 2 - Epidemiological Cohort",
+          "notes": ""
+        },
+        {
+          "condition_id_imm100": "indigestion",
+          "condition_id_impact119": "gastritis_reflux_esophagitis",
+          "adjustment_type": "relative_risk_multiplier",
+          "value": 1.9,
+          "uncertainty_range": [
+            1.4,
+            2.5
+          ],
+          "citation": "Hampel et al. 2005 Ann Intern Med (obesity GERD OR ~1.9)",
+          "evidence_tier": "Tier 2 - Meta-analysis",
+          "notes": ""
+        },
+        {
+          "condition_id_imm100": "acute_cholecystitis_biliary_colic",
+          "condition_id_impact119": "cholelithiasis_biliary_colic_acute",
+          "adjustment_type": "relative_risk_multiplier",
+          "value": 2.0,
+          "uncertainty_range": [
+            1.5,
+            2.7
+          ],
+          "citation": "Stampfer et al. / Nurses Health Study BMI>=30 gallstone RR",
+          "evidence_tier": "Tier 2 - Prospective Cohort",
+          "notes": ""
+        },
+        {
+          "condition_id_imm100": "ankle_sprain_strain",
+          "condition_id_impact119": "sprain_strain_lower_extremity",
+          "adjustment_type": "relative_risk_multiplier",
+          "value": 1.4,
+          "uncertainty_range": [
+            1.1,
+            1.8
+          ],
+          "citation": "Increased mechanical load during spacecraft launch/landing/1g adaptation",
+          "evidence_tier": "Tier 3 - Clinical Literature",
+          "notes": ""
+        },
+        {
+          "condition_id_imm100": null,
+          "condition_id_impact119": "venous_thromboembolism",
+          "adjustment_type": "relative_risk_multiplier",
+          "value": 2.4,
+          "uncertainty_range": [
+            1.6,
+            3.5
+          ],
+          "citation": "Stein et al. 2005 Am J Med (BMI>=30 VTE RR ~2.3-2.5)",
+          "evidence_tier": "Tier 2 - Epidemiological Cohort",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "id": "osteopenia_low_bmd",
+      "name": "Osteopenia / Low Bone Mineral Density",
+      "category": "Musculoskeletal",
+      "description": "Lower baseline trabecular/cortical BMD compounds spaceflight bone demineralization (~1\u20131.5%/mo), elevating fracture incidence during hardware impacts and partial-g EVA.",
+      "clinical_screening_note": "NASA MED Vol A requires DEXA T-score >= -1.0 (or age-matched Z >= -1.0); commercial flyers aged 55+ often present T-scores between -1.0 and -2.5.",
+      "nasa_attribute_flag": null,
+      "effects": [
+        {
+          "condition_id_imm100": "hip_proximal_femur_fracture",
+          "condition_id_impact119": "fracture_femur",
+          "adjustment_type": "relative_risk_multiplier",
+          "value": 2.4,
+          "uncertainty_range": [
+            1.7,
+            3.4
+          ],
+          "citation": "Marshall et al. 1996 BMJ (~2.4x hip fracture per 1 SD lower hip BMD)",
+          "evidence_tier": "Tier 2 - Meta-analysis",
+          "notes": ""
+        },
+        {
+          "condition_id_imm100": "lumbar_spine_fracture",
+          "condition_id_impact119": "fracture_thoracic_lumbar_spine",
+          "adjustment_type": "relative_risk_multiplier",
+          "value": 2.2,
+          "uncertainty_range": [
+            1.6,
+            3.1
+          ],
+          "citation": "Marshall et al. 1996 BMJ (~2.3x vertebral fracture per 1 SD lower spine BMD)",
+          "evidence_tier": "Tier 2 - Meta-analysis",
+          "notes": ""
+        },
+        {
+          "condition_id_imm100": "wrist_fracture",
+          "condition_id_impact119": "fracture_wrist",
+          "adjustment_type": "relative_risk_multiplier",
+          "value": 1.8,
+          "uncertainty_range": [
+            1.3,
+            2.4
+          ],
+          "citation": "Stone et al. 2003 JBMR forearm fracture hazard with low BMD",
+          "evidence_tier": "Tier 2 - Prospective Cohort",
+          "notes": ""
+        },
+        {
+          "condition_id_imm100": "lower_extremity_le_stress_fracture",
+          "condition_id_impact119": "fracture_distal_leg",
+          "adjustment_type": "relative_risk_multiplier",
+          "value": 2.0,
+          "uncertainty_range": [
+            1.4,
+            2.8
+          ],
+          "citation": "Myburgh et al. 1990 Ann Intern Med low BMD stress fracture risk",
+          "evidence_tier": "Tier 2 - Clinical Study",
+          "notes": ""
+        }
+      ]
+    }
+  ]
+}

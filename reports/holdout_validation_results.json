@@ -1,0 +1,1432 @@
+{
+  "metadata": {
+    "frozen_config": {
+      "gamma_prior_alpha_offset": 0.5,
+      "beta_prior_offset": 0.5,
+      "cp2_duration_mode": "midpoint",
+      "raf_mode": "mixture",
+      "raf_essential_aggregation": "line_fraction",
+      "ars_spe_mode": "spe_poisson_conditional",
+      "evac_locl_exclusivity": "independent",
+      "evac_onset_timing": "end_cp2",
+      "enable_alternative_resources": true,
+      "enable_concurrent_max_consumables": true,
+      "enable_mission_end_proration": true,
+      "enable_duplicate_suppression": true,
+      "include_dental_filling_loss_reconstructed": true,
+      "use_adaptive_convergence": false,
+      "convergence_batch_size": 1000,
+      "convergence_tol": 0.05,
+      "convergence_min_trials": 5000,
+      "convergence_max_trials": 100000,
+      "bootstrap_resamples": 400,
+      "random_seed": 42
+    },
+    "n_trials_per_scenario": 20000,
+    "total_scenarios": 30,
+    "source_service_requests": [
+      "S-20220624-447",
+      "S-20190528-412",
+      "S-20181015-408",
+      "S-20171016-395",
+      "S-20170724-387"
+    ],
+    "total_runtime_sec": 220.14
+  },
+  "kit_mapping_audits": {
+    "S-412_7.5d_5.22lb": {
+      "raw_nonzero_lines": 58,
+      "normalized_lines": 54,
+      "unmatched_nonzero": [
+        [
+          "ESTROGEN 1.25 MG TABLETS",
+          7.0
+        ],
+        [
+          "PANOPTIC OPHTHALMOSCOPE",
+          1.0
+        ]
+      ],
+      "net_mass_lb": 3.63,
+      "net_mass_kg": 1.646,
+      "net_vol_cm3": 2667.5
+    },
+    "S-412_27.5d_22.31lb": {
+      "raw_nonzero_lines": 117,
+      "normalized_lines": 109,
+      "unmatched_nonzero": [
+        [
+          "DILANTIN (PHENYTOIN) 300MG CAPSULES",
+          6.0
+        ],
+        [
+          "ESTROGEN 1.25 MG TABLETS",
+          14.0
+        ],
+        [
+          "ILMA STABILIZING ROD",
+          1.0
+        ],
+        [
+          "PANOPTIC OPHTHALMOSCOPE",
+          2.0
+        ]
+      ],
+      "net_mass_lb": 14.92,
+      "net_mass_kg": 6.768,
+      "net_vol_cm3": 11058.9
+    },
+    "S-408_30d_17.09lb": {
+      "raw_nonzero_lines": 117,
+      "normalized_lines": 109,
+      "unmatched_nonzero": [
+        [
+          "DILANTIN (PHENYTOIN) 300MG CAPSULES",
+          6.0
+        ],
+        [
+          "ESTROGEN 1.25 MG TABLETS",
+          7.0
+        ],
+        [
+          "ILMA STABILIZING ROD",
+          1.0
+        ],
+        [
+          "PANOPTIC OPHTHALMOSCOPE",
+          1.0
+        ]
+      ],
+      "net_mass_lb": 11.29,
+      "net_mass_kg": 5.122,
+      "net_vol_cm3": 8391.4
+    }
+  },
+  "summary_metrics": {
+    "post_2019_primary": {
+      "count": 10,
+      "tme": {
+        "n": 10,
+        "pearson_r": 0.99999,
+        "r2_identity": 0.99995,
+        "mae": 0.5188,
+        "rmse": 0.632834
+      },
+      "chi_pct": {
+        "n": 10,
+        "pearson_r": 0.99989,
+        "r2_identity": 0.99943,
+        "mae": 0.321,
+        "rmse": 0.396295
+      },
+      "pevac": {
+        "n": 10,
+        "pearson_r": 0.99927,
+        "r2_identity": 0.99627,
+        "mae": 0.010715,
+        "rmse": 0.016465
+      },
+      "plocl": {
+        "n": 10,
+        "pearson_r": 0.99946,
+        "r2_identity": 0.99805,
+        "mae": 0.00057,
+        "rmse": 0.000733
+      }
+    },
+    "pre_2020_cohort": {
+      "count": 20,
+      "tme": {
+        "n": 0,
+        "pearson_r": null,
+        "r2": null,
+        "mae": null,
+        "rmse": null
+      },
+      "chi_pct": {
+        "n": 18,
+        "pearson_r": 0.99989,
+        "r2_identity": 0.99561,
+        "mae": 0.472778,
+        "rmse": 0.879258
+      },
+      "pevac": {
+        "n": 20,
+        "pearson_r": 0.99913,
+        "r2_identity": 0.96032,
+        "mae": 0.022012,
+        "rmse": 0.035367
+      },
+      "plocl": {
+        "n": 20,
+        "pearson_r": 0.99535,
+        "r2_identity": 0.99042,
+        "mae": 0.000327,
+        "rmse": 0.000412
+      }
+    },
+    "all_30": {
+      "count": 30,
+      "tme": {
+        "n": 10,
+        "pearson_r": 0.99999,
+        "r2_identity": 0.99995,
+        "mae": 0.5188,
+        "rmse": 0.632834
+      },
+      "chi_pct": {
+        "n": 28,
+        "pearson_r": 0.99903,
+        "r2_identity": 0.9974,
+        "mae": 0.418571,
+        "rmse": 0.743693
+      },
+      "pevac": {
+        "n": 30,
+        "pearson_r": 0.99174,
+        "r2_identity": 0.97988,
+        "mae": 0.018246,
+        "rmse": 0.030401
+      },
+      "plocl": {
+        "n": 30,
+        "pearson_r": 0.99907,
+        "r2_identity": 0.99753,
+        "mae": 0.000408,
+        "rmse": 0.000541
+      }
+    }
+  },
+  "scenarios": [
+    {
+      "id": "s447_drm1_medcap",
+      "cohort": "post_2019_primary",
+      "service_request": "S-20220624-447",
+      "suite": "NESC Tradespace (270d DRM1 (4 crew))",
+      "scenario": "MedCap",
+      "duration_days": 270.0,
+      "crew_size": 4,
+      "treatment_mode": "medcap",
+      "n_trials": 20000,
+      "runtime_sec": 53.35,
+      "nasa_tme": 79.919,
+      "sim_tme": 80.278,
+      "nasa_chi": 93.81,
+      "sim_chi": 93.9,
+      "nasa_pevac": 0.0443,
+      "nasa_pevac_ci95": [
+        0.0429,
+        0.0456
+      ],
+      "sim_pevac": 0.0504,
+      "sim_pevac_ci95": [
+        0.04755,
+        0.054
+      ],
+      "nasa_plocl": 0.0048,
+      "nasa_plocl_ci95": [
+        0.0044,
+        0.0052
+      ],
+      "sim_plocl": 0.0045,
+      "sim_plocl_ci95": [
+        0.00365,
+        0.00545
+      ],
+      "tme_rel_diff_pct": 0.45,
+      "chi_diff_pp": 0.09,
+      "evac_rel_diff_pct": 13.77,
+      "evac_diff_pp": 0.61,
+      "locl_diff_pp": -0.03
+    },
+    {
+      "id": "s447_drm1_fully_treated",
+      "cohort": "post_2019_primary",
+      "service_request": "S-20220624-447",
+      "suite": "NESC Tradespace (270d DRM1 (4 crew))",
+      "scenario": "Fully Treated",
+      "duration_days": 270.0,
+      "crew_size": 4,
+      "treatment_mode": "fully_treated",
+      "n_trials": 20000,
+      "runtime_sec": 31.25,
+      "nasa_tme": 79.996,
+      "sim_tme": 80.368,
+      "nasa_chi": 94.05,
+      "sim_chi": 94.1,
+      "nasa_pevac": 0.0324,
+      "nasa_pevac_ci95": [
+        0.0313,
+        0.0336
+      ],
+      "sim_pevac": 0.03465,
+      "sim_pevac_ci95": [
+        0.03205,
+        0.03711
+      ],
+      "nasa_plocl": 0.0047,
+      "nasa_plocl_ci95": [
+        0.0043,
+        0.0052
+      ],
+      "sim_plocl": 0.0054,
+      "sim_plocl_ci95": [
+        0.00445,
+        0.00635
+      ],
+      "tme_rel_diff_pct": 0.46,
+      "chi_diff_pp": 0.05,
+      "evac_rel_diff_pct": 6.94,
+      "evac_diff_pp": 0.225,
+      "locl_diff_pp": 0.07
+    },
+    {
+      "id": "s447_drm1_untreated",
+      "cohort": "post_2019_primary",
+      "service_request": "S-20220624-447",
+      "suite": "NESC Tradespace (270d DRM1 (4 crew))",
+      "scenario": "Fully Untreated",
+      "duration_days": 270.0,
+      "crew_size": 4,
+      "treatment_mode": "untreated",
+      "n_trials": 20000,
+      "runtime_sec": 31.31,
+      "nasa_tme": 74.388,
+      "sim_tme": 74.359,
+      "nasa_chi": 53.94,
+      "sim_chi": 53.22,
+      "nasa_pevac": 0.4854,
+      "nasa_pevac_ci95": [
+        0.4825,
+        0.4885
+      ],
+      "sim_pevac": 0.51075,
+      "sim_pevac_ci95": [
+        0.5038,
+        0.51785
+      ],
+      "nasa_plocl": 0.0196,
+      "nasa_plocl_ci95": [
+        0.0187,
+        0.0204
+      ],
+      "sim_plocl": 0.0193,
+      "sim_plocl_ci95": [
+        0.01735,
+        0.02125
+      ],
+      "tme_rel_diff_pct": -0.04,
+      "chi_diff_pp": -0.72,
+      "evac_rel_diff_pct": 5.22,
+      "evac_diff_pp": 2.535,
+      "locl_diff_pp": -0.03
+    },
+    {
+      "id": "s447_drm2_medcap",
+      "cohort": "post_2019_primary",
+      "service_request": "S-20220624-447",
+      "suite": "NESC Tradespace (270d DRM2 (12 crew))",
+      "scenario": "MedCap",
+      "duration_days": 270.0,
+      "crew_size": 12,
+      "treatment_mode": "medcap",
+      "n_trials": 20000,
+      "runtime_sec": 168.08,
+      "nasa_tme": 239.156,
+      "sim_tme": 240.087,
+      "nasa_chi": 91.6,
+      "sim_chi": 91.99,
+      "nasa_pevac": 0.209,
+      "nasa_pevac_ci95": [
+        0.207,
+        0.211
+      ],
+      "sim_pevac": 0.24915,
+      "sim_pevac_ci95": [
+        0.24335,
+        0.25481
+      ],
+      "nasa_plocl": 0.0155,
+      "nasa_plocl_ci95": [
+        0.0148,
+        0.0162
+      ],
+      "sim_plocl": 0.01505,
+      "sim_plocl_ci95": [
+        0.01325,
+        0.0165
+      ],
+      "tme_rel_diff_pct": 0.39,
+      "chi_diff_pp": 0.39,
+      "evac_rel_diff_pct": 19.21,
+      "evac_diff_pp": 4.015,
+      "locl_diff_pp": -0.045
+    },
+    {
+      "id": "s447_drm2_fully_treated",
+      "cohort": "post_2019_primary",
+      "service_request": "S-20220624-447",
+      "suite": "NESC Tradespace (270d DRM2 (12 crew))",
+      "scenario": "Fully Treated",
+      "duration_days": 270.0,
+      "crew_size": 12,
+      "treatment_mode": "fully_treated",
+      "n_trials": 20000,
+      "runtime_sec": 98.11,
+      "nasa_tme": 239.927,
+      "sim_tme": 241.114,
+      "nasa_chi": 94.04,
+      "sim_chi": 94.21,
+      "nasa_pevac": 0.092,
+      "nasa_pevac_ci95": [
+        0.09,
+        0.093
+      ],
+      "sim_pevac": 0.09645,
+      "sim_pevac_ci95": [
+        0.0924,
+        0.10015
+      ],
+      "nasa_plocl": 0.0147,
+      "nasa_plocl_ci95": [
+        0.0139,
+        0.0154
+      ],
+      "sim_plocl": 0.01505,
+      "sim_plocl_ci95": [
+        0.0132,
+        0.01675
+      ],
+      "tme_rel_diff_pct": 0.49,
+      "chi_diff_pp": 0.17,
+      "evac_rel_diff_pct": 4.84,
+      "evac_diff_pp": 0.445,
+      "locl_diff_pp": 0.035
+    },
+    {
+      "id": "s447_drm2_untreated",
+      "cohort": "post_2019_primary",
+      "service_request": "S-20220624-447",
+      "suite": "NESC Tradespace (270d DRM2 (12 crew))",
+      "scenario": "Fully Untreated",
+      "duration_days": 270.0,
+      "crew_size": 12,
+      "treatment_mode": "untreated",
+      "n_trials": 20000,
+      "runtime_sec": 98.36,
+      "nasa_tme": 223.018,
+      "sim_tme": 223.164,
+      "nasa_chi": 53.92,
+      "sim_chi": 53.22,
+      "nasa_pevac": 0.864,
+      "nasa_pevac_ci95": [
+        0.862,
+        0.866
+      ],
+      "sim_pevac": 0.883,
+      "sim_pevac_ci95": [
+        0.87865,
+        0.88735
+      ],
+      "nasa_plocl": 0.0573,
+      "nasa_plocl_ci95": [
+        0.0559,
+        0.0588
+      ],
+      "sim_plocl": 0.05905,
+      "sim_plocl_ci95": [
+        0.05595,
+        0.0623
+      ],
+      "tme_rel_diff_pct": 0.07,
+      "chi_diff_pp": -0.7,
+      "evac_rel_diff_pct": 2.2,
+      "evac_diff_pp": 1.9,
+      "locl_diff_pp": 0.175
+    },
+    {
+      "id": "s412_lunar_7_5d",
+      "cohort": "post_2019_primary",
+      "service_request": "S-20190528-412",
+      "suite": "2024 Lunar Artemis (7.5d 2-crew)",
+      "scenario": "5.22 lb / 6,430 cm3 Kit",
+      "duration_days": 7.5,
+      "crew_size": 2,
+      "treatment_mode": "custom_kit",
+      "n_trials": 20000,
+      "runtime_sec": 1.99,
+      "nasa_tme": 2.65,
+      "sim_tme": 2.752,
+      "nasa_chi": 97.63,
+      "sim_chi": 97.46,
+      "nasa_pevac": 0.0037,
+      "nasa_pevac_ci95": [
+        0.0033,
+        0.0041
+      ],
+      "sim_pevac": 0.0034,
+      "sim_pevac_ci95": [
+        0.0026,
+        0.0042
+      ],
+      "nasa_plocl": 0.0002,
+      "nasa_plocl_ci95": [
+        0.0001,
+        0.0003
+      ],
+      "sim_plocl": 0.0004,
+      "sim_plocl_ci95": [
+        0.00015,
+        0.0007
+      ],
+      "tme_rel_diff_pct": 3.84,
+      "chi_diff_pp": -0.17,
+      "evac_rel_diff_pct": -8.11,
+      "evac_diff_pp": -0.03,
+      "locl_diff_pp": 0.02
+    },
+    {
+      "id": "s412_lunar_27_5d",
+      "cohort": "post_2019_primary",
+      "service_request": "S-20190528-412",
+      "suite": "2024 Lunar Artemis (27.5d 4-crew)",
+      "scenario": "22.31 lb / 20,326 cm3 Kit",
+      "duration_days": 27.5,
+      "crew_size": 4,
+      "treatment_mode": "custom_kit",
+      "n_trials": 20000,
+      "runtime_sec": 15.81,
+      "nasa_tme": 21.66,
+      "sim_tme": 21.06,
+      "nasa_chi": 96.87,
+      "sim_chi": 96.75,
+      "nasa_pevac": 0.0094,
+      "nasa_pevac_ci95": [
+        0.0088,
+        0.01
+      ],
+      "sim_pevac": 0.0137,
+      "sim_pevac_ci95": [
+        0.01215,
+        0.01525
+      ],
+      "nasa_plocl": 0.0005,
+      "nasa_plocl_ci95": [
+        0.0003,
+        0.0006
+      ],
+      "sim_plocl": 0.0013,
+      "sim_plocl_ci95": [
+        0.0009,
+        0.00185
+      ],
+      "tme_rel_diff_pct": -2.77,
+      "chi_diff_pp": -0.12,
+      "evac_rel_diff_pct": 45.74,
+      "evac_diff_pp": 0.43,
+      "locl_diff_pp": 0.08
+    },
+    {
+      "id": "s408_cislunar_iss_medkit",
+      "cohort": "post_2019_primary",
+      "service_request": "S-20181015-408",
+      "suite": "Cis-Lunar Docked PRA (30d 4-crew)",
+      "scenario": "ISS MedCap Kit",
+      "duration_days": 30.0,
+      "crew_size": 4,
+      "treatment_mode": "medcap",
+      "n_trials": 20000,
+      "runtime_sec": 14.11,
+      "nasa_tme": 21.83,
+      "sim_tme": 21.083,
+      "nasa_chi": 97.11,
+      "sim_chi": 97.57,
+      "nasa_pevac": 0.0063,
+      "nasa_pevac_ci95": [
+        0.0059,
+        0.0068
+      ],
+      "sim_pevac": 0.0043,
+      "sim_pevac_ci95": [
+        0.00345,
+        0.0052
+      ],
+      "nasa_plocl": 0.0006,
+      "nasa_plocl_ci95": [
+        0.0005,
+        0.0007
+      ],
+      "sim_plocl": 0.00055,
+      "sim_plocl_ci95": [
+        0.00025,
+        0.0009
+      ],
+      "tme_rel_diff_pct": -3.42,
+      "chi_diff_pp": 0.46,
+      "evac_rel_diff_pct": -31.75,
+      "evac_diff_pp": -0.2,
+      "locl_diff_pp": -0.005
+    },
+    {
+      "id": "s408_cislunar_17lb_kit",
+      "cohort": "post_2019_primary",
+      "service_request": "S-20181015-408",
+      "suite": "Cis-Lunar Docked PRA (30d 4-crew)",
+      "scenario": "17.09 lb / 13,896 cm3 Kit",
+      "duration_days": 30.0,
+      "crew_size": 4,
+      "treatment_mode": "custom_kit",
+      "n_trials": 20000,
+      "runtime_sec": 13.73,
+      "nasa_tme": 21.79,
+      "sim_tme": 21.075,
+      "nasa_chi": 97.03,
+      "sim_chi": 96.69,
+      "nasa_pevac": 0.0143,
+      "nasa_pevac_ci95": [
+        0.0136,
+        0.0151
+      ],
+      "sim_pevac": 0.01755,
+      "sim_pevac_ci95": [
+        0.01575,
+        0.01915
+      ],
+      "nasa_plocl": 0.0011,
+      "nasa_plocl_ci95": [
+        0.0009,
+        0.0013
+      ],
+      "sim_plocl": 0.0019,
+      "sim_plocl_ci95": [
+        0.0014,
+        0.0025
+      ],
+      "tme_rel_diff_pct": -3.28,
+      "chi_diff_pp": -0.34,
+      "evac_rel_diff_pct": 22.73,
+      "evac_diff_pp": 0.325,
+      "locl_diff_pp": 0.08
+    },
+    {
+      "id": "s395_gateway_16d_ft",
+      "cohort": "pre_2020_cohort",
+      "service_request": "S-20171016-395",
+      "suite": "Gateway Cis-Lunar (16d 4-crew)",
+      "scenario": "Fully Treated",
+      "duration_days": 16.0,
+      "crew_size": 4,
+      "treatment_mode": "fully_treated",
+      "n_trials": 20000,
+      "runtime_sec": 6.91,
+      "nasa_tme": null,
+      "sim_tme": 16.053,
+      "nasa_chi": null,
+      "sim_chi": 97.25,
+      "nasa_pevac": 0.00253,
+      "nasa_pevac_ci95": [
+        0.00222,
+        0.00286
+      ],
+      "sim_pevac": 0.0016,
+      "sim_pevac_ci95": [
+        0.0011,
+        0.00215
+      ],
+      "nasa_plocl": 0.00025,
+      "nasa_plocl_ci95": [
+        0.00017,
+        0.00037
+      ],
+      "sim_plocl": 0.0003,
+      "sim_plocl_ci95": [
+        0.0001,
+        0.00055
+      ],
+      "tme_rel_diff_pct": null,
+      "chi_diff_pp": null,
+      "evac_rel_diff_pct": -36.76,
+      "evac_diff_pp": -0.093,
+      "locl_diff_pp": 0.005
+    },
+    {
+      "id": "s395_gateway_42d_ft",
+      "cohort": "pre_2020_cohort",
+      "service_request": "S-20171016-395",
+      "suite": "Gateway Cis-Lunar (42d 4-crew)",
+      "scenario": "Fully Treated",
+      "duration_days": 42.0,
+      "crew_size": 4,
+      "treatment_mode": "fully_treated",
+      "n_trials": 20000,
+      "runtime_sec": 10.06,
+      "nasa_tme": null,
+      "sim_tme": 24.365,
+      "nasa_chi": null,
+      "sim_chi": 97.52,
+      "nasa_pevac": 0.01116,
+      "nasa_pevac_ci95": [
+        0.01052,
+        0.0118
+      ],
+      "sim_pevac": 0.0058,
+      "sim_pevac_ci95": [
+        0.0048,
+        0.0068
+      ],
+      "nasa_plocl": 0.00075,
+      "nasa_plocl_ci95": [
+        0.00058,
+        0.00094
+      ],
+      "sim_plocl": 0.0011,
+      "sim_plocl_ci95": [
+        0.00065,
+        0.0016
+      ],
+      "tme_rel_diff_pct": null,
+      "chi_diff_pp": null,
+      "evac_rel_diff_pct": -48.03,
+      "evac_diff_pp": -0.536,
+      "locl_diff_pp": 0.035
+    },
+    {
+      "id": "s387_mixed_sex_42d_medcap",
+      "cohort": "pre_2020_cohort",
+      "service_request": "S-20170724-387",
+      "suite": "Sex Differences (42d Mixed Sex)",
+      "scenario": "MedCap",
+      "duration_days": 42.0,
+      "crew_size": 4,
+      "treatment_mode": "medcap",
+      "n_trials": 20000,
+      "runtime_sec": 16.6,
+      "nasa_tme": null,
+      "sim_tme": 24.365,
+      "nasa_chi": 97.36,
+      "sim_chi": 97.54,
+      "nasa_pevac": 0.0103,
+      "nasa_pevac_ci95": [
+        0.0097,
+        0.011
+      ],
+      "sim_pevac": 0.00645,
+      "sim_pevac_ci95": [
+        0.00545,
+        0.00745
+      ],
+      "nasa_plocl": 0.0007,
+      "nasa_plocl_ci95": [
+        0.0006,
+        0.0009
+      ],
+      "sim_plocl": 0.001,
+      "sim_plocl_ci95": [
+        0.00055,
+        0.00145
+      ],
+      "tme_rel_diff_pct": null,
+      "chi_diff_pp": 0.18,
+      "evac_rel_diff_pct": -37.38,
+      "evac_diff_pp": -0.385,
+      "locl_diff_pp": 0.03
+    },
+    {
+      "id": "s387_mixed_sex_42d_fully_treated",
+      "cohort": "pre_2020_cohort",
+      "service_request": "S-20170724-387",
+      "suite": "Sex Differences (42d Mixed Sex)",
+      "scenario": "Treated",
+      "duration_days": 42.0,
+      "crew_size": 4,
+      "treatment_mode": "fully_treated",
+      "n_trials": 20000,
+      "runtime_sec": 10.57,
+      "nasa_tme": null,
+      "sim_tme": 24.365,
+      "nasa_chi": 97.35,
+      "sim_chi": 97.52,
+      "nasa_pevac": 0.0101,
+      "nasa_pevac_ci95": [
+        0.0095,
+        0.0108
+      ],
+      "sim_pevac": 0.0058,
+      "sim_pevac_ci95": [
+        0.0048,
+        0.0068
+      ],
+      "nasa_plocl": 0.0007,
+      "nasa_plocl_ci95": [
+        0.0006,
+        0.0009
+      ],
+      "sim_plocl": 0.0011,
+      "sim_plocl_ci95": [
+        0.00065,
+        0.0016
+      ],
+      "tme_rel_diff_pct": null,
+      "chi_diff_pp": 0.17,
+      "evac_rel_diff_pct": -42.57,
+      "evac_diff_pp": -0.43,
+      "locl_diff_pp": 0.04
+    },
+    {
+      "id": "s387_mixed_sex_42d_untreated",
+      "cohort": "pre_2020_cohort",
+      "service_request": "S-20170724-387",
+      "suite": "Sex Differences (42d Mixed Sex)",
+      "scenario": "Untreated",
+      "duration_days": 42.0,
+      "crew_size": 4,
+      "treatment_mode": "untreated",
+      "n_trials": 20000,
+      "runtime_sec": 10.29,
+      "nasa_tme": null,
+      "sim_tme": 23.971,
+      "nasa_chi": 86.11,
+      "sim_chi": 86.33,
+      "nasa_pevac": 0.203,
+      "nasa_pevac_ci95": [
+        0.2005,
+        0.2054
+      ],
+      "sim_pevac": 0.16695,
+      "sim_pevac_ci95": [
+        0.16145,
+        0.17205
+      ],
+      "nasa_plocl": 0.003,
+      "nasa_plocl_ci95": [
+        0.0027,
+        0.0034
+      ],
+      "sim_plocl": 0.00305,
+      "sim_plocl_ci95": [
+        0.0024,
+        0.00385
+      ],
+      "tme_rel_diff_pct": null,
+      "chi_diff_pp": 0.22,
+      "evac_rel_diff_pct": -17.76,
+      "evac_diff_pp": -3.605,
+      "locl_diff_pp": 0.005
+    },
+    {
+      "id": "s387_mixed_sex_182d_medcap",
+      "cohort": "pre_2020_cohort",
+      "service_request": "S-20170724-387",
+      "suite": "Sex Differences (182d Mixed Sex)",
+      "scenario": "MedCap",
+      "duration_days": 182.0,
+      "crew_size": 4,
+      "treatment_mode": "medcap",
+      "n_trials": 20000,
+      "runtime_sec": 42.88,
+      "nasa_tme": null,
+      "sim_tme": 65.893,
+      "nasa_chi": 94.99,
+      "sim_chi": 94.97,
+      "nasa_pevac": 0.0365,
+      "nasa_pevac_ci95": [
+        0.0352,
+        0.0377
+      ],
+      "sim_pevac": 0.0301,
+      "sim_pevac_ci95": [
+        0.0277,
+        0.0326
+      ],
+      "nasa_plocl": 0.0033,
+      "nasa_plocl_ci95": [
+        0.003,
+        0.0037
+      ],
+      "sim_plocl": 0.00345,
+      "sim_plocl_ci95": [
+        0.00265,
+        0.0043
+      ],
+      "tme_rel_diff_pct": null,
+      "chi_diff_pp": -0.02,
+      "evac_rel_diff_pct": -17.53,
+      "evac_diff_pp": -0.64,
+      "locl_diff_pp": 0.015
+    },
+    {
+      "id": "s387_mixed_sex_182d_fully_treated",
+      "cohort": "pre_2020_cohort",
+      "service_request": "S-20170724-387",
+      "suite": "Sex Differences (182d Mixed Sex)",
+      "scenario": "Treated",
+      "duration_days": 182.0,
+      "crew_size": 4,
+      "treatment_mode": "fully_treated",
+      "n_trials": 20000,
+      "runtime_sec": 25.96,
+      "nasa_tme": null,
+      "sim_tme": 65.925,
+      "nasa_chi": 95.01,
+      "sim_chi": 95.1,
+      "nasa_pevac": 0.0329,
+      "nasa_pevac_ci95": [
+        0.0317,
+        0.0341
+      ],
+      "sim_pevac": 0.02205,
+      "sim_pevac_ci95": [
+        0.02005,
+        0.02405
+      ],
+      "nasa_plocl": 0.0033,
+      "nasa_plocl_ci95": [
+        0.0029,
+        0.0036
+      ],
+      "sim_plocl": 0.00405,
+      "sim_plocl_ci95": [
+        0.00325,
+        0.00505
+      ],
+      "tme_rel_diff_pct": null,
+      "chi_diff_pp": 0.09,
+      "evac_rel_diff_pct": -32.98,
+      "evac_diff_pp": -1.085,
+      "locl_diff_pp": 0.075
+    },
+    {
+      "id": "s387_mixed_sex_182d_untreated",
+      "cohort": "pre_2020_cohort",
+      "service_request": "S-20170724-387",
+      "suite": "Sex Differences (182d Mixed Sex)",
+      "scenario": "Untreated",
+      "duration_days": 182.0,
+      "crew_size": 4,
+      "treatment_mode": "untreated",
+      "n_trials": 20000,
+      "runtime_sec": 27.03,
+      "nasa_tme": null,
+      "sim_tme": 62.139,
+      "nasa_chi": 60.07,
+      "sim_chi": 62.16,
+      "nasa_pevac": 0.5126,
+      "nasa_pevac_ci95": [
+        0.5096,
+        0.5158
+      ],
+      "sim_pevac": 0.4334,
+      "sim_pevac_ci95": [
+        0.42694,
+        0.44025
+      ],
+      "nasa_plocl": 0.0134,
+      "nasa_plocl_ci95": [
+        0.0128,
+        0.0141
+      ],
+      "sim_plocl": 0.01245,
+      "sim_plocl_ci95": [
+        0.01085,
+        0.01405
+      ],
+      "tme_rel_diff_pct": null,
+      "chi_diff_pp": 2.09,
+      "evac_rel_diff_pct": -15.45,
+      "evac_diff_pp": -7.92,
+      "locl_diff_pp": -0.095
+    },
+    {
+      "id": "s387_all_female_42d_medcap",
+      "cohort": "pre_2020_cohort",
+      "service_request": "S-20170724-387",
+      "suite": "Sex Differences (42d All Female)",
+      "scenario": "MedCap",
+      "duration_days": 42.0,
+      "crew_size": 4,
+      "treatment_mode": "medcap",
+      "n_trials": 20000,
+      "runtime_sec": 18.38,
+      "nasa_tme": null,
+      "sim_tme": 24.804,
+      "nasa_chi": 97.25,
+      "sim_chi": 97.44,
+      "nasa_pevac": 0.0099,
+      "nasa_pevac_ci95": [
+        0.0093,
+        0.0106
+      ],
+      "sim_pevac": 0.00485,
+      "sim_pevac_ci95": [
+        0.004,
+        0.00575
+      ],
+      "nasa_plocl": 0.0007,
+      "nasa_plocl_ci95": [
+        0.0006,
+        0.0009
+      ],
+      "sim_plocl": 0.00055,
+      "sim_plocl_ci95": [
+        0.00025,
+        0.0009
+      ],
+      "tme_rel_diff_pct": null,
+      "chi_diff_pp": 0.19,
+      "evac_rel_diff_pct": -51.01,
+      "evac_diff_pp": -0.505,
+      "locl_diff_pp": -0.015
+    },
+    {
+      "id": "s387_all_female_42d_fully_treated",
+      "cohort": "pre_2020_cohort",
+      "service_request": "S-20170724-387",
+      "suite": "Sex Differences (42d All Female)",
+      "scenario": "Treated",
+      "duration_days": 42.0,
+      "crew_size": 4,
+      "treatment_mode": "fully_treated",
+      "n_trials": 20000,
+      "runtime_sec": 10.17,
+      "nasa_tme": null,
+      "sim_tme": 24.804,
+      "nasa_chi": 97.25,
+      "sim_chi": 97.45,
+      "nasa_pevac": 0.0096,
+      "nasa_pevac_ci95": [
+        0.0091,
+        0.0103
+      ],
+      "sim_pevac": 0.0048,
+      "sim_pevac_ci95": [
+        0.00385,
+        0.0058
+      ],
+      "nasa_plocl": 0.0007,
+      "nasa_plocl_ci95": [
+        0.0006,
+        0.0009
+      ],
+      "sim_plocl": 0.0008,
+      "sim_plocl_ci95": [
+        0.0005,
+        0.00115
+      ],
+      "tme_rel_diff_pct": null,
+      "chi_diff_pp": 0.2,
+      "evac_rel_diff_pct": -50.0,
+      "evac_diff_pp": -0.48,
+      "locl_diff_pp": 0.01
+    },
+    {
+      "id": "s387_all_female_42d_untreated",
+      "cohort": "pre_2020_cohort",
+      "service_request": "S-20170724-387",
+      "suite": "Sex Differences (42d All Female)",
+      "scenario": "Untreated",
+      "duration_days": 42.0,
+      "crew_size": 4,
+      "treatment_mode": "untreated",
+      "n_trials": 20000,
+      "runtime_sec": 10.08,
+      "nasa_tme": null,
+      "sim_tme": 24.232,
+      "nasa_chi": 84.65,
+      "sim_chi": 85.21,
+      "nasa_pevac": 0.2541,
+      "nasa_pevac_ci95": [
+        0.2515,
+        0.2572
+      ],
+      "sim_pevac": 0.20915,
+      "sim_pevac_ci95": [
+        0.2033,
+        0.2147
+      ],
+      "nasa_plocl": 0.0035,
+      "nasa_plocl_ci95": [
+        0.0031,
+        0.0039
+      ],
+      "sim_plocl": 0.00315,
+      "sim_plocl_ci95": [
+        0.00235,
+        0.00385
+      ],
+      "tme_rel_diff_pct": null,
+      "chi_diff_pp": 0.56,
+      "evac_rel_diff_pct": -17.69,
+      "evac_diff_pp": -4.495,
+      "locl_diff_pp": -0.035
+    },
+    {
+      "id": "s387_all_female_182d_medcap",
+      "cohort": "pre_2020_cohort",
+      "service_request": "S-20170724-387",
+      "suite": "Sex Differences (182d All Female)",
+      "scenario": "MedCap",
+      "duration_days": 182.0,
+      "crew_size": 4,
+      "treatment_mode": "medcap",
+      "n_trials": 20000,
+      "runtime_sec": 45.54,
+      "nasa_tme": null,
+      "sim_tme": 67.261,
+      "nasa_chi": 94.83,
+      "sim_chi": 94.83,
+      "nasa_pevac": 0.0388,
+      "nasa_pevac_ci95": [
+        0.0377,
+        0.0401
+      ],
+      "sim_pevac": 0.032,
+      "sim_pevac_ci95": [
+        0.0296,
+        0.03425
+      ],
+      "nasa_plocl": 0.0029,
+      "nasa_plocl_ci95": [
+        0.0023,
+        0.0033
+      ],
+      "sim_plocl": 0.0034,
+      "sim_plocl_ci95": [
+        0.00265,
+        0.00415
+      ],
+      "tme_rel_diff_pct": null,
+      "chi_diff_pp": -0.0,
+      "evac_rel_diff_pct": -17.53,
+      "evac_diff_pp": -0.68,
+      "locl_diff_pp": 0.05
+    },
+    {
+      "id": "s387_all_female_182d_fully_treated",
+      "cohort": "pre_2020_cohort",
+      "service_request": "S-20170724-387",
+      "suite": "Sex Differences (182d All Female)",
+      "scenario": "Treated",
+      "duration_days": 182.0,
+      "crew_size": 4,
+      "treatment_mode": "fully_treated",
+      "n_trials": 20000,
+      "runtime_sec": 26.29,
+      "nasa_tme": null,
+      "sim_tme": 67.317,
+      "nasa_chi": 94.89,
+      "sim_chi": 95.03,
+      "nasa_pevac": 0.0312,
+      "nasa_pevac_ci95": [
+        0.0301,
+        0.0323
+      ],
+      "sim_pevac": 0.0217,
+      "sim_pevac_ci95": [
+        0.01945,
+        0.0237
+      ],
+      "nasa_plocl": 0.0029,
+      "nasa_plocl_ci95": [
+        0.0026,
+        0.0033
+      ],
+      "sim_plocl": 0.0032,
+      "sim_plocl_ci95": [
+        0.00245,
+        0.004
+      ],
+      "tme_rel_diff_pct": null,
+      "chi_diff_pp": 0.14,
+      "evac_rel_diff_pct": -30.45,
+      "evac_diff_pp": -0.95,
+      "locl_diff_pp": 0.03
+    },
+    {
+      "id": "s387_all_female_182d_untreated",
+      "cohort": "pre_2020_cohort",
+      "service_request": "S-20170724-387",
+      "suite": "Sex Differences (182d All Female)",
+      "scenario": "Untreated",
+      "duration_days": 182.0,
+      "crew_size": 4,
+      "treatment_mode": "untreated",
+      "n_trials": 20000,
+      "runtime_sec": 26.11,
+      "nasa_tme": null,
+      "sim_tme": 62.605,
+      "nasa_chi": 58.57,
+      "sim_chi": 60.8,
+      "nasa_pevac": 0.5536,
+      "nasa_pevac_ci95": [
+        0.5506,
+        0.5569
+      ],
+      "sim_pevac": 0.4834,
+      "sim_pevac_ci95": [
+        0.47705,
+        0.4908
+      ],
+      "nasa_plocl": 0.0125,
+      "nasa_plocl_ci95": [
+        0.0118,
+        0.0131
+      ],
+      "sim_plocl": 0.0133,
+      "sim_plocl_ci95": [
+        0.0117,
+        0.01495
+      ],
+      "tme_rel_diff_pct": null,
+      "chi_diff_pp": 2.23,
+      "evac_rel_diff_pct": -12.68,
+      "evac_diff_pp": -7.02,
+      "locl_diff_pp": 0.08
+    },
+    {
+      "id": "s387_all_male_42d_medcap",
+      "cohort": "pre_2020_cohort",
+      "service_request": "S-20170724-387",
+      "suite": "Sex Differences (42d All Male)",
+      "scenario": "MedCap",
+      "duration_days": 42.0,
+      "crew_size": 4,
+      "treatment_mode": "medcap",
+      "n_trials": 20000,
+      "runtime_sec": 15.83,
+      "nasa_tme": null,
+      "sim_tme": 23.827,
+      "nasa_chi": 97.47,
+      "sim_chi": 97.58,
+      "nasa_pevac": 0.0107,
+      "nasa_pevac_ci95": [
+        0.0101,
+        0.0114
+      ],
+      "sim_pevac": 0.0064,
+      "sim_pevac_ci95": [
+        0.0053,
+        0.00755
+      ],
+      "nasa_plocl": 0.0008,
+      "nasa_plocl_ci95": [
+        0.0006,
+        0.0009
+      ],
+      "sim_plocl": 0.00065,
+      "sim_plocl_ci95": [
+        0.0003,
+        0.0011
+      ],
+      "tme_rel_diff_pct": null,
+      "chi_diff_pp": 0.11,
+      "evac_rel_diff_pct": -40.19,
+      "evac_diff_pp": -0.43,
+      "locl_diff_pp": -0.015
+    },
+    {
+      "id": "s387_all_male_42d_fully_treated",
+      "cohort": "pre_2020_cohort",
+      "service_request": "S-20170724-387",
+      "suite": "Sex Differences (42d All Male)",
+      "scenario": "Treated",
+      "duration_days": 42.0,
+      "crew_size": 4,
+      "treatment_mode": "fully_treated",
+      "n_trials": 20000,
+      "runtime_sec": 9.94,
+      "nasa_tme": null,
+      "sim_tme": 23.823,
+      "nasa_chi": 97.46,
+      "sim_chi": 97.61,
+      "nasa_pevac": 0.0106,
+      "nasa_pevac_ci95": [
+        0.01,
+        0.0112
+      ],
+      "sim_pevac": 0.00615,
+      "sim_pevac_ci95": [
+        0.00515,
+        0.0074
+      ],
+      "nasa_plocl": 0.0008,
+      "nasa_plocl_ci95": [
+        0.0006,
+        0.001
+      ],
+      "sim_plocl": 0.00095,
+      "sim_plocl_ci95": [
+        0.00055,
+        0.0014
+      ],
+      "tme_rel_diff_pct": null,
+      "chi_diff_pp": 0.15,
+      "evac_rel_diff_pct": -41.98,
+      "evac_diff_pp": -0.445,
+      "locl_diff_pp": 0.015
+    },
+    {
+      "id": "s387_all_male_42d_untreated",
+      "cohort": "pre_2020_cohort",
+      "service_request": "S-20170724-387",
+      "suite": "Sex Differences (42d All Male)",
+      "scenario": "Untreated",
+      "duration_days": 42.0,
+      "crew_size": 4,
+      "treatment_mode": "untreated",
+      "n_trials": 20000,
+      "runtime_sec": 10.08,
+      "nasa_tme": null,
+      "sim_tme": 23.652,
+      "nasa_chi": 87.58,
+      "sim_chi": 87.63,
+      "nasa_pevac": 0.1496,
+      "nasa_pevac_ci95": [
+        0.1474,
+        0.152
+      ],
+      "sim_pevac": 0.11605,
+      "sim_pevac_ci95": [
+        0.11165,
+        0.1202
+      ],
+      "nasa_plocl": 0.0035,
+      "nasa_plocl_ci95": [
+        0.0031,
+        0.0038
+      ],
+      "sim_plocl": 0.00305,
+      "sim_plocl_ci95": [
+        0.00235,
+        0.0038
+      ],
+      "tme_rel_diff_pct": null,
+      "chi_diff_pp": 0.05,
+      "evac_rel_diff_pct": -22.43,
+      "evac_diff_pp": -3.355,
+      "locl_diff_pp": -0.045
+    },
+    {
+      "id": "s387_all_male_182d_medcap",
+      "cohort": "pre_2020_cohort",
+      "service_request": "S-20170724-387",
+      "suite": "Sex Differences (182d All Male)",
+      "scenario": "MedCap",
+      "duration_days": 182.0,
+      "crew_size": 4,
+      "treatment_mode": "medcap",
+      "n_trials": 20000,
+      "runtime_sec": 43.51,
+      "nasa_tme": null,
+      "sim_tme": 64.463,
+      "nasa_chi": 95.13,
+      "sim_chi": 95.14,
+      "nasa_pevac": 0.0354,
+      "nasa_pevac_ci95": [
+        0.0343,
+        0.0365
+      ],
+      "sim_pevac": 0.0303,
+      "sim_pevac_ci95": [
+        0.02805,
+        0.0329
+      ],
+      "nasa_plocl": 0.0036,
+      "nasa_plocl_ci95": [
+        0.0032,
+        0.004
+      ],
+      "sim_plocl": 0.00335,
+      "sim_plocl_ci95": [
+        0.0026,
+        0.00405
+      ],
+      "tme_rel_diff_pct": null,
+      "chi_diff_pp": 0.01,
+      "evac_rel_diff_pct": -14.41,
+      "evac_diff_pp": -0.51,
+      "locl_diff_pp": -0.025
+    },
+    {
+      "id": "s387_all_male_182d_fully_treated",
+      "cohort": "pre_2020_cohort",
+      "service_request": "S-20170724-387",
+      "suite": "Sex Differences (182d All Male)",
+      "scenario": "Treated",
+      "duration_days": 182.0,
+      "crew_size": 4,
+      "treatment_mode": "fully_treated",
+      "n_trials": 20000,
+      "runtime_sec": 24.36,
+      "nasa_tme": null,
+      "sim_tme": 64.506,
+      "nasa_chi": 95.13,
+      "sim_chi": 95.23,
+      "nasa_pevac": 0.0334,
+      "nasa_pevac_ci95": [
+        0.0323,
+        0.0345
+      ],
+      "sim_pevac": 0.0225,
+      "sim_pevac_ci95": [
+        0.0204,
+        0.02485
+      ],
+      "nasa_plocl": 0.0036,
+      "nasa_plocl_ci95": [
+        0.0032,
+        0.0039
+      ],
+      "sim_plocl": 0.0033,
+      "sim_plocl_ci95": [
+        0.0025,
+        0.0041
+      ],
+      "tme_rel_diff_pct": null,
+      "chi_diff_pp": 0.1,
+      "evac_rel_diff_pct": -32.63,
+      "evac_diff_pp": -1.09,
+      "locl_diff_pp": -0.03
+    },
+    {
+      "id": "s387_all_male_182d_untreated",
+      "cohort": "pre_2020_cohort",
+      "service_request": "S-20170724-387",
+      "suite": "Sex Differences (182d All Male)",
+      "scenario": "Untreated",
+      "duration_days": 182.0,
+      "crew_size": 4,
+      "treatment_mode": "untreated",
+      "n_trials": 20000,
+      "runtime_sec": 27.33,
+      "nasa_tme": null,
+      "sim_tme": 61.762,
+      "nasa_chi": 61.62,
+      "sim_chi": 63.62,
+      "nasa_pevac": 0.4676,
+      "nasa_pevac_ci95": [
+        0.4644,
+        0.4705
+      ],
+      "sim_pevac": 0.3739,
+      "sim_pevac_ci95": [
+        0.367,
+        0.38055
+      ],
+      "nasa_plocl": 0.0141,
+      "nasa_plocl_ci95": [
+        0.0134,
+        0.0148
+      ],
+      "sim_plocl": 0.01415,
+      "sim_plocl_ci95": [
+        0.01245,
+        0.01575
+      ],
+      "tme_rel_diff_pct": null,
+      "chi_diff_pp": 2.0,
+      "evac_rel_diff_pct": -20.04,
+      "evac_diff_pp": -9.37,
+      "locl_diff_pp": 0.005
+    }
+  ]
+}

@@ -1,0 +1,2761 @@
+{
+  "metadata": {
+    "description": "Structured benchmark definitions (crew profiles, medical kits, exclusions, and published NASA outcomes) from 5 public NASA IMM Service Request PDFs used for blind hold-out validation.",
+    "source_service_requests": [
+      "S-20220624-447",
+      "S-20190528-412",
+      "S-20181015-408",
+      "S-20171016-395",
+      "S-20170724-387"
+    ],
+    "source_portal": "https://www.nasa.gov/integrated-medical-model-documentation/",
+    "total_scenarios": 30
+  },
+  "kit_mapping_audits": {
+    "S-412_7.5d_5.22lb": {
+      "raw_nonzero_lines": 58,
+      "normalized_lines": 54,
+      "unmatched_nonzero": [
+        [
+          "ESTROGEN 1.25 MG TABLETS",
+          7.0
+        ],
+        [
+          "PANOPTIC OPHTHALMOSCOPE",
+          1.0
+        ]
+      ],
+      "net_mass_lb": 3.63,
+      "net_mass_kg": 1.646,
+      "net_vol_cm3": 2667.5
+    },
+    "S-412_27.5d_22.31lb": {
+      "raw_nonzero_lines": 117,
+      "normalized_lines": 109,
+      "unmatched_nonzero": [
+        [
+          "DILANTIN (PHENYTOIN) 300MG CAPSULES",
+          6.0
+        ],
+        [
+          "ESTROGEN 1.25 MG TABLETS",
+          14.0
+        ],
+        [
+          "ILMA STABILIZING ROD",
+          1.0
+        ],
+        [
+          "PANOPTIC OPHTHALMOSCOPE",
+          2.0
+        ]
+      ],
+      "net_mass_lb": 14.92,
+      "net_mass_kg": 6.768,
+      "net_vol_cm3": 11058.9
+    },
+    "S-408_30d_17.09lb": {
+      "raw_nonzero_lines": 117,
+      "normalized_lines": 109,
+      "unmatched_nonzero": [
+        [
+          "DILANTIN (PHENYTOIN) 300MG CAPSULES",
+          6.0
+        ],
+        [
+          "ESTROGEN 1.25 MG TABLETS",
+          7.0
+        ],
+        [
+          "ILMA STABILIZING ROD",
+          1.0
+        ],
+        [
+          "PANOPTIC OPHTHALMOSCOPE",
+          1.0
+        ]
+      ],
+      "net_mass_lb": 11.29,
+      "net_mass_kg": 5.122,
+      "net_vol_cm3": 8391.4
+    }
+  },
+  "cases": [
+    {
+      "id": "s447_drm1_medcap",
+      "cohort": "post_2019_primary",
+      "service_request": "S-20220624-447",
+      "suite": "NESC Tradespace (270d DRM1 (4 crew))",
+      "scenario": "MedCap",
+      "duration_days": 270.0,
+      "orbit_regime": "leo",
+      "treatment_mode": "medcap",
+      "crew": [
+        {
+          "id": "Crew 1",
+          "sex": "male",
+          "crowns": true,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": false,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 2",
+          "sex": "male",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": true,
+          "contacts": false,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 3",
+          "sex": "female",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": true,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 4",
+          "sex": "female",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": false,
+          "prior_abdominal_surgery": true
+        }
+      ],
+      "custom_kit": null,
+      "excluded": [
+        "back_pain_space_adaptation",
+        "constipation_space_adaptation",
+        "headache_space_adaptation",
+        "insomnia_space_adaptation",
+        "nasal_congestion_space_adaptation",
+        "nose_bleed_space_adaptation",
+        "space_motion_sickness_space_adaptation",
+        "urinary_incontinence_space_adaptation",
+        "urinary_retention_space_adaptation"
+      ],
+      "param_overrides": {},
+      "nasa": {
+        "tme": 79.919,
+        "tme_ci95": [
+          62.0,
+          98.0
+        ],
+        "chi": 93.81,
+        "chi_ci95": [
+          79.14,
+          98.87
+        ],
+        "pevac": 0.0443,
+        "evac_ci95": [
+          0.0429,
+          0.0456
+        ],
+        "plocl": 0.0048,
+        "locl_ci95": [
+          0.0044,
+          0.0052
+        ]
+      }
+    },
+    {
+      "id": "s447_drm1_fully_treated",
+      "cohort": "post_2019_primary",
+      "service_request": "S-20220624-447",
+      "suite": "NESC Tradespace (270d DRM1 (4 crew))",
+      "scenario": "Fully Treated",
+      "duration_days": 270.0,
+      "orbit_regime": "leo",
+      "treatment_mode": "fully_treated",
+      "crew": [
+        {
+          "id": "Crew 1",
+          "sex": "male",
+          "crowns": true,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": false,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 2",
+          "sex": "male",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": true,
+          "contacts": false,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 3",
+          "sex": "female",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": true,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 4",
+          "sex": "female",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": false,
+          "prior_abdominal_surgery": true
+        }
+      ],
+      "custom_kit": null,
+      "excluded": [
+        "back_pain_space_adaptation",
+        "constipation_space_adaptation",
+        "headache_space_adaptation",
+        "insomnia_space_adaptation",
+        "nasal_congestion_space_adaptation",
+        "nose_bleed_space_adaptation",
+        "space_motion_sickness_space_adaptation",
+        "urinary_incontinence_space_adaptation",
+        "urinary_retention_space_adaptation"
+      ],
+      "param_overrides": {},
+      "nasa": {
+        "tme": 79.996,
+        "tme_ci95": [
+          62.0,
+          98.0
+        ],
+        "chi": 94.05,
+        "chi_ci95": [
+          79.75,
+          98.95
+        ],
+        "pevac": 0.0324,
+        "evac_ci95": [
+          0.0313,
+          0.0336
+        ],
+        "plocl": 0.0047,
+        "locl_ci95": [
+          0.0043,
+          0.0052
+        ]
+      }
+    },
+    {
+      "id": "s447_drm1_untreated",
+      "cohort": "post_2019_primary",
+      "service_request": "S-20220624-447",
+      "suite": "NESC Tradespace (270d DRM1 (4 crew))",
+      "scenario": "Fully Untreated",
+      "duration_days": 270.0,
+      "orbit_regime": "leo",
+      "treatment_mode": "untreated",
+      "crew": [
+        {
+          "id": "Crew 1",
+          "sex": "male",
+          "crowns": true,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": false,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 2",
+          "sex": "male",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": true,
+          "contacts": false,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 3",
+          "sex": "female",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": true,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 4",
+          "sex": "female",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": false,
+          "prior_abdominal_surgery": true
+        }
+      ],
+      "custom_kit": null,
+      "excluded": [
+        "back_pain_space_adaptation",
+        "constipation_space_adaptation",
+        "headache_space_adaptation",
+        "insomnia_space_adaptation",
+        "nasal_congestion_space_adaptation",
+        "nose_bleed_space_adaptation",
+        "space_motion_sickness_space_adaptation",
+        "urinary_incontinence_space_adaptation",
+        "urinary_retention_space_adaptation"
+      ],
+      "param_overrides": {},
+      "nasa": {
+        "tme": 74.388,
+        "tme_ci95": [
+          50.0,
+          96.0
+        ],
+        "chi": 53.94,
+        "chi_ci95": [
+          38.21,
+          66.61
+        ],
+        "pevac": 0.4854,
+        "evac_ci95": [
+          0.4825,
+          0.4885
+        ],
+        "plocl": 0.0196,
+        "locl_ci95": [
+          0.0187,
+          0.0204
+        ]
+      }
+    },
+    {
+      "id": "s447_drm2_medcap",
+      "cohort": "post_2019_primary",
+      "service_request": "S-20220624-447",
+      "suite": "NESC Tradespace (270d DRM2 (12 crew))",
+      "scenario": "MedCap",
+      "duration_days": 270.0,
+      "orbit_regime": "leo",
+      "treatment_mode": "medcap",
+      "crew": [
+        {
+          "id": "Crew 1",
+          "sex": "male",
+          "crowns": true,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": false,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 2",
+          "sex": "male",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": true,
+          "contacts": false,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 3",
+          "sex": "female",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": true,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 4",
+          "sex": "female",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": false,
+          "prior_abdominal_surgery": true
+        },
+        {
+          "id": "Crew 5",
+          "sex": "male",
+          "crowns": true,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": false,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 6",
+          "sex": "male",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": true,
+          "contacts": false,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 7",
+          "sex": "female",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": true,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 8",
+          "sex": "female",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": false,
+          "prior_abdominal_surgery": true
+        },
+        {
+          "id": "Crew 9",
+          "sex": "male",
+          "crowns": true,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": false,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 10",
+          "sex": "male",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": true,
+          "contacts": false,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 11",
+          "sex": "female",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": true,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 12",
+          "sex": "female",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": false,
+          "prior_abdominal_surgery": true
+        }
+      ],
+      "custom_kit": null,
+      "excluded": [
+        "back_pain_space_adaptation",
+        "constipation_space_adaptation",
+        "headache_space_adaptation",
+        "insomnia_space_adaptation",
+        "nasal_congestion_space_adaptation",
+        "nose_bleed_space_adaptation",
+        "space_motion_sickness_space_adaptation",
+        "urinary_incontinence_space_adaptation",
+        "urinary_retention_space_adaptation"
+      ],
+      "param_overrides": {},
+      "nasa": {
+        "tme": 239.156,
+        "tme_ci95": [
+          208.0,
+          271.0
+        ],
+        "chi": 91.6,
+        "chi_ci95": [
+          83.67,
+          96.16
+        ],
+        "pevac": 0.209,
+        "evac_ci95": [
+          0.207,
+          0.211
+        ],
+        "plocl": 0.0155,
+        "locl_ci95": [
+          0.0148,
+          0.0162
+        ]
+      }
+    },
+    {
+      "id": "s447_drm2_fully_treated",
+      "cohort": "post_2019_primary",
+      "service_request": "S-20220624-447",
+      "suite": "NESC Tradespace (270d DRM2 (12 crew))",
+      "scenario": "Fully Treated",
+      "duration_days": 270.0,
+      "orbit_regime": "leo",
+      "treatment_mode": "fully_treated",
+      "crew": [
+        {
+          "id": "Crew 1",
+          "sex": "male",
+          "crowns": true,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": false,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 2",
+          "sex": "male",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": true,
+          "contacts": false,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 3",
+          "sex": "female",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": true,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 4",
+          "sex": "female",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": false,
+          "prior_abdominal_surgery": true
+        },
+        {
+          "id": "Crew 5",
+          "sex": "male",
+          "crowns": true,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": false,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 6",
+          "sex": "male",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": true,
+          "contacts": false,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 7",
+          "sex": "female",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": true,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 8",
+          "sex": "female",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": false,
+          "prior_abdominal_surgery": true
+        },
+        {
+          "id": "Crew 9",
+          "sex": "male",
+          "crowns": true,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": false,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 10",
+          "sex": "male",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": true,
+          "contacts": false,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 11",
+          "sex": "female",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": true,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 12",
+          "sex": "female",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": false,
+          "prior_abdominal_surgery": true
+        }
+      ],
+      "custom_kit": null,
+      "excluded": [
+        "back_pain_space_adaptation",
+        "constipation_space_adaptation",
+        "headache_space_adaptation",
+        "insomnia_space_adaptation",
+        "nasal_congestion_space_adaptation",
+        "nose_bleed_space_adaptation",
+        "space_motion_sickness_space_adaptation",
+        "urinary_incontinence_space_adaptation",
+        "urinary_retention_space_adaptation"
+      ],
+      "param_overrides": {},
+      "nasa": {
+        "tme": 239.927,
+        "tme_ci95": [
+          209.0,
+          271.0
+        ],
+        "chi": 94.04,
+        "chi_ci95": [
+          86.62,
+          97.79
+        ],
+        "pevac": 0.092,
+        "evac_ci95": [
+          0.09,
+          0.093
+        ],
+        "plocl": 0.0147,
+        "locl_ci95": [
+          0.0139,
+          0.0154
+        ]
+      }
+    },
+    {
+      "id": "s447_drm2_untreated",
+      "cohort": "post_2019_primary",
+      "service_request": "S-20220624-447",
+      "suite": "NESC Tradespace (270d DRM2 (12 crew))",
+      "scenario": "Fully Untreated",
+      "duration_days": 270.0,
+      "orbit_regime": "leo",
+      "treatment_mode": "untreated",
+      "crew": [
+        {
+          "id": "Crew 1",
+          "sex": "male",
+          "crowns": true,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": false,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 2",
+          "sex": "male",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": true,
+          "contacts": false,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 3",
+          "sex": "female",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": true,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 4",
+          "sex": "female",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": false,
+          "prior_abdominal_surgery": true
+        },
+        {
+          "id": "Crew 5",
+          "sex": "male",
+          "crowns": true,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": false,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 6",
+          "sex": "male",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": true,
+          "contacts": false,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 7",
+          "sex": "female",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": true,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 8",
+          "sex": "female",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": false,
+          "prior_abdominal_surgery": true
+        },
+        {
+          "id": "Crew 9",
+          "sex": "male",
+          "crowns": true,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": false,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 10",
+          "sex": "male",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": true,
+          "contacts": false,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 11",
+          "sex": "female",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": true,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 12",
+          "sex": "female",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": false,
+          "prior_abdominal_surgery": true
+        }
+      ],
+      "custom_kit": null,
+      "excluded": [
+        "back_pain_space_adaptation",
+        "constipation_space_adaptation",
+        "headache_space_adaptation",
+        "insomnia_space_adaptation",
+        "nasal_congestion_space_adaptation",
+        "nose_bleed_space_adaptation",
+        "space_motion_sickness_space_adaptation",
+        "urinary_incontinence_space_adaptation",
+        "urinary_retention_space_adaptation"
+      ],
+      "param_overrides": {},
+      "nasa": {
+        "tme": 223.018,
+        "tme_ci95": [
+          182.0,
+          261.0
+        ],
+        "chi": 53.92,
+        "chi_ci95": [
+          45.14,
+          61.67
+        ],
+        "pevac": 0.864,
+        "evac_ci95": [
+          0.862,
+          0.866
+        ],
+        "plocl": 0.0573,
+        "locl_ci95": [
+          0.0559,
+          0.0588
+        ]
+      }
+    },
+    {
+      "id": "s412_lunar_7_5d",
+      "cohort": "post_2019_primary",
+      "service_request": "S-20190528-412",
+      "suite": "2024 Lunar Artemis (7.5d 2-crew)",
+      "scenario": "5.22 lb / 6,430 cm3 Kit",
+      "duration_days": 7.5,
+      "orbit_regime": "cislunar",
+      "treatment_mode": "custom_kit",
+      "crew": [
+        {
+          "id": "Crew 1",
+          "sex": "male",
+          "crowns": true,
+          "num_evas": 4,
+          "cac": true,
+          "contacts": true,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 2",
+          "sex": "female",
+          "crowns": false,
+          "num_evas": 4,
+          "cac": true,
+          "contacts": false,
+          "prior_abdominal_surgery": true
+        }
+      ],
+      "custom_kit": {
+        "absorbable_suture_3_0": 1.0,
+        "ace_bandage_3_inches": 1.0,
+        "afrin_oxymetazoline_0_05_15ml_bottle": 2.0,
+        "zolpidem_ambien_5mg_tablet": 4.0,
+        "amoxicillin_500_mg_capsule": 14.0,
+        "aspirin_325mg_tab": 3.0,
+        "ativan_lorazepam_1_mg_tablet": 6.0,
+        "bacitracin_500_units_gm_28_gm_tube": 1.0,
+        "bactrim_ds_sulfamethoxazole_trimethoprim_800_mg_160_mg_tablet": 26.0,
+        "benadryl_25_mg_capsule": 12.0,
+        "blood_oximeter": 1.0,
+        "ciprofloxacin_and_dexamethasone_ciprodex_3_7_7_5_ml_bottle": 1.0,
+        "cleocin_clindamycin_300mg": 14.0,
+        "cyclopentolate_1_15ml_bottle": 1.0,
+        "dental_eugenol_anesthetic_1ml_oral_syringe": 1.0,
+        "dental_mirror_h": 1.0,
+        "diflucan_fluconazole_150_mg": 1.0,
+        "dulcolax_bisacodyl_tablet_5mg": 2.0,
+        "ear_wick": 1.0,
+        "eye_wash_goggles_tubing": 1.0,
+        "eyewash_waste_water_bag": 1.0,
+        "finger_splint": 1.0,
+        "flagyl_metronidazole_500mg": 21.0,
+        "fluocinonide_0_05_30gm_tube": 1.0,
+        "fluorescein_1mg_strips_2_strips": 3.0,
+        "pack_of_12_ecg_electrodes": 1.0,
+        "heimlich_maneuver": 1.0,
+        "imodium_loperamide_hcl_2_mg_tablet": 8.0,
+        "lidocaine_jelly_2_30ml_tube": 1.0,
+        "lotrimin_af_cream_clotrimazole_1_30gm_tube": 1.0,
+        "motrin_ibuprofen_400mg": 15.0,
+        "moxifloxacin_avelox_0_5_3ml_bottle": 1.0,
+        "mupirocin_bactroban_2_22_gm_tube": 0.1,
+        "nitroglycerin_tablet_0_4mg": 1.0,
+        "nylon_suture_2_0": 1.0,
+        "penlight": 1.0,
+        "pepto_bismol_262mg_chewable_tabs": 4.0,
+        "psychotherapy": 1.0,
+        "refresh_artificial_tears_carboxymethylcellulose_0_5_0_4ml_bottle": 3.0,
+        "smooth_forceps": 1.0,
+        "stethoscope": 1.0,
+        "sudafed_12_hour_pseudoephedrine_120_mg": 7.0,
+        "toradol_ketorolac_30mg_ml_2ml_single_dose_vial": 1.0,
+        "tourniquet": 1.0,
+        "tylenol_acetaminophen_325_mg": 4.0,
+        "ultrasound_gel": 1.0,
+        "urine_chemstrips": 5.0,
+        "valacyclovir_1_gm_tablet": 21.0,
+        "vicodin_hp_hydrocodone_acetaminophen_hp_10_mg_660_mg": 6.0,
+        "zantac_ranitidine_150_mg": 4.0,
+        "zithromax_azithromycin_250_mg": 6.0,
+        "zofran_ondansetron_8_mg_tablet": 2.0,
+        "iv_catheter_18g_20g_or_22g": 1.0,
+        "otoscope_head_handle_and_usb_cable": 1.0
+      },
+      "excluded": [
+        "abdominal_injury",
+        "acute_compartment_syndrome",
+        "back_pain_space_adaptation",
+        "chest_injury",
+        "constipation_space_adaptation",
+        "depression",
+        "elbow_dislocation",
+        "head_injury",
+        "headache_space_adaptation",
+        "hip_proximal_femur_fracture",
+        "insomnia_space_adaptation",
+        "lower_extremity_le_stress_fracture",
+        "lumbar_spine_fracture",
+        "nasal_congestion_space_adaptation",
+        "neurogenic_shock",
+        "nose_bleed_space_adaptation",
+        "shoulder_dislocation",
+        "space_motion_sickness_space_adaptation",
+        "toxic_exposure_ammonia",
+        "traumatic_hypovolemic_shock",
+        "urinary_incontinence_space_adaptation",
+        "urinary_retention_space_adaptation"
+      ],
+      "param_overrides": {
+        "burns_secondary_to_fire": {
+          "rate_per_py": 0.00613,
+          "wc_evac_override": 0.0486
+        },
+        "smoke_inhalation": {
+          "rate_per_py": 0.00613,
+          "wc_evac_override": 0.0486
+        },
+        "visual_impairment_and_or_increased_intracranial_pressure_viipspace_adaptation": {
+          "wc_evac_override": 0.0
+        }
+      },
+      "nasa": {
+        "tme": 2.65,
+        "chi": 97.63,
+        "pevac": 0.0037,
+        "evac_ci95": [
+          0.0033,
+          0.0041
+        ],
+        "plocl": 0.0002,
+        "locl_ci95": [
+          0.0001,
+          0.0003
+        ]
+      }
+    },
+    {
+      "id": "s412_lunar_27_5d",
+      "cohort": "post_2019_primary",
+      "service_request": "S-20190528-412",
+      "suite": "2024 Lunar Artemis (27.5d 4-crew)",
+      "scenario": "22.31 lb / 20,326 cm3 Kit",
+      "duration_days": 27.5,
+      "orbit_regime": "cislunar",
+      "treatment_mode": "custom_kit",
+      "crew": [
+        {
+          "id": "Crew 1",
+          "sex": "male",
+          "crowns": true,
+          "num_evas": 4,
+          "cac": true,
+          "contacts": true,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 2",
+          "sex": "male",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": true,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 3",
+          "sex": "male",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": false,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 4",
+          "sex": "female",
+          "crowns": false,
+          "num_evas": 4,
+          "cac": true,
+          "contacts": false,
+          "prior_abdominal_surgery": true
+        }
+      ],
+      "custom_kit": {
+        "absorbable_suture_3_0": 3.0,
+        "ace_bandage_2_inches": 1.0,
+        "ace_bandage_3_inches": 2.0,
+        "ace_bandage_4_inches": 1.0,
+        "afrin_oxymetazoline_0_05_15ml_bottle": 3.0,
+        "albuterol_inhaler_proventil_90_mcg_6_7_gm": 2.0,
+        "zolpidem_ambien_5mg_tablet": 15.0,
+        "amoxicillin_500_mg_capsule": 36.0,
+        "aspirin_325mg_tab": 4.0,
+        "ativan_lorazepam_1_mg_tablet": 48.0,
+        "bacitracin_500_units_gm_28_gm_tube": 2.0,
+        "bactrim_ds_sulfamethoxazole_trimethoprim_800_mg_160_mg_tablet": 66.0,
+        "benadryl_25_mg_capsule": 38.0,
+        "benadryl_50_mg_ml_1ml_injectable": 1.0,
+        "blood_oximeter": 2.0,
+        "ciprofloxacin_and_dexamethasone_ciprodex_3_7_7_5_ml_bottle": 2.0,
+        "cleocin_clindamycin_300mg": 35.0,
+        "cyclopentolate_1_15ml_bottle": 2.0,
+        "dental_adhesive_76_grams": 1.0,
+        "dental_adhesive_tip": 1.0,
+        "dental_carver_file_g": 1.0,
+        "dental_elevator_301_i": 1.0,
+        "dental_elevator_34s_j": 1.0,
+        "dental_eugenol_anesthetic_1ml_oral_syringe": 3.0,
+        "dental_explorer_probe_e": 1.0,
+        "dental_forceps_10s_a": 1.0,
+        "dental_forceps_151a_b": 1.0,
+        "dental_forceps_17_c": 1.0,
+        "dental_mirror_h": 2.0,
+        "dermabond_applicator_0_5ml": 1.0,
+        "dexamethasone_decadron_10mg_injectable": 1.0,
+        "diamox_acetazolamide_250_mg_tablets": 6.0,
+        "diflucan_fluconazole_150_mg": 2.0,
+        "dilaudid_hydromorphone_2mg_ml_1ml_syringe": 6.0,
+        "dulcolax_bisacodyl_tablet_5mg": 18.0,
+        "ear_wick": 3.0,
+        "endotracheal_stylet": 1.0,
+        "epipen_1_1000": 1.0,
+        "ept": 1.0,
+        "ertapenem_1gm": 6.0,
+        "erythromycin_ointment_0_5_3_5_gm_tube": 1.0,
+        "eye_wash_goggles_tubing": 2.0,
+        "eyewash_waste_water_bag": 4.0,
+        "finger_splint": 2.0,
+        "flagyl_metronidazole_500mg": 51.0,
+        "fluocinonide_0_05_30gm_tube": 2.0,
+        "fluorescein_1mg_strips_2_strips": 9.0,
+        "pack_of_12_ecg_electrodes": 11.0,
+        "heimlich_maneuver": 2.0,
+        "hemostats": 1.0,
+        "sga_cue_card": 1.0,
+        "endotracheal_tube_7_0_8_0": 1.0,
+        "imodium_loperamide_hcl_2_mg_tablet": 32.0,
+        "intraosseous_device_starter_kit": 1.0,
+        "intraosseous_injection_device": 1.0,
+        "iv_administration_set": 2.0,
+        "iv_cap": 2.0,
+        "iv_pressure_infuser": 1.0,
+        "ketamine_50_mg_ml_10_ml_multi_dose_vial": 1.0,
+        "lidocaine_xylocaine_plain_1_10ml_multi_dose_vial": 1.0,
+        "lidocaine_jelly_2_30ml_tube": 3.0,
+        "lidocaine_w_epinephrine_xylocaine_2_2_ml_units_1_100_000_epi_20_ml_multi_dose_vials": 1.0,
+        "lopressor_metoprolol_50_mg": 62.0,
+        "lotrimin_af_cream_clotrimazole_1_30gm_tube": 3.0,
+        "motrin_ibuprofen_400mg": 70.0,
+        "moxifloxacin_avelox_0_5_3ml_bottle": 2.0,
+        "mupirocin_bactroban_2_22_gm_tube": 1.1,
+        "nasal_packing_posterior_nasal_packing": 1.0,
+        "needle_25g": 1.0,
+        "needle_driver_aa": 1.0,
+        "nitroglycerin_tablet_0_4mg": 11.0,
+        "nylon_suture_2_0": 3.0,
+        "penlight": 2.0,
+        "pepto_bismol_262mg_chewable_tabs": 10.0,
+        "phenergan_promethazine_tablet_25_mg": 4.0,
+        "prednisone_20_mg": 4.0,
+        "promethazine_phenergan_25mg_ml_1_ml_injectable": 4.0,
+        "psychotherapy": 2.0,
+        "refresh_artificial_tears_carboxymethylcellulose_0_5_0_4ml_bottle": 9.0,
+        "rocephin_ceftriaxone_1_gm": 1.0,
+        "scalpel_11_scalpel_blade_handle": 1.0,
+        "skin_staple_remover": 1.0,
+        "skin_stapler": 1.0,
+        "smooth_forceps": 2.0,
+        "space_station_eye_wash": 1.0,
+        "stethoscope": 2.0,
+        "suction_tubing_gastric_tube": 1.0,
+        "sudafed_12_hour_pseudoephedrine_120_mg": 13.0,
+        "syringe_10cc": 3.0,
+        "syringe_3cc": 2.0,
+        "syringe_60ml": 1.0,
+        "tamsulosin_flomax_0_4mg_tablet": 10.0,
+        "toradol_ketorolac_30mg_ml_2ml_single_dose_vial": 5.0,
+        "tourniquet": 2.0,
+        "tylenol_acetaminophen_325_mg": 100.0,
+        "ultrasound_gel": 3.0,
+        "urinary_collection_bag_leg_bag": 1.0,
+        "urine_catheter_short": 3.0,
+        "urine_catheter_straight": 3.0,
+        "urine_chemstrips": 14.0,
+        "valacyclovir_1_gm_tablet": 42.0,
+        "valium_diazepam_5_mg_ml_2_ml_syringe": 1.0,
+        "vicodin_hp_hydrocodone_acetaminophen_hp_10_mg_660_mg": 42.0,
+        "zantac_ranitidine_150_mg": 8.0,
+        "zithromax_azithromycin_250_mg": 18.0,
+        "zofran_ondansetron_8_mg_tablet": 14.0,
+        "zoloft_sertraline_50_mg": 20.0,
+        "iv_catheter_18g_20g_or_22g": 6.0,
+        "otoscope_head_handle_and_usb_cable": 2.0
+      },
+      "excluded": [
+        "abdominal_injury",
+        "acute_compartment_syndrome",
+        "chest_injury",
+        "depression",
+        "elbow_dislocation",
+        "head_injury",
+        "hip_proximal_femur_fracture",
+        "lower_extremity_le_stress_fracture",
+        "lumbar_spine_fracture",
+        "neurogenic_shock",
+        "shoulder_dislocation",
+        "toxic_exposure_ammonia",
+        "traumatic_hypovolemic_shock"
+      ],
+      "param_overrides": {
+        "burns_secondary_to_fire": {
+          "rate_per_py": 0.00613,
+          "wc_evac_override": 0.0486
+        },
+        "smoke_inhalation": {
+          "rate_per_py": 0.00613,
+          "wc_evac_override": 0.0486
+        },
+        "visual_impairment_and_or_increased_intracranial_pressure_viipspace_adaptation": {
+          "wc_evac_override": 0.0
+        }
+      },
+      "nasa": {
+        "tme": 21.66,
+        "chi": 96.87,
+        "pevac": 0.0094,
+        "evac_ci95": [
+          0.0088,
+          0.01
+        ],
+        "plocl": 0.0005,
+        "locl_ci95": [
+          0.0003,
+          0.0006
+        ]
+      }
+    },
+    {
+      "id": "s408_cislunar_iss_medkit",
+      "cohort": "post_2019_primary",
+      "service_request": "S-20181015-408",
+      "suite": "Cis-Lunar Docked PRA (30d 4-crew)",
+      "scenario": "ISS MedCap Kit",
+      "duration_days": 30.0,
+      "orbit_regime": "cislunar",
+      "treatment_mode": "medcap",
+      "crew": [
+        {
+          "id": "Crew 1",
+          "sex": "male",
+          "crowns": true,
+          "num_evas": 2,
+          "cac": true,
+          "contacts": true,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 2",
+          "sex": "male",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": true,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 3",
+          "sex": "male",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": false,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 4",
+          "sex": "female",
+          "crowns": false,
+          "num_evas": 2,
+          "cac": true,
+          "contacts": false,
+          "prior_abdominal_surgery": true
+        }
+      ],
+      "custom_kit": null,
+      "excluded": [
+        "toxic_exposure_ammonia"
+      ],
+      "param_overrides": {
+        "depression": {
+          "bc_only": true
+        }
+      },
+      "nasa": {
+        "tme": 21.83,
+        "chi": 97.11,
+        "pevac": 0.0063,
+        "evac_ci95": [
+          0.0059,
+          0.0068
+        ],
+        "plocl": 0.0006,
+        "locl_ci95": [
+          0.0005,
+          0.0007
+        ]
+      }
+    },
+    {
+      "id": "s408_cislunar_17lb_kit",
+      "cohort": "post_2019_primary",
+      "service_request": "S-20181015-408",
+      "suite": "Cis-Lunar Docked PRA (30d 4-crew)",
+      "scenario": "17.09 lb / 13,896 cm3 Kit",
+      "duration_days": 30.0,
+      "orbit_regime": "cislunar",
+      "treatment_mode": "custom_kit",
+      "crew": [
+        {
+          "id": "Crew 1",
+          "sex": "male",
+          "crowns": true,
+          "num_evas": 2,
+          "cac": true,
+          "contacts": true,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 2",
+          "sex": "male",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": true,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 3",
+          "sex": "male",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": false,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 4",
+          "sex": "female",
+          "crowns": false,
+          "num_evas": 2,
+          "cac": true,
+          "contacts": false,
+          "prior_abdominal_surgery": true
+        }
+      ],
+      "custom_kit": {
+        "absorbable_suture_3_0": 2.0,
+        "ace_bandage_2_inches": 1.0,
+        "ace_bandage_3_inches": 1.0,
+        "ace_bandage_4_inches": 1.0,
+        "afrin_oxymetazoline_0_05_15ml_bottle": 1.0,
+        "albuterol_inhaler_proventil_90_mcg_6_7_gm": 2.0,
+        "zolpidem_ambien_5mg_tablet": 11.0,
+        "amoxicillin_500_mg_capsule": 22.0,
+        "aspirin_325mg_tab": 1.0,
+        "ativan_lorazepam_1_mg_tablet": 42.0,
+        "bacitracin_500_units_gm_28_gm_tube": 1.0,
+        "bactrim_ds_sulfamethoxazole_trimethoprim_800_mg_160_mg_tablet": 40.0,
+        "benadryl_25_mg_capsule": 26.0,
+        "benadryl_50_mg_ml_1ml_injectable": 1.0,
+        "blood_oximeter": 1.0,
+        "ciprofloxacin_and_dexamethasone_ciprodex_3_7_7_5_ml_bottle": 1.0,
+        "cleocin_clindamycin_300mg": 21.0,
+        "cyclopentolate_1_15ml_bottle": 1.0,
+        "dental_adhesive_76_grams": 1.0,
+        "dental_adhesive_tip": 1.0,
+        "dental_carver_file_g": 1.0,
+        "dental_elevator_301_i": 1.0,
+        "dental_elevator_34s_j": 1.0,
+        "dental_eugenol_anesthetic_1ml_oral_syringe": 2.0,
+        "dental_explorer_probe_e": 1.0,
+        "dental_forceps_10s_a": 1.0,
+        "dental_forceps_151a_b": 1.0,
+        "dental_forceps_17_c": 1.0,
+        "dental_mirror_h": 1.0,
+        "dermabond_applicator_0_5ml": 1.0,
+        "dexamethasone_decadron_10mg_injectable": 1.0,
+        "diamox_acetazolamide_250_mg_tablets": 6.0,
+        "diflucan_fluconazole_150_mg": 1.0,
+        "dilaudid_hydromorphone_2mg_ml_1ml_syringe": 6.0,
+        "dulcolax_bisacodyl_tablet_5mg": 16.0,
+        "ear_wick": 2.0,
+        "endotracheal_stylet": 1.0,
+        "epipen_1_1000": 1.0,
+        "ept": 1.0,
+        "ertapenem_1gm": 6.0,
+        "erythromycin_ointment_0_5_3_5_gm_tube": 1.0,
+        "eye_wash_goggles_tubing": 1.0,
+        "eyewash_waste_water_bag": 3.0,
+        "finger_splint": 1.0,
+        "flagyl_metronidazole_500mg": 30.0,
+        "fluocinonide_0_05_30gm_tube": 1.0,
+        "fluorescein_1mg_strips_2_strips": 6.0,
+        "pack_of_12_ecg_electrodes": 10.0,
+        "heimlich_maneuver": 1.0,
+        "hemostats": 1.0,
+        "sga_cue_card": 1.0,
+        "endotracheal_tube_7_0_8_0": 1.0,
+        "imodium_loperamide_hcl_2_mg_tablet": 24.0,
+        "intraosseous_device_starter_kit": 1.0,
+        "intraosseous_injection_device": 1.0,
+        "iv_administration_set": 2.0,
+        "iv_cap": 2.0,
+        "iv_pressure_infuser": 1.0,
+        "ketamine_50_mg_ml_10_ml_multi_dose_vial": 1.0,
+        "lidocaine_xylocaine_plain_1_10ml_multi_dose_vial": 1.0,
+        "lidocaine_jelly_2_30ml_tube": 2.0,
+        "lidocaine_w_epinephrine_xylocaine_2_2_ml_units_1_100_000_epi_20_ml_multi_dose_vials": 1.0,
+        "lopressor_metoprolol_50_mg": 62.0,
+        "lotrimin_af_cream_clotrimazole_1_30gm_tube": 2.0,
+        "motrin_ibuprofen_400mg": 55.0,
+        "moxifloxacin_avelox_0_5_3ml_bottle": 1.0,
+        "mupirocin_bactroban_2_22_gm_tube": 1.0,
+        "nasal_packing_posterior_nasal_packing": 1.0,
+        "needle_25g": 1.0,
+        "needle_driver_aa": 1.0,
+        "nitroglycerin_tablet_0_4mg": 10.0,
+        "nylon_suture_2_0": 2.0,
+        "penlight": 1.0,
+        "pepto_bismol_262mg_chewable_tabs": 6.0,
+        "phenergan_promethazine_tablet_25_mg": 4.0,
+        "prednisone_20_mg": 4.0,
+        "promethazine_phenergan_25mg_ml_1_ml_injectable": 4.0,
+        "psychotherapy": 1.0,
+        "refresh_artificial_tears_carboxymethylcellulose_0_5_0_4ml_bottle": 6.0,
+        "rocephin_ceftriaxone_1_gm": 1.0,
+        "scalpel_11_scalpel_blade_handle": 1.0,
+        "skin_staple_remover": 1.0,
+        "skin_stapler": 1.0,
+        "smooth_forceps": 1.0,
+        "space_station_eye_wash": 1.0,
+        "stethoscope": 1.0,
+        "suction_tubing_gastric_tube": 1.0,
+        "sudafed_12_hour_pseudoephedrine_120_mg": 6.0,
+        "syringe_10cc": 3.0,
+        "syringe_3cc": 2.0,
+        "syringe_60ml": 1.0,
+        "tamsulosin_flomax_0_4mg_tablet": 10.0,
+        "toradol_ketorolac_30mg_ml_2ml_single_dose_vial": 4.0,
+        "tourniquet": 1.0,
+        "tylenol_acetaminophen_325_mg": 96.0,
+        "ultrasound_gel": 2.0,
+        "urinary_collection_bag_leg_bag": 1.0,
+        "urine_catheter_short": 3.0,
+        "urine_catheter_straight": 3.0,
+        "urine_chemstrips": 9.0,
+        "valacyclovir_1_gm_tablet": 21.0,
+        "valium_diazepam_5_mg_ml_2_ml_syringe": 1.0,
+        "vicodin_hp_hydrocodone_acetaminophen_hp_10_mg_660_mg": 36.0,
+        "zantac_ranitidine_150_mg": 4.0,
+        "zithromax_azithromycin_250_mg": 12.0,
+        "zofran_ondansetron_8_mg_tablet": 12.0,
+        "zoloft_sertraline_50_mg": 20.0,
+        "iv_catheter_18g_20g_or_22g": 5.0,
+        "otoscope_head_handle_and_usb_cable": 1.0
+      },
+      "excluded": [
+        "toxic_exposure_ammonia"
+      ],
+      "param_overrides": {
+        "depression": {
+          "bc_only": true
+        }
+      },
+      "nasa": {
+        "tme": 21.79,
+        "chi": 97.03,
+        "pevac": 0.0143,
+        "evac_ci95": [
+          0.0136,
+          0.0151
+        ],
+        "plocl": 0.0011,
+        "locl_ci95": [
+          0.0009,
+          0.0013
+        ]
+      }
+    },
+    {
+      "id": "s395_gateway_16d_ft",
+      "cohort": "pre_2020_cohort",
+      "service_request": "S-20171016-395",
+      "suite": "Gateway Cis-Lunar (16d 4-crew)",
+      "scenario": "Fully Treated",
+      "duration_days": 16.0,
+      "orbit_regime": "cislunar",
+      "treatment_mode": "fully_treated",
+      "crew": [
+        {
+          "id": "Crew 1",
+          "sex": "male",
+          "crowns": true,
+          "num_evas": 0,
+          "cac": true,
+          "contacts": false,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 2",
+          "sex": "male",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": true,
+          "prior_abdominal_surgery": true
+        },
+        {
+          "id": "Crew 3",
+          "sex": "female",
+          "crowns": true,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": false,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 4",
+          "sex": "female",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": true,
+          "prior_abdominal_surgery": false
+        }
+      ],
+      "custom_kit": null,
+      "excluded": [],
+      "param_overrides": {},
+      "nasa": {
+        "tme": null,
+        "chi": null,
+        "pevac": 0.00253,
+        "evac_ci95": [
+          0.00222,
+          0.00286
+        ],
+        "plocl": 0.00025,
+        "locl_ci95": [
+          0.00017,
+          0.00037
+        ]
+      }
+    },
+    {
+      "id": "s395_gateway_42d_ft",
+      "cohort": "pre_2020_cohort",
+      "service_request": "S-20171016-395",
+      "suite": "Gateway Cis-Lunar (42d 4-crew)",
+      "scenario": "Fully Treated",
+      "duration_days": 42.0,
+      "orbit_regime": "cislunar",
+      "treatment_mode": "fully_treated",
+      "crew": [
+        {
+          "id": "Crew 1",
+          "sex": "male",
+          "crowns": true,
+          "num_evas": 0,
+          "cac": true,
+          "contacts": false,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 2",
+          "sex": "male",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": true,
+          "prior_abdominal_surgery": true
+        },
+        {
+          "id": "Crew 3",
+          "sex": "female",
+          "crowns": true,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": false,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 4",
+          "sex": "female",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": true,
+          "prior_abdominal_surgery": false
+        }
+      ],
+      "custom_kit": null,
+      "excluded": [],
+      "param_overrides": {},
+      "nasa": {
+        "tme": null,
+        "chi": null,
+        "pevac": 0.01116,
+        "evac_ci95": [
+          0.01052,
+          0.0118
+        ],
+        "plocl": 0.00075,
+        "locl_ci95": [
+          0.00058,
+          0.00094
+        ]
+      }
+    },
+    {
+      "id": "s387_mixed_sex_42d_medcap",
+      "cohort": "pre_2020_cohort",
+      "service_request": "S-20170724-387",
+      "suite": "Sex Differences (42d Mixed Sex)",
+      "scenario": "MedCap",
+      "duration_days": 42.0,
+      "orbit_regime": "cislunar",
+      "treatment_mode": "medcap",
+      "crew": [
+        {
+          "id": "Crew 1",
+          "sex": "male",
+          "crowns": true,
+          "num_evas": 0,
+          "cac": true,
+          "contacts": false,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 2",
+          "sex": "male",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": true,
+          "prior_abdominal_surgery": true
+        },
+        {
+          "id": "Crew 3",
+          "sex": "female",
+          "crowns": true,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": false,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 4",
+          "sex": "female",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": true,
+          "prior_abdominal_surgery": false
+        }
+      ],
+      "custom_kit": null,
+      "excluded": [],
+      "param_overrides": {},
+      "nasa": {
+        "tme": null,
+        "chi": 97.36,
+        "chi_ci95": [
+          92.86,
+          98.99
+        ],
+        "pevac": 0.0103,
+        "evac_ci95": [
+          0.0097,
+          0.011
+        ],
+        "plocl": 0.0007,
+        "locl_ci95": [
+          0.0006,
+          0.0009
+        ]
+      }
+    },
+    {
+      "id": "s387_mixed_sex_42d_fully_treated",
+      "cohort": "pre_2020_cohort",
+      "service_request": "S-20170724-387",
+      "suite": "Sex Differences (42d Mixed Sex)",
+      "scenario": "Treated",
+      "duration_days": 42.0,
+      "orbit_regime": "cislunar",
+      "treatment_mode": "fully_treated",
+      "crew": [
+        {
+          "id": "Crew 1",
+          "sex": "male",
+          "crowns": true,
+          "num_evas": 0,
+          "cac": true,
+          "contacts": false,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 2",
+          "sex": "male",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": true,
+          "prior_abdominal_surgery": true
+        },
+        {
+          "id": "Crew 3",
+          "sex": "female",
+          "crowns": true,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": false,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 4",
+          "sex": "female",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": true,
+          "prior_abdominal_surgery": false
+        }
+      ],
+      "custom_kit": null,
+      "excluded": [],
+      "param_overrides": {},
+      "nasa": {
+        "tme": null,
+        "chi": 97.35,
+        "chi_ci95": [
+          92.81,
+          98.99
+        ],
+        "pevac": 0.0101,
+        "evac_ci95": [
+          0.0095,
+          0.0108
+        ],
+        "plocl": 0.0007,
+        "locl_ci95": [
+          0.0006,
+          0.0009
+        ]
+      }
+    },
+    {
+      "id": "s387_mixed_sex_42d_untreated",
+      "cohort": "pre_2020_cohort",
+      "service_request": "S-20170724-387",
+      "suite": "Sex Differences (42d Mixed Sex)",
+      "scenario": "Untreated",
+      "duration_days": 42.0,
+      "orbit_regime": "cislunar",
+      "treatment_mode": "untreated",
+      "crew": [
+        {
+          "id": "Crew 1",
+          "sex": "male",
+          "crowns": true,
+          "num_evas": 0,
+          "cac": true,
+          "contacts": false,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 2",
+          "sex": "male",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": true,
+          "prior_abdominal_surgery": true
+        },
+        {
+          "id": "Crew 3",
+          "sex": "female",
+          "crowns": true,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": false,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 4",
+          "sex": "female",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": true,
+          "prior_abdominal_surgery": false
+        }
+      ],
+      "custom_kit": null,
+      "excluded": [],
+      "param_overrides": {},
+      "nasa": {
+        "tme": null,
+        "chi": 86.11,
+        "chi_ci95": [
+          65.19,
+          94.77
+        ],
+        "pevac": 0.203,
+        "evac_ci95": [
+          0.2005,
+          0.2054
+        ],
+        "plocl": 0.003,
+        "locl_ci95": [
+          0.0027,
+          0.0034
+        ]
+      }
+    },
+    {
+      "id": "s387_mixed_sex_182d_medcap",
+      "cohort": "pre_2020_cohort",
+      "service_request": "S-20170724-387",
+      "suite": "Sex Differences (182d Mixed Sex)",
+      "scenario": "MedCap",
+      "duration_days": 182.0,
+      "orbit_regime": "leo",
+      "treatment_mode": "medcap",
+      "crew": [
+        {
+          "id": "Crew 1",
+          "sex": "male",
+          "crowns": true,
+          "num_evas": 0,
+          "cac": true,
+          "contacts": false,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 2",
+          "sex": "male",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": true,
+          "prior_abdominal_surgery": true
+        },
+        {
+          "id": "Crew 3",
+          "sex": "female",
+          "crowns": true,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": false,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 4",
+          "sex": "female",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": true,
+          "prior_abdominal_surgery": false
+        }
+      ],
+      "custom_kit": null,
+      "excluded": [],
+      "param_overrides": {},
+      "nasa": {
+        "tme": null,
+        "chi": 94.99,
+        "chi_ci95": [
+          81.1,
+          98.81
+        ],
+        "pevac": 0.0365,
+        "evac_ci95": [
+          0.0352,
+          0.0377
+        ],
+        "plocl": 0.0033,
+        "locl_ci95": [
+          0.003,
+          0.0037
+        ]
+      }
+    },
+    {
+      "id": "s387_mixed_sex_182d_fully_treated",
+      "cohort": "pre_2020_cohort",
+      "service_request": "S-20170724-387",
+      "suite": "Sex Differences (182d Mixed Sex)",
+      "scenario": "Treated",
+      "duration_days": 182.0,
+      "orbit_regime": "leo",
+      "treatment_mode": "fully_treated",
+      "crew": [
+        {
+          "id": "Crew 1",
+          "sex": "male",
+          "crowns": true,
+          "num_evas": 0,
+          "cac": true,
+          "contacts": false,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 2",
+          "sex": "male",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": true,
+          "prior_abdominal_surgery": true
+        },
+        {
+          "id": "Crew 3",
+          "sex": "female",
+          "crowns": true,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": false,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 4",
+          "sex": "female",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": true,
+          "prior_abdominal_surgery": false
+        }
+      ],
+      "custom_kit": null,
+      "excluded": [],
+      "param_overrides": {},
+      "nasa": {
+        "tme": null,
+        "chi": 95.01,
+        "chi_ci95": [
+          81.25,
+          98.82
+        ],
+        "pevac": 0.0329,
+        "evac_ci95": [
+          0.0317,
+          0.0341
+        ],
+        "plocl": 0.0033,
+        "locl_ci95": [
+          0.0029,
+          0.0036
+        ]
+      }
+    },
+    {
+      "id": "s387_mixed_sex_182d_untreated",
+      "cohort": "pre_2020_cohort",
+      "service_request": "S-20170724-387",
+      "suite": "Sex Differences (182d Mixed Sex)",
+      "scenario": "Untreated",
+      "duration_days": 182.0,
+      "orbit_regime": "leo",
+      "treatment_mode": "untreated",
+      "crew": [
+        {
+          "id": "Crew 1",
+          "sex": "male",
+          "crowns": true,
+          "num_evas": 0,
+          "cac": true,
+          "contacts": false,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 2",
+          "sex": "male",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": true,
+          "prior_abdominal_surgery": true
+        },
+        {
+          "id": "Crew 3",
+          "sex": "female",
+          "crowns": true,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": false,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 4",
+          "sex": "female",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": true,
+          "prior_abdominal_surgery": false
+        }
+      ],
+      "custom_kit": null,
+      "excluded": [],
+      "param_overrides": {},
+      "nasa": {
+        "tme": null,
+        "chi": 60.07,
+        "chi_ci95": [
+          40.01,
+          74.06
+        ],
+        "pevac": 0.5126,
+        "evac_ci95": [
+          0.5096,
+          0.5158
+        ],
+        "plocl": 0.0134,
+        "locl_ci95": [
+          0.0128,
+          0.0141
+        ]
+      }
+    },
+    {
+      "id": "s387_all_female_42d_medcap",
+      "cohort": "pre_2020_cohort",
+      "service_request": "S-20170724-387",
+      "suite": "Sex Differences (42d All Female)",
+      "scenario": "MedCap",
+      "duration_days": 42.0,
+      "orbit_regime": "cislunar",
+      "treatment_mode": "medcap",
+      "crew": [
+        {
+          "id": "Crew 1",
+          "sex": "female",
+          "crowns": true,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": false,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 2",
+          "sex": "female",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": true,
+          "prior_abdominal_surgery": true
+        },
+        {
+          "id": "Crew 3",
+          "sex": "female",
+          "crowns": true,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": false,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 4",
+          "sex": "female",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": true,
+          "prior_abdominal_surgery": false
+        }
+      ],
+      "custom_kit": null,
+      "excluded": [],
+      "param_overrides": {},
+      "nasa": {
+        "tme": null,
+        "chi": 97.25,
+        "chi_ci95": [
+          92.73,
+          98.95
+        ],
+        "pevac": 0.0099,
+        "evac_ci95": [
+          0.0093,
+          0.0106
+        ],
+        "plocl": 0.0007,
+        "locl_ci95": [
+          0.0006,
+          0.0009
+        ]
+      }
+    },
+    {
+      "id": "s387_all_female_42d_fully_treated",
+      "cohort": "pre_2020_cohort",
+      "service_request": "S-20170724-387",
+      "suite": "Sex Differences (42d All Female)",
+      "scenario": "Treated",
+      "duration_days": 42.0,
+      "orbit_regime": "cislunar",
+      "treatment_mode": "fully_treated",
+      "crew": [
+        {
+          "id": "Crew 1",
+          "sex": "female",
+          "crowns": true,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": false,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 2",
+          "sex": "female",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": true,
+          "prior_abdominal_surgery": true
+        },
+        {
+          "id": "Crew 3",
+          "sex": "female",
+          "crowns": true,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": false,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 4",
+          "sex": "female",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": true,
+          "prior_abdominal_surgery": false
+        }
+      ],
+      "custom_kit": null,
+      "excluded": [],
+      "param_overrides": {},
+      "nasa": {
+        "tme": null,
+        "chi": 97.25,
+        "chi_ci95": [
+          92.68,
+          98.95
+        ],
+        "pevac": 0.0096,
+        "evac_ci95": [
+          0.0091,
+          0.0103
+        ],
+        "plocl": 0.0007,
+        "locl_ci95": [
+          0.0006,
+          0.0009
+        ]
+      }
+    },
+    {
+      "id": "s387_all_female_42d_untreated",
+      "cohort": "pre_2020_cohort",
+      "service_request": "S-20170724-387",
+      "suite": "Sex Differences (42d All Female)",
+      "scenario": "Untreated",
+      "duration_days": 42.0,
+      "orbit_regime": "cislunar",
+      "treatment_mode": "untreated",
+      "crew": [
+        {
+          "id": "Crew 1",
+          "sex": "female",
+          "crowns": true,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": false,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 2",
+          "sex": "female",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": true,
+          "prior_abdominal_surgery": true
+        },
+        {
+          "id": "Crew 3",
+          "sex": "female",
+          "crowns": true,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": false,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 4",
+          "sex": "female",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": true,
+          "prior_abdominal_surgery": false
+        }
+      ],
+      "custom_kit": null,
+      "excluded": [],
+      "param_overrides": {},
+      "nasa": {
+        "tme": null,
+        "chi": 84.65,
+        "chi_ci95": [
+          62.56,
+          94.54
+        ],
+        "pevac": 0.2541,
+        "evac_ci95": [
+          0.2515,
+          0.2572
+        ],
+        "plocl": 0.0035,
+        "locl_ci95": [
+          0.0031,
+          0.0039
+        ]
+      }
+    },
+    {
+      "id": "s387_all_female_182d_medcap",
+      "cohort": "pre_2020_cohort",
+      "service_request": "S-20170724-387",
+      "suite": "Sex Differences (182d All Female)",
+      "scenario": "MedCap",
+      "duration_days": 182.0,
+      "orbit_regime": "leo",
+      "treatment_mode": "medcap",
+      "crew": [
+        {
+          "id": "Crew 1",
+          "sex": "female",
+          "crowns": true,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": false,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 2",
+          "sex": "female",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": true,
+          "prior_abdominal_surgery": true
+        },
+        {
+          "id": "Crew 3",
+          "sex": "female",
+          "crowns": true,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": false,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 4",
+          "sex": "female",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": true,
+          "prior_abdominal_surgery": false
+        }
+      ],
+      "custom_kit": null,
+      "excluded": [],
+      "param_overrides": {},
+      "nasa": {
+        "tme": null,
+        "chi": 94.83,
+        "chi_ci95": [
+          81.06,
+          98.72
+        ],
+        "pevac": 0.0388,
+        "evac_ci95": [
+          0.0377,
+          0.0401
+        ],
+        "plocl": 0.0029,
+        "locl_ci95": [
+          0.0023,
+          0.0033
+        ]
+      }
+    },
+    {
+      "id": "s387_all_female_182d_fully_treated",
+      "cohort": "pre_2020_cohort",
+      "service_request": "S-20170724-387",
+      "suite": "Sex Differences (182d All Female)",
+      "scenario": "Treated",
+      "duration_days": 182.0,
+      "orbit_regime": "leo",
+      "treatment_mode": "fully_treated",
+      "crew": [
+        {
+          "id": "Crew 1",
+          "sex": "female",
+          "crowns": true,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": false,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 2",
+          "sex": "female",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": true,
+          "prior_abdominal_surgery": true
+        },
+        {
+          "id": "Crew 3",
+          "sex": "female",
+          "crowns": true,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": false,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 4",
+          "sex": "female",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": true,
+          "prior_abdominal_surgery": false
+        }
+      ],
+      "custom_kit": null,
+      "excluded": [],
+      "param_overrides": {},
+      "nasa": {
+        "tme": null,
+        "chi": 94.89,
+        "chi_ci95": [
+          81.27,
+          98.73
+        ],
+        "pevac": 0.0312,
+        "evac_ci95": [
+          0.0301,
+          0.0323
+        ],
+        "plocl": 0.0029,
+        "locl_ci95": [
+          0.0026,
+          0.0033
+        ]
+      }
+    },
+    {
+      "id": "s387_all_female_182d_untreated",
+      "cohort": "pre_2020_cohort",
+      "service_request": "S-20170724-387",
+      "suite": "Sex Differences (182d All Female)",
+      "scenario": "Untreated",
+      "duration_days": 182.0,
+      "orbit_regime": "leo",
+      "treatment_mode": "untreated",
+      "crew": [
+        {
+          "id": "Crew 1",
+          "sex": "female",
+          "crowns": true,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": false,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 2",
+          "sex": "female",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": true,
+          "prior_abdominal_surgery": true
+        },
+        {
+          "id": "Crew 3",
+          "sex": "female",
+          "crowns": true,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": false,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 4",
+          "sex": "female",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": true,
+          "prior_abdominal_surgery": false
+        }
+      ],
+      "custom_kit": null,
+      "excluded": [],
+      "param_overrides": {},
+      "nasa": {
+        "tme": null,
+        "chi": 58.57,
+        "chi_ci95": [
+          37.05,
+          73.37
+        ],
+        "pevac": 0.5536,
+        "evac_ci95": [
+          0.5506,
+          0.5569
+        ],
+        "plocl": 0.0125,
+        "locl_ci95": [
+          0.0118,
+          0.0131
+        ]
+      }
+    },
+    {
+      "id": "s387_all_male_42d_medcap",
+      "cohort": "pre_2020_cohort",
+      "service_request": "S-20170724-387",
+      "suite": "Sex Differences (42d All Male)",
+      "scenario": "MedCap",
+      "duration_days": 42.0,
+      "orbit_regime": "cislunar",
+      "treatment_mode": "medcap",
+      "crew": [
+        {
+          "id": "Crew 1",
+          "sex": "male",
+          "crowns": true,
+          "num_evas": 0,
+          "cac": true,
+          "contacts": false,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 2",
+          "sex": "male",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": true,
+          "prior_abdominal_surgery": true
+        },
+        {
+          "id": "Crew 3",
+          "sex": "male",
+          "crowns": true,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": false,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 4",
+          "sex": "male",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": true,
+          "prior_abdominal_surgery": false
+        }
+      ],
+      "custom_kit": null,
+      "excluded": [],
+      "param_overrides": {},
+      "nasa": {
+        "tme": null,
+        "chi": 97.47,
+        "chi_ci95": [
+          93.08,
+          99.03
+        ],
+        "pevac": 0.0107,
+        "evac_ci95": [
+          0.0101,
+          0.0114
+        ],
+        "plocl": 0.0008,
+        "locl_ci95": [
+          0.0006,
+          0.0009
+        ]
+      }
+    },
+    {
+      "id": "s387_all_male_42d_fully_treated",
+      "cohort": "pre_2020_cohort",
+      "service_request": "S-20170724-387",
+      "suite": "Sex Differences (42d All Male)",
+      "scenario": "Treated",
+      "duration_days": 42.0,
+      "orbit_regime": "cislunar",
+      "treatment_mode": "fully_treated",
+      "crew": [
+        {
+          "id": "Crew 1",
+          "sex": "male",
+          "crowns": true,
+          "num_evas": 0,
+          "cac": true,
+          "contacts": false,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 2",
+          "sex": "male",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": true,
+          "prior_abdominal_surgery": true
+        },
+        {
+          "id": "Crew 3",
+          "sex": "male",
+          "crowns": true,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": false,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 4",
+          "sex": "male",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": true,
+          "prior_abdominal_surgery": false
+        }
+      ],
+      "custom_kit": null,
+      "excluded": [],
+      "param_overrides": {},
+      "nasa": {
+        "tme": null,
+        "chi": 97.46,
+        "chi_ci95": [
+          93.05,
+          99.03
+        ],
+        "pevac": 0.0106,
+        "evac_ci95": [
+          0.01,
+          0.0112
+        ],
+        "plocl": 0.0008,
+        "locl_ci95": [
+          0.0006,
+          0.001
+        ]
+      }
+    },
+    {
+      "id": "s387_all_male_42d_untreated",
+      "cohort": "pre_2020_cohort",
+      "service_request": "S-20170724-387",
+      "suite": "Sex Differences (42d All Male)",
+      "scenario": "Untreated",
+      "duration_days": 42.0,
+      "orbit_regime": "cislunar",
+      "treatment_mode": "untreated",
+      "crew": [
+        {
+          "id": "Crew 1",
+          "sex": "male",
+          "crowns": true,
+          "num_evas": 0,
+          "cac": true,
+          "contacts": false,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 2",
+          "sex": "male",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": true,
+          "prior_abdominal_surgery": true
+        },
+        {
+          "id": "Crew 3",
+          "sex": "male",
+          "crowns": true,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": false,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 4",
+          "sex": "male",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": true,
+          "prior_abdominal_surgery": false
+        }
+      ],
+      "custom_kit": null,
+      "excluded": [],
+      "param_overrides": {},
+      "nasa": {
+        "tme": null,
+        "chi": 87.58,
+        "chi_ci95": [
+          69.19,
+          95.06
+        ],
+        "pevac": 0.1496,
+        "evac_ci95": [
+          0.1474,
+          0.152
+        ],
+        "plocl": 0.0035,
+        "locl_ci95": [
+          0.0031,
+          0.0038
+        ]
+      }
+    },
+    {
+      "id": "s387_all_male_182d_medcap",
+      "cohort": "pre_2020_cohort",
+      "service_request": "S-20170724-387",
+      "suite": "Sex Differences (182d All Male)",
+      "scenario": "MedCap",
+      "duration_days": 182.0,
+      "orbit_regime": "leo",
+      "treatment_mode": "medcap",
+      "crew": [
+        {
+          "id": "Crew 1",
+          "sex": "male",
+          "crowns": true,
+          "num_evas": 0,
+          "cac": true,
+          "contacts": false,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 2",
+          "sex": "male",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": true,
+          "prior_abdominal_surgery": true
+        },
+        {
+          "id": "Crew 3",
+          "sex": "male",
+          "crowns": true,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": false,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 4",
+          "sex": "male",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": true,
+          "prior_abdominal_surgery": false
+        }
+      ],
+      "custom_kit": null,
+      "excluded": [],
+      "param_overrides": {},
+      "nasa": {
+        "tme": null,
+        "chi": 95.13,
+        "chi_ci95": [
+          81.23,
+          98.89
+        ],
+        "pevac": 0.0354,
+        "evac_ci95": [
+          0.0343,
+          0.0365
+        ],
+        "plocl": 0.0036,
+        "locl_ci95": [
+          0.0032,
+          0.004
+        ]
+      }
+    },
+    {
+      "id": "s387_all_male_182d_fully_treated",
+      "cohort": "pre_2020_cohort",
+      "service_request": "S-20170724-387",
+      "suite": "Sex Differences (182d All Male)",
+      "scenario": "Treated",
+      "duration_days": 182.0,
+      "orbit_regime": "leo",
+      "treatment_mode": "fully_treated",
+      "crew": [
+        {
+          "id": "Crew 1",
+          "sex": "male",
+          "crowns": true,
+          "num_evas": 0,
+          "cac": true,
+          "contacts": false,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 2",
+          "sex": "male",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": true,
+          "prior_abdominal_surgery": true
+        },
+        {
+          "id": "Crew 3",
+          "sex": "male",
+          "crowns": true,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": false,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 4",
+          "sex": "male",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": true,
+          "prior_abdominal_surgery": false
+        }
+      ],
+      "custom_kit": null,
+      "excluded": [],
+      "param_overrides": {},
+      "nasa": {
+        "tme": null,
+        "chi": 95.13,
+        "chi_ci95": [
+          81.3,
+          98.89
+        ],
+        "pevac": 0.0334,
+        "evac_ci95": [
+          0.0323,
+          0.0345
+        ],
+        "plocl": 0.0036,
+        "locl_ci95": [
+          0.0032,
+          0.0039
+        ]
+      }
+    },
+    {
+      "id": "s387_all_male_182d_untreated",
+      "cohort": "pre_2020_cohort",
+      "service_request": "S-20170724-387",
+      "suite": "Sex Differences (182d All Male)",
+      "scenario": "Untreated",
+      "duration_days": 182.0,
+      "orbit_regime": "leo",
+      "treatment_mode": "untreated",
+      "crew": [
+        {
+          "id": "Crew 1",
+          "sex": "male",
+          "crowns": true,
+          "num_evas": 0,
+          "cac": true,
+          "contacts": false,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 2",
+          "sex": "male",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": true,
+          "prior_abdominal_surgery": true
+        },
+        {
+          "id": "Crew 3",
+          "sex": "male",
+          "crowns": true,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": false,
+          "prior_abdominal_surgery": false
+        },
+        {
+          "id": "Crew 4",
+          "sex": "male",
+          "crowns": false,
+          "num_evas": 0,
+          "cac": false,
+          "contacts": true,
+          "prior_abdominal_surgery": false
+        }
+      ],
+      "custom_kit": null,
+      "excluded": [],
+      "param_overrides": {},
+      "nasa": {
+        "tme": null,
+        "chi": 61.62,
+        "chi_ci95": [
+          43.15,
+          74.83
+        ],
+        "pevac": 0.4676,
+        "evac_ci95": [
+          0.4644,
+          0.4705
+        ],
+        "plocl": 0.0141,
+        "locl_ci95": [
+          0.0134,
+          0.0148
+        ]
+      }
+    }
+  ]
+}
