@@ -6,6 +6,14 @@ Open-IMM enables commercial spaceflight operators, medical planners, and aerospa
 
 ---
 
+## Quick Start for Reviewers (No GitHub Experience Needed)
+
+- **Run in your web browser (zero install):** Click the green **`<> Code`** button above → **`Codespaces`** → **`Create codespace on main`** (auto-launches the full app in ~1–2 minutes).
+- **Run locally in 10 seconds (no coding tools):** Open [`docs/index.html`](docs/index.html) → click the **Download raw file (`↓`)** button → double-click the downloaded file to open it in Chrome, Safari, Edge, or Firefox.
+- **Full step-by-step instructions (Web, Mac, Windows, Docker):** See **[`HOW_TO_RUN.md`](HOW_TO_RUN.md)**.
+
+---
+
 ## Verification & Validation (V&V) vs. NASA Published Results
 
 All engine parameters (`Jeffreys 0.5` conjugate priors, `mixture` Resource Availability Factor with `line_fraction` essential-item aggregation, $O(M \log M)$ continuous functional-impairment sweep-line, Assumption #21 concurrent reuse, Assumption #22 therapeutic alternatives, and EVAC mission-termination cutoff) were calibrated and validated directly against 5 official NASA IMM Service Requests and studies:
@@ -36,10 +44,12 @@ All engine parameters (`Jeffreys 0.5` conjugate priors, `mixture` Resource Avail
 
 ## Quickstart (Local or Docker)
 
+> **Non-technical reviewers:** For point-and-click setup instructions (GitHub Codespaces, single-file `docs/index.html`, Docker Desktop, Mac, or Windows ZIP), see **[`HOW_TO_RUN.md`](HOW_TO_RUN.md)**.
+
 ### Local Python + Built Webapp
 ```bash
 pip install -r requirements.txt
-./run_webapp.sh
+./run_webapp.sh      # Mac / Linux (or: run_webapp.bat on Windows)
 # Open http://localhost:8000
 ```
 
