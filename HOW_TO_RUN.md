@@ -8,7 +8,7 @@
 
 | Option | Install Required? | Startup Time | Best For |
 | :--- | :--- | :---: | :--- |
-| **1A. Web Browser via GitHub Codespaces** *(Recommended Web Option)* | **None** (runs in browser) | ~1–2 min first launch | Full FastAPI + Python backend + React UI with zero software installed locally (works on this private repository). |
+| **1A. Web Browser via GitHub Codespaces** *(Recommended Web Option)* | **None** (runs in browser) | ~1–2 min first launch | Full FastAPI + Python backend + React UI with zero software installed locally. |
 | **1B. Direct Web Link via GitHub Pages** *(if enabled by repo owner)* | **None** | Instant | Sharing a single direct URL once GitHub Pages is turned on in repository settings. |
 | **2. Instant Local HTML File (`docs/index.html`)** *(Recommended Quick Local)* | **None** (any browser) | ~10 seconds | Downloading **1 single file** and double-clicking it — runs the full calibrated simulator directly in Chrome, Safari, Edge, or Firefox. |
 | **3A. Full Local App with Docker Desktop** | Docker Desktop only | ~2 min | Running the complete multi-threaded Python server locally without managing Python or Node versions. |
@@ -18,7 +18,7 @@
 
 ## Option 1A — Run in Your Web Browser via GitHub Codespaces (Zero Install)
 
-1. Accept your email invitation to view this repository on GitHub (requires signing into a free GitHub account).
+1. Sign into a free GitHub account and open this repository on GitHub.
 2. On the main repository page, click the green **`<> Code`** button near the top right.
 3. Click the **`Codespaces`** tab, then click **`Create codespace on main`**.
 4. Wait ~1–2 minutes while GitHub automatically installs Python dependencies and builds the web app in the cloud.

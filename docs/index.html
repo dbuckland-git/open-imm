@@ -3196,9 +3196,12 @@
         ${renderHeader()}
         <main class="max-w-7xl mx-auto px-4 sm:px-6 py-4 space-y-4">
           ${body}
-          <footer class="pt-4 pb-6 border-t border-[var(--card-border)] text-xs text-[var(--muted-foreground)] flex flex-wrap justify-between gap-2">
-            <span>Open-IMM Public Recreation · NASA IMM v4.1 (LSDA CliFF) &amp; IMPACT (2023) · Aug 2023 Formulary (Diaz et al. 2024, doi:10.1038/s41526-024-00414-3)</span>
-            <span>All Monte Carlo math executes 100% locally in your browser.</span>
+          <footer class="pt-4 pb-6 border-t border-[var(--card-border)] text-xs text-[var(--muted-foreground)] space-y-1">
+            <div class="flex flex-wrap justify-between gap-2">
+              <span>Open-IMM Public Recreation · NASA IMM v4.1 (LSDA CliFF) &amp; IMPACT (2023) · Aug 2023 Formulary (Diaz et al. 2024, doi:10.1038/s41526-024-00414-3)</span>
+              <span>All Monte Carlo math executes 100% locally in your browser.</span>
+            </div>
+            <p class="text-[11px] opacity-90">Disclaimer: Independent research reconstruction — not NASA-certified and not for clinical flight-surgeon screening or operational crew medical clearance.</p>
           </footer>
         </main>
       `;

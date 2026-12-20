@@ -1,7 +1,7 @@
 # Open-IMM Phase 1 & Phase 2 Validation Report
 
 > [!IMPORTANT]
-> **Status: Phase 1 (Extraction & Canonical Open Schema) and Phase 2 (Reverse-Engineered Monte Carlo Simulation Engine & Multi-Suite Validation) Complete — 13/13 Automated Tests Passing (`pytest -v`: 48.63s).**
+> **Status: Phases 1–4 (Extraction, Monte Carlo Engine & Calibration, Medical Kit Optimizer & 2023 Formulary, and Interactive Web Workbench) plus 30-Scenario Blind Hold-Out Validation Complete — 27/27 Automated Tests Passing.**
 
 Open-IMM is a clean-room, open-source Python reconstruction of NASA's **Integrated Medical Model (IMM v4.1)** and **2023/ICL 1.0 IMPACT (IMPACT-119)** simulation engines built directly from NASA's public Clinical Finding Forms (CliFFs), published iMED clinical tables, Service Request validation PDFs, and published methodology papers. It provides **toggleable `imm100` and `impact119` simulation modes** plus an **18-factor structured commercial comorbidity checklist** to model commercial spaceflight crews and paying passengers beyond NASA's career astronaut baseline.
 
@@ -272,14 +272,20 @@ To evaluate real mission operations alongside worst-case bounds, we evaluated bo
 3. **`IMPACT-119` Kit Coupling**: NASA's 2023 IMPACT public CliFF release contains no per-condition resource table for the 118 2023 IMPACT conditions (`S-426` and `IMPACT` use Untreated/Fully Treated resource timelines in the public release; Open-IMM subsequently adds a 199-resource crosswalk in `data/processed/conditions_impact119.json`).
 4. **Vectorized Latency**: `5,000` trials run in `2.35s` (`Artemis IV FT`), `3.72s` (`MedCap`), `2.00s` (`IMPACT-119`); multi-year `730d` Mars runs at `2,000` trials take `8.24s` (using exact $O(M \log M)$ QTL sweep-line).
 
-### Automated Verification (`pytest -v`)
+### Automated Verification (`pytest -q`)
 
-Latest execution of the full test suite (`pyproject.toml` + [tests/test_extraction.py](../tests/test_extraction.py) + [tests/test_engine_invariants.py](../tests/test_engine_invariants.py)):
+Full automated test suite across `pyproject.toml` and all 5 test modules:
 
-- **`13 passed, 0 failed, 0 skipped` in `48.63s`**:
-  - `test_extraction.py`: `4/4 PASSED` (IMM-100 100-condition schema & bounds, 199 normalized catalog resources, IMPACT-119 118-condition scenarios & crosswalk, 18 comorbidities/64 links & 5 benchmark suites incl. 6-crew `S-20200330-426`).
-  - `test_engine_invariants.py`: `9/9 PASSED` (deterministic seeding, exact analytical $O(M \log M)$ QTL $< 10^{-11}$, CHI bounds & zero-event identity, RAF extremes matching FT/UT across all 3 modes, non-consumables non-depletion, EVAC cutoff event suppression, duplicate suppression, IMPACT-119 18 HSTC domains, and comorbidity non-stacking + directional risk increases).
+- **`27 passed, 0 failed, 0 skipped`**:
+  - [`test_extraction.py`](../tests/test_extraction.py): `4` tests (IMM-100 100-condition schema & bounds, 199 normalized catalog resources, IMPACT-119 118-condition scenarios & crosswalk, 18 comorbidities/64 links & 5 benchmark suites incl. 6-crew `S-20200330-426`).
+  - [`test_engine_invariants.py`](../tests/test_engine_invariants.py): `9` tests (deterministic seeding, exact analytical $O(M \log M)$ QTL $< 10^{-11}$, CHI bounds & zero-event identity, RAF extremes matching FT/UT across all 3 modes, non-consumables non-depletion, EVAC cutoff event suppression, duplicate suppression, IMPACT-119 18 HSTC domains, and comorbidity non-stacking + directional risk increases).
+  - [`test_optimizer_and_formulary.py`](../tests/test_optimizer_and_formulary.py): `5` tests (Diaz 2023 formulary completeness, mass/volume calibration, shelf-life audit with lunar lead time, demand sizer monotonicity & comorbidities, and greedy optimizer constraints & Orion benchmark).
+  - [`test_extensions.py`](../tests/test_extensions.py): `6` tests (`IMPACT-119` resource crosswalk integrity, `IMPACT-119` MedCap sizing & optimization, per-condition overrides & CSV parser, periodic resupply depletion & expiry mitigation, lunar surface EVA dust/DCS & `imm100` invariance, and extension API endpoints).
+  - [`test_api.py`](../tests/test_api.py): `3` tests (health/catalog/validation, `imm100`/`impact119` simulation, and comorbidity/kit-sizer/optimizer/CSV API endpoints).
 
-### Ready for Phase 3 & Phase 4
-- **Phase 3 (Medical Kit Mass/Volume Optimizer)**: Reconstruct greedy marginal-utility per gram/cm³ optimizer (e.g., replicating Orion `S-406`/`S-411` CHI/EVAC optimization Pareto frontier under commercial payload mass/volume constraints and custom passenger comorbidity loads).
-- **Phase 4 (Interactive Public Webapp)**: Build interactive mission & passenger configurator allowing `imm100`/`impact119` toggling, structured 18-item commercial comorbidity checklist with real-time marginal risk bars, and exportable commercial medical kit manifests.
+### Completed Phase 3, Phase 4 & Blind Hold-Out Extensions
+- **Phase 3 (Medical Kit Mass/Volume Optimizer & 2023 Formulary)**: Implemented greedy marginal-utility per gram/cm³ optimizer, demand-quantile kit sizer, CSV kit import/export, and August 2023 ISS Formulary (*Diaz et al., npj Microgravity 2024*) shelf-life integration in [optimizer.py](../imm_engine/optimizer.py).
+- **Phase 4 (Interactive Web Workbench)**: Shipped FastAPI backend ([api/main.py](../api/main.py)), React/TypeScript frontend (`frontend/`), and standalone single-file browser workbench ([docs/index.html](../docs/index.html)) with `imm100`/`impact119` toggling, 18-factor commercial comorbidity checklist, kit optimizer, and live NASA benchmark verification.
+- **30-Scenario Blind Hold-Out Validation**: Archived in [holdout_validation_results.json](holdout_validation_results.json) (evaluated with the frozen engine against 5 unseen NASA Service Requests: `S-447`, `S-412`, `S-408`, `S-395`, `S-387`):
+  - **All 30 hold-out scenarios**: `CHI r = 0.9990`, `P(EVAC) r = 0.9917`, `P(LOCL) r = 0.9991`
+  - **Post-2019 primary 10 scenarios**: `TME r = 1.0000` (`0.99999`), `CHI r = 0.9999`, `P(EVAC) r = 0.9993`, `P(LOCL) r = 0.9995`
