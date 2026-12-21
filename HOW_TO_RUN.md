@@ -9,7 +9,7 @@
 | Option | Install Required? | Startup Time | Best For |
 | :--- | :--- | :---: | :--- |
 | **1A. Web Browser via GitHub Codespaces** *(Recommended Web Option)* | **None** (runs in browser) | ~1–2 min first launch | Full FastAPI + Python backend + React UI with zero software installed locally. |
-| **1B. Direct Web Link via GitHub Pages** *(if enabled by repo owner)* | **None** | Instant | Sharing a single direct URL once GitHub Pages is turned on in repository settings. |
+| **1B. Direct Web Link via GitHub Pages** | **None** | Instant | **[https://dbuckland-git.github.io/open-imm/](https://dbuckland-git.github.io/open-imm/)** — zero login or setup required. |
 | **2. Instant Local HTML File (`docs/index.html`)** *(Recommended Quick Local)* | **None** (any browser) | ~10 seconds | Downloading **1 single file** and double-clicking it — runs the full calibrated simulator directly in Chrome, Safari, Edge, or Firefox. |
 | **3A. Full Local App with Docker Desktop** | Docker Desktop only | ~2 min | Running the complete multi-threaded Python server locally without managing Python or Node versions. |
 | **3B. Full Local App with Python & Node.js** | Python 3.12+ & Node.js 22+ | ~2 min | Running locally on Mac, Windows, or Linux (`50,000+` trials or REST API inspection) using the ZIP download. |
@@ -27,9 +27,9 @@
 
 ---
 
-## Option 1B — Direct Web Link via GitHub Pages (Optional Setup for Repo Owner)
+## Option 1B — Direct Web Link via GitHub Pages (Instant, No Login)
 
-If the repository owner enables GitHub Pages (**`Settings → Pages → Build and deployment: Deploy from a branch → main / /docs → Save`**), reviewers only need to click the GitHub Pages URL (or visit **Deployments → github-pages** on the right sidebar) — zero setup required.
+Open **[https://dbuckland-git.github.io/open-imm/](https://dbuckland-git.github.io/open-imm/)** directly in any browser — no GitHub account, installation, or setup required. This runs the self-contained client-side version of Open-IMM (`docs/index.html`) completely locally in your browser.
 
 ---
 
