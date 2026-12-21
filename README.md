@@ -8,8 +8,9 @@ Open-IMM enables commercial spaceflight operators, medical planners, and aerospa
 
 ## Quick Start for Reviewers (No GitHub Experience Needed)
 
-- **Run in your web browser (zero install):** Click the green **`<> Code`** button above → **`Codespaces`** → **`Create codespace on main`**, wait ~1–2 minutes for setup, and click **"Open in Browser"** when port `8000` starts.
-- **Run locally in 10 seconds (no coding tools):** Open [`docs/index.html`](docs/index.html) → click the **Download raw file (`↓`)** button → double-click the downloaded file to open it in Chrome, Safari, Edge, or Firefox.
+- **Open the live web app instantly (no login or install):** **[https://dbuckland-git.github.io/open-imm/](https://dbuckland-git.github.io/open-imm/)**
+- **Run the full Python backend in your browser (zero install):** Click the green **`<> Code`** button above → **`Codespaces`** → **`Create codespace on main`**, wait ~1–2 minutes for setup, and click **"Open in Browser"** when port `8000` starts.
+- **Run offline locally in 10 seconds (no coding tools):** Open [`docs/index.html`](docs/index.html) → click the **Download raw file (`↓`)** button → double-click the downloaded file to open it in Chrome, Safari, Edge, or Firefox.
 - **Full step-by-step instructions (Web, Mac, Windows, Docker):** See **[`HOW_TO_RUN.md`](HOW_TO_RUN.md)**.
 
 ---
@@ -64,6 +65,22 @@ docker run -p 8000:8000 open-imm
 ```bash
 pytest -v
 ```
+
+---
+
+## Repository Structure
+
+| Folder | Description |
+| :--- | :--- |
+| [`.devcontainer/`](.devcontainer/) | GitHub Codespaces and VS Code dev container setup (`devcontainer.json`, `setup.sh`, `start.sh`). |
+| [`api/`](api/) | FastAPI backend service and REST API endpoints (`main.py`, `schemas.py`). |
+| [`data/`](data/) | Sanitized structured JSON datasets (`processed/`) and public-source notice (`raw/README.md`). |
+| [`docs/`](docs/) | Standalone single-file browser workbench served via GitHub Pages (`index.html`). |
+| [`frontend/`](frontend/) | React + TypeScript + Vite web interface (4 tabs + SVG charts). |
+| [`imm_engine/`](imm_engine/) | Core vectorized Monte Carlo engine, comorbidity model, and medical kit optimizer. |
+| [`reports/`](reports/) | Validation report, calibration outputs, and 30-scenario blind hold-out results. |
+| [`scripts/`](scripts/) | Calibration, hold-out validation, dataset build, and standalone export scripts. |
+| [`tests/`](tests/) | Automated `pytest` verification suite (`27` tests across 5 modules). |
 
 ---
 
